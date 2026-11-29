@@ -41,6 +41,9 @@
    },
    "tag": "Experimental noise synth"
   },
+  "after_images": {
+   "image": "images/after_images.png"
+  },
   "amb": {
    "tag": "Generative ambient",
    "what": "A generative ambient machine after Music for Airports: it plays itself from the start, breathing voices, bells on tape loops of unequal length, a gliding bass. You do not perform it, you tend it.",
@@ -139,6 +142,9 @@
    "site": "https://saulofilho.github.io/baile-fm1/en/",
    "editor": "https://saulofilho.github.io/baile-fm1/samples.en.html"
   },
+  "bass_something_2": {
+   "image": "images/bass_something_2.png"
+  },
   "berlinan": {
    "image": "images/berlinan.png",
    "author": "Jiří Píša",
@@ -148,6 +154,30 @@
    "site": "https://jiripisa.github.io/fm1-berlinan/",
    "port": "FM-Berlinan",
    "beta": true
+  },
+  "bourdon": {
+   "what": "A drone instrument for the FM-1. Three voices, each with a style, a free frequency and a link to the voice before it. Twelve LFOs with steps and loops, three disruptors (noise, chop, ring), and a delay, reverb and compressor after the voices.",
+   "category": "Synth",
+   "author": "Kevin Sint",
+   "image": "images/bourdon.png",
+   "hub_meta": {
+    "sha": "5de07fd7",
+    "fields": {
+     "what": "A drone instrument for the FM-1. Three voices, each with a style, a free frequency and a link to the voice before it. Twelve LFOs with steps and loops, three disruptors (noise, chop, ring), and a delay, reverb and compressor after the voices.",
+     "category": "Synth",
+     "author": "Kevin Sint"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/bourdon-0d68a20c.w640.webp",
+     "file": "images/bourdon.webp",
+     "sha256": "f86fed1d1f53492cbf685535b986407780f4ac37d9c7f93669dbccea9e5416f2"
+    }
+   },
+   "tag": "Three-voice drone synth",
+   "site": "https://kevinsint.live/apps/bourdon/",
+   "overrides": [
+    "image"
+   ]
   },
   "burgerstudio": {
    "what": "Burger Studio turns the FM-1 into a sampler workstation, built on Felucca: a SAMPLE row on HOME with its own sampling and sample FX, a guitar-pedal-style looper (tap to overdub, hold to undo the last layer) and ROCK LIVE, a real rock kit for slicing. It comes with free Android apps: Burger Studio makes beats with the same sounds and sends samples to the FM-1, and 16 Track mixes and records the parts.",
@@ -280,6 +310,9 @@
    },
    "tag": "One-finger chords",
    "site": "https://swtdr34mz-afk.github.io/CHORD_RUN/emu/"
+  },
+  "chordism": {
+   "image": "images/chordism.png"
   },
   "clipper": {
    "tag": "SLOOP-family groovebox",
@@ -839,6 +872,33 @@
    "editor": "https://river.frasilsynth.com/",
    "port": "FRASIL FM-1"
   },
+  "freitakt": {
+   "what": "A Model:Cycles-style groovebox: 6 tracks with free polymeter and polyrhythm, parameter and machine locks, per-step note length, ARP/retrigger, a CHORD machine and MIDI out. A fork of Hortator.",
+   "category": "Groovebox",
+   "author": "StripedBear",
+   "image": "images/freitakt.png",
+   "hub_meta": {
+    "sha": "00a48bf0",
+    "fields": {
+     "what": "A Model:Cycles-style groovebox: 6 tracks with free polymeter and polyrhythm, parameter and machine locks, per-step note length, ARP/retrigger, a CHORD machine and MIDI out. A fork of Hortator.",
+     "category": "Groovebox",
+     "author": "StripedBear"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/freitakt-a5266ca3.w640.webp",
+     "file": "images/freitakt.webp",
+     "sha256": "dc0989bc7dd51431a03f300890c63ec6a20aaefb7f03ec627482e8bb0e1dd103"
+    }
+   },
+   "tag": "Six-track polymeter groovebox",
+   "site": "https://github.com/StripedBear/freitakt",
+   "overrides": [
+    "image"
+   ]
+  },
+  "gabberkix": {
+   "image": "images/gabberkix.png"
+  },
   "ghoulbox": {
    "tag": "Dungeon synth",
    "what": "Dungeon synth: a cathedral hall reverb, tape and crush, a hurdy-gurdy engine, choirs, organs and recorded psaltery and harp, an old-RPG screen with wall torches.",
@@ -1290,6 +1350,9 @@
    "tag": "Riffbox for rock and metal",
    "site": "https://github.com/HistoryOfSky/m-pyre",
    "beta": false
+  },
+  "mumble": {
+   "image": "images/mumble.png"
   },
   "mutabledreams": {
    "author": "Kid Bunka",
@@ -2229,6 +2292,9 @@
    "site": "https://aceyprime.github.io/zen-1/",
    "beta": false,
    "port": "ZEN-1 FM-1"
+  },
+  "zodiac": {
+   "image": "images/zodiac.png"
   }
  }
 }
