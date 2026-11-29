@@ -21,6 +21,26 @@
     }
    }
   },
+  "abyss": {
+   "what": "An experimental noise synth inspired by the APTBS x Death By Audio Synthesizer: three cross-modulating oscillators (FM, ring, sync, chaos), six noise types, a resonant filter, six drives, two PT2399-style feedback delays. Up to 4 voices, MIDI clock sync, TRS and USB MIDI, 14 sounds, 10 user slots.",
+   "category": "Synth",
+   "author": "Tentacle",
+   "image": "images/abyss.png",
+   "hub_meta": {
+    "sha": "22b10343",
+    "fields": {
+     "what": "An experimental noise synth inspired by the APTBS x Death By Audio Synthesizer: three cross-modulating oscillators (FM, ring, sync, chaos), six noise types, a resonant filter, six drives, two PT2399-style feedback delays. Up to 4 voices, MIDI clock sync, TRS and USB MIDI, 14 sounds, 10 user slots.",
+     "category": "Synth",
+     "author": "Tentacle"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/abyss-4a128b0a.png",
+     "file": "images/abyss.png",
+     "sha256": "4a128b0a114900731c3668c1e8ef191621728c35bfd1f607e17e4e7f12fb29b2"
+    }
+   },
+   "tag": "Experimental noise synth"
+  },
   "amb": {
    "tag": "Generative ambient",
    "what": "A generative ambient machine after Music for Airports: it plays itself from the start, breathing voices, bells on tape loops of unequal length, a gliding bass. You do not perform it, you tend it.",
@@ -76,6 +96,49 @@
    "image": "images/aurora.png",
    "port": "Felucca"
   },
+  "ba55": {
+   "what": "A bassline after the Erica Synths DB-01, with only what the DB-01 has: one VCO with sub and noise, BBD detune, overdrive, a Polivoks-style LP/BP filter, a drone-capable VCA, an LFO with 10 shapes, and its 64-step sequencer with accent, slide, mod track, pitch envelope and probability per step…",
+   "category": "Synth",
+   "author": "swtdr34mz",
+   "image": "images/ba55.webp",
+   "hub_meta": {
+    "sha": "8c387ff0",
+    "fields": {
+     "what": "A bassline after the Erica Synths DB-01, with only what the DB-01 has: one VCO with sub and noise, BBD detune, overdrive, a Polivoks-style LP/BP filter, a drone-capable VCA, an LFO with 10 shapes, and its 64-step sequencer with accent, slide, mod track, pitch envelope and probability per step…",
+     "category": "Synth",
+     "author": "swtdr34mz"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/ba55-cfb3c8bf.w640.webp",
+     "file": "images/ba55.webp",
+     "sha256": "cbbf1cae8d48818f73184acca68c9d60509997adebaa2ce927d1603171a0e684"
+    }
+   },
+   "tag": "Bassline, 64-step sequencer",
+   "site": "https://swtdr34mz-afk.github.io/BA-55/emu/"
+  },
+  "baile": {
+   "what": "A Brazilian funk tracker: tamborzao, Volt Mix, 150, mandelao and brega funk. Eight synthesised baile kits, six breaks to chop, an 808 bass with glides, tools that write each kit's funk, funk grooves and 64 live effects. In Portuguese, English or Spanish.",
+   "category": "Other",
+   "author": "saulofilho",
+   "image": "images/baile.webp",
+   "hub_meta": {
+    "sha": "6ecc76ab",
+    "fields": {
+     "what": "A Brazilian funk tracker: tamborzao, Volt Mix, 150, mandelao and brega funk. Eight synthesised baile kits, six breaks to chop, an 808 bass with glides, tools that write each kit's funk, funk grooves and 64 live effects. In Portuguese, English or Spanish.",
+     "category": "Other",
+     "author": "saulofilho"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/baile-54faf80c.w640.webp",
+     "file": "images/baile.webp",
+     "sha256": "2228ec67c9dd3c927b6fe32d18021eb615ab17bc163c39d013b2a13d9117354b"
+    }
+   },
+   "tag": "Brazilian funk tracker",
+   "site": "https://saulofilho.github.io/baile-fm1/en/",
+   "editor": "https://saulofilho.github.io/baile-fm1/samples.en.html"
+  },
   "berlinan": {
    "image": "images/berlinan.png",
    "author": "Jiří Píša",
@@ -122,6 +185,13 @@
    "image": "images/caravel.png",
    "editor": "https://bonszaimusic.github.io/caravel/webapp/editor/",
    "port": "Caravel"
+  },
+  "cardbox": {
+   "author": "Alex Wang",
+   "category": "Groovebox",
+   "tag": "Clip groovebox, timeline",
+   "what": "Record drums and four synth lanes straight onto a timeline, then edit the clips or launch them live. Has five synth engines, 128 sounds, and a card-table look.",
+   "image": "images/cardbox.png"
   },
   "carnacos": {
    "image": "images/carnacos.png",
@@ -190,6 +260,27 @@
     "warnings": []
    }
   },
+  "chord_run": {
+   "what": "One-finger chord player: a song's chords on the black keys, a scale-matched melody on the white keys (ASSIST lights the good notes). 17 songs, each with its own sounds and drums; thirteen drum styles; a 4-bar looper; a runner that runs while you play, with missions and characters to unlock.",
+   "category": "Chords",
+   "author": "swtdr34mz (based on Blop by Obsimo)",
+   "image": "images/chord_run.webp",
+   "hub_meta": {
+    "sha": "ca518458",
+    "fields": {
+     "what": "One-finger chord player: a song's chords on the black keys, a scale-matched melody on the white keys (ASSIST lights the good notes). 17 songs, each with its own sounds and drums; thirteen drum styles; a 4-bar looper; a runner that runs while you play, with missions and characters to unlock.",
+     "category": "Chords",
+     "author": "swtdr34mz (based on Blop by Obsimo)"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/chordrun-2fcb3eff.w640.webp",
+     "file": "images/chord_run.webp",
+     "sha256": "ffdb7fae02b3fa740d182bfe6f3810f16330dec16e716c1b39d3affe0cee1390"
+    }
+   },
+   "tag": "One-finger chords",
+   "site": "https://swtdr34mz-afk.github.io/CHORD_RUN/emu/"
+  },
   "clipper": {
    "tag": "SLOOP-family groovebox",
    "what": "A deep synth grown out of SLOOP: 23 engines and 407 sounds, from HYBRID (three oscillators, two filters, a mod matrix) to six-operator FM, wavetables, wave sequencing, a Juno and physical models; arp, step sequencer, MPE and a web editor for every parameter.",
@@ -200,6 +291,27 @@
    "image": "images/clipper.png",
    "editor": "https://isod89.github.io/clipper-fm1/webapp/editor/",
    "port": "Clipper"
+  },
+  "collapse": {
+   "what": "A physics drum machine inspired by Anukari: six instruments that are masses on springs (drum heads, snare wires, a cymbal plate, a bouncing ball, a resonator, a string), shaking each other, bouncing and drifting off the grid. MASS and CHAOS, per-instrument FM/GRAIN/FILTER, PITCH as time dilation…",
+   "category": "Drums",
+   "author": "swtdr34mz",
+   "image": "images/collapse.webp",
+   "hub_meta": {
+    "sha": "b160b4bf",
+    "fields": {
+     "what": "A physics drum machine inspired by Anukari: six instruments that are masses on springs (drum heads, snare wires, a cymbal plate, a bouncing ball, a resonator, a string), shaking each other, bouncing and drifting off the grid. MASS and CHAOS, per-instrument FM/GRAIN/FILTER, PITCH as time dilation…",
+     "category": "Drums",
+     "author": "swtdr34mz"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/collapse-842dccc0.w640.webp",
+     "file": "images/collapse.webp",
+     "sha256": "85777cb9e89c145704951d5985d4a3e63267b1c2a43bd6239e10091e7018ddd8"
+    }
+   },
+   "tag": "Physics drum machine",
+   "site": "https://swtdr34mz-afk.github.io/COLLAPSE/emu/"
   },
   "conductor": {
    "what": "A pocket symphony orchestra groovebox with strings, woodwinds, brass and percussion. Compose in piano roll or musical notation, conduct individual sections with articulations, dynamics and expression curves, and arrange patterns into complete pieces.",
@@ -232,6 +344,14 @@
    "beta": true,
    "image": "images/coralflower.png",
    "port": "CoralFlower FM-1"
+  },
+  "crt4": {
+   "author": "devrvega",
+   "category": "Groovebox",
+   "tag": "Nine consoles, one groove",
+   "what": "A four-track groovebox modelled on the sound of nine classic game machines. Each has its own sounds, effects, demo song and animated scene.",
+   "site": "https://devrvega.github.io/CRT-4/emu/",
+   "image": "images/crt4.png"
   },
   "csfm1": {
    "what": "An Elektron-style six-track groovebox for the FM-1, with Elektron Syntakt support. One-press quick-start loops, generators for acid lines, dub chords, held atmospheres and modular bleeps, trig conditions and locks, a DJ filter and FX pad, and the keys set the song's key. Built on JIANT FM.",
@@ -313,6 +433,27 @@
    "tag": "Arabic wedding keyboard",
    "site": "https://github.com/wissamsader/dabke",
    "beta": true
+  },
+  "dog5": {
+   "what": "A loud, live analog-style synth for the FM-1, made for the egg punk band DØGS. 32 patches in four chapters, a drive, BBD delay, spring and tape chain, a kill switch, tape stop and hold, and a street dog whose bark is your live waveform.",
+   "category": "Synth",
+   "author": "ZIGGY (DØGS)",
+   "image": "images/dog5.png",
+   "hub_meta": {
+    "sha": "7bd9c0c5",
+    "fields": {
+     "what": "A loud, live analog-style synth for the FM-1, made for the egg punk band DØGS. 32 patches in four chapters, a drive, BBD delay, spring and tape chain, a kill switch, tape stop and hold, and a street dog whose bark is your live waveform.",
+     "category": "Synth",
+     "author": "ZIGGY (DØGS)"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/dg5-5e9bd220.png",
+     "file": "images/dog5.png",
+     "sha256": "5e9bd220e8f5a80cc2b03fd15ac4a37c968cacdf973d9ef04e53b614b45e6fd6"
+    }
+   },
+   "tag": "Barking analog-style synth",
+   "site": "https://vincentzsk-prod.github.io/dog5/play/"
   },
   "drift": {
    "author": "FBNFRTG",
@@ -526,6 +667,27 @@
    "editor": "https://hugelton.github.io/Felucca/webapp/editor/",
    "port": "Felucca"
   },
+  "fikhs": {
+   "what": "Experimental synthesis after the Forge TME VHIKK X: twenty-two algorithms in three banks for drones, basses, textures and strange radios through a FIELD filter into a metallic DUNGEON or a diffuse REFLEKTA delay with a frequency shifter in its feedback. WARP, SPAN, MORPH, FUSE, SEED, SCAN, TIME…",
+   "category": "Synth",
+   "author": "swtdr34mz",
+   "image": "images/fikhs.webp",
+   "hub_meta": {
+    "sha": "9db7555a",
+    "fields": {
+     "what": "Experimental synthesis after the Forge TME VHIKK X: twenty-two algorithms in three banks for drones, basses, textures and strange radios through a FIELD filter into a metallic DUNGEON or a diffuse REFLEKTA delay with a frequency shifter in its feedback. WARP, SPAN, MORPH, FUSE, SEED, SCAN, TIME…",
+     "category": "Synth",
+     "author": "swtdr34mz"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/fikhs-36a0eab2.w640.webp",
+     "file": "images/fikhs.webp",
+     "sha256": "2cbac5c72c6c625f24250ebfa16fb4683bd8053393f4c9e07735d36b14e66c17"
+    }
+   },
+   "tag": "Drone and texture synth",
+   "site": "https://swtdr34mz-afk.github.io/FIKH-S/emu/"
+  },
   "fimba": {
    "tag": "Kalimba",
    "what": "A physically modelled kalimba: tines laid out like the real one, thumb-roll chords, mbira patterns, a sound hole to cover, grains, tape and a plate reverb. Play it in the browser first.",
@@ -554,6 +716,32 @@
    "site": "https://quixotic7.github.io/FIZZ/",
    "beta": true,
    "image": "images/fizz.png"
+  },
+  "fm1again": {
+   "what": "A garage groovebox with soft electric piano, sung syllables, chopped samples and drums. Build-ups, drops and black-key performance effects turn its grooves into a track. This version has no Wi-Fi, Link, Bluetooth or screensaver film.",
+   "category": "Groovebox",
+   "editor": "https://polarpatch.github.io/FM-1-Again/editor/",
+   "author": "PolarPatch",
+   "image": "images/fm1again.png",
+   "hub_meta": {
+    "sha": "731faf1b",
+    "fields": {
+     "what": "NEW! Plays via Wi-Fi to Ableton Note! Warm, rhythmic electronic music on the FM-1. Eight garage and house grooves with chords pumping under the kick; electric piano, sung syllables or your own chopped sample on the keys; pads for stutters and tape stops; ARP builds and drops. A black and white…",
+     "category": "Groovebox",
+     "editor": "https://polarpatch.github.io/FM-1-Again/editor/",
+     "author": "PolarPatch"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/fm1again-0c291c32.png",
+     "file": "images/fm1again.png",
+     "sha256": "0c291c3209b9cbf42acb5fd389b45ccae7747eeeb0da8a2a929cddae82cbea2b"
+    }
+   },
+   "tag": "Garage grooves, chops, drops",
+   "site": "https://polarpatch.github.io/FM-1-Again/",
+   "overrides": [
+    "what"
+   ]
   },
   "fmav1": {
    "what": "A semi-modular mono synth: VCO, self-oscillating 4-pole ladder filter, LFO, ADSR, VCA, wave folder, S+H, mixer and a patchbay with normals and dummy plugs. Four tracks on their own MIDI channels, MIDI clock sync, arpeggiator, chorus, delay and reverb, 90 sounds. Made for blind players too.",
@@ -715,6 +903,27 @@
    "tag": "Wavetable synthesizer",
    "site": "https://github.com/barnierg76/golf-fm1",
    "beta": false
+  },
+  "grain_piano": {
+   "what": "A granular grand piano: the Salamander grand broken into grains. 8 presets with two macros each, smart HOLD, backwards grains, halos, textures (rain, vinyl, sea), MEMORY, PULSE, key pressure and 15 scales, some between the keys.",
+   "category": "Synth",
+   "author": "swtdr34mz",
+   "image": "images/grain_piano.webp",
+   "hub_meta": {
+    "sha": "93b22bd3",
+    "fields": {
+     "what": "A granular grand piano: the Salamander grand broken into grains. 8 presets with two macros each, smart HOLD, backwards grains, halos, textures (rain, vinyl, sea), MEMORY, PULSE, key pressure and 15 scales, some between the keys.",
+     "category": "Synth",
+     "author": "swtdr34mz"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/grainpiano-9c9d7573.w640.webp",
+     "file": "images/grain_piano.webp",
+     "sha256": "cba56a3b08e5617034b54ce34d57b75bc1153d6529ead31bc9d6c79968a87a43"
+    }
+   },
+   "tag": "Granular grand piano",
+   "site": "https://swtdr34mz-afk.github.io/GRAIN_PIANO/emu/"
   },
   "grimm": {
    "image": "images/grimm.png",
@@ -1003,6 +1212,27 @@
    "port": "MONO2K FM-1",
    "beta": false
   },
+  "monsun": {
+   "what": "A mono synth after the Dreadbox Typhon: a WAVE knob that fades through oscillator combinations up to FM, a 24 dB ladder filter, three modulators with several destinations each, distortion, chorus/ensemble/flanger, delay and reverbs, a 32-step sequencer and STORM for width.",
+   "category": "Synth",
+   "author": "swtdr34mz",
+   "image": "images/monsun.webp",
+   "hub_meta": {
+    "sha": "14afeff7",
+    "fields": {
+     "what": "A mono synth after the Dreadbox Typhon: a WAVE knob that fades through oscillator combinations up to FM, a 24 dB ladder filter, three modulators with several destinations each, distortion, chorus/ensemble/flanger, delay and reverbs, a 32-step sequencer and STORM for width.",
+     "category": "Synth",
+     "author": "swtdr34mz"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/monsun-dc1712d4.w640.webp",
+     "file": "images/monsun.webp",
+     "sha256": "d1a96af297aa931040adc4ef120dd3b9d2490adeae3ecf7bac198a86a48dd03c"
+    }
+   },
+   "tag": "Mono synth with a storm",
+   "site": "https://swtdr34mz-afk.github.io/MONSUN/emu/"
+  },
   "mope1": {
    "image": "images/mope1.png",
    "author": "slothpallas",
@@ -1156,6 +1386,26 @@
     "what"
    ]
   },
+  "noeulim": {
+   "what": "Six ink-wash landscapes make ambient music as they move. A wave breaks, snow lands or a bird calls, and the scene answers in notes. Choose a mood, shape the sound with two knobs, or play along on the keys in Korean and other scales.",
+   "category": "Synth",
+   "author": "Uendeligh",
+   "image": "images/noeulim.webp",
+   "hub_meta": {
+    "sha": "68551175",
+    "fields": {
+     "what": "Six ink-wash landscapes make ambient music as they move. A wave breaks, snow lands or a bird calls, and the scene answers in notes. Choose a mood, shape the sound with two knobs, or play along on the keys in Korean and other scales.",
+     "category": "Synth",
+     "author": "Uendeligh"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/noeulim-246876a0.w640.webp",
+     "file": "images/noeulim.webp",
+     "sha256": "93e22ff7aa82912ce620b204a7780e4d110aa1e693926fdd7fd5b0b8453054c1"
+    }
+   },
+   "tag": "Ink landscapes that play"
+  },
   "nomansky": {
    "image": "images/nomansky.png",
    "author": "Hericdk",
@@ -1164,6 +1414,27 @@
    "what": "No Man Sky FM is a space adventure you play while you make music, built on SLOOP 2.7.1: one hand flies the ship with two knobs while the other plays the soundtrack. Land on planets, mine, fight sentinels and pirates, race, escort ships and warp between stars, while every SLOOP screen (four-track sequencer, engines, arp, FX) floats over the game.",
    "site": "https://hericdk.github.io/nomanskyFM/",
    "beta": true
+  },
+  "nyma": {
+   "what": "Keys that don't play notes: each turns the drone itself into a slowly fading granular layer. Four free-tuned voices, cross FM, a huge reverb with freeze and shimmer, 25 chords, 20 moods with living scenes. Just want a background drone? Turn on AUTO and it plays on by itself.",
+   "category": "Synth",
+   "author": "Tentacle",
+   "image": "images/nyma.webp",
+   "hub_meta": {
+    "sha": "de07e33f",
+    "fields": {
+     "what": "Keys that don't play notes: each turns the drone itself into a slowly fading granular layer. Four free-tuned voices, cross FM, a huge reverb with freeze and shimmer, 25 chords, 20 moods with living scenes. Just want a background drone? Turn on AUTO and it plays on by itself.",
+     "category": "Synth",
+     "author": "Tentacle"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/nyma-83b77f49.w640.webp",
+     "file": "images/nyma.webp",
+     "sha256": "92bffcbb735e232d4db3444925885e5b8230172c69bcc4fd701ef20ef4a5ca95"
+    }
+   },
+   "tag": "Four-voice drone synth",
+   "site": "https://tentacletunes.github.io/nyma/emu/"
   },
   "obervave": {
    "tag": "8-voice poly synth",
@@ -1174,6 +1445,27 @@
    "beta": false,
    "image": "images/obervave.png",
    "port": "Felucca"
+  },
+  "obscuraline": {
+   "what": "A mysterious train adventure built around the FM-1's keys, knobs and sound engine, blending driving, mechanical puzzles, synth jams and rhythm games. Journey around a synthwave loop, repair forgotten machines through sound and logic, and uncover the mystery at its heart.",
+   "category": "Other",
+   "author": "MammothCheese",
+   "image": "images/obscuraline.webp",
+   "hub_meta": {
+    "sha": "c8218a02",
+    "fields": {
+     "what": "A mysterious train adventure built around the FM-1's keys, knobs and sound engine, blending driving, mechanical puzzles, synth jams and rhythm games. Journey around a synthwave loop, repair forgotten machines through sound and logic, and uncover the mystery at its heart.",
+     "category": "Other",
+     "author": "MammothCheese"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/obscuraline-d566b57d.w640.webp",
+     "file": "images/obscuraline.webp",
+     "sha256": "b59c6f95ff4c79cc6acc11fdd380d1a4b5ff2930b3ae5db0ee777a3164059097"
+    }
+   },
+   "tag": "Synthwave train adventure",
+   "site": "https://mammothcheese.github.io/obscuraline/guide.html"
   },
   "obssynth": {
    "what": "A four-voice synthesizer: two oscillators per voice, each STD (8 waves), SUPER (7 detuned saws, squares, triangles or sines), WT or GRAIN; a 12/24 dB multimode filter, two ADSRs, two LFOs, unison, delay, reverb and chorus. 16 factory presets, 16 of yours. Play it in the browser first.",
@@ -1195,6 +1487,27 @@
    },
    "tag": "Four-voice synthesizer",
    "beta": false
+  },
+  "offworld": {
+   "what": "A drone synth in the spirit of 80s sci-fi film scores: colossal brass, endless reverb, rain on neon. Macro knobs on sweetspots, DRONE, EPIC, a low split the melody follows, GLIDE, key pressure, CUES, MEMORY, and eight night-city scenes on the screen that light up with your notes.",
+   "category": "Synth",
+   "author": "swtdr34mz",
+   "image": "images/offworld.webp",
+   "hub_meta": {
+    "sha": "f9c8b0dc",
+    "fields": {
+     "what": "A drone synth in the spirit of 80s sci-fi film scores: colossal brass, endless reverb, rain on neon. Macro knobs on sweetspots, DRONE, EPIC, a low split the melody follows, GLIDE, key pressure, CUES, MEMORY, and eight night-city scenes on the screen that light up with your notes.",
+     "category": "Synth",
+     "author": "swtdr34mz"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/offworld-ed8c46d1.w640.webp",
+     "file": "images/offworld.webp",
+     "sha256": "a4bc7d6a5267eff38028cae2c6243d78f4534f6564c116c3d4a600eef5cc7587"
+    }
+   },
+   "tag": "80s brass drone synth",
+   "site": "https://swtdr34mz-afk.github.io/OFFWORLD/emu/"
   },
   "orbit": {
    "tag": "Live groovebox",
@@ -1312,6 +1625,27 @@
    "image": "images/pond.png",
    "site": "https://github.com/superxor/amb-pond"
   },
+  "problem6": {
+   "what": "A 7-voice analogue-style polysynth in the spirit of the classic American analogue polys: two oscillators with continuously variable shape, hard sync and a sub-octave, a high-pass into a self-oscillating 4-pole low-pass, the classic POLY MOD, VINTAGE voice character (SELECT), VOICE SPREAD…",
+   "category": "Synth",
+   "author": "swtdr34mz",
+   "image": "images/problem6.webp",
+   "hub_meta": {
+    "sha": "50f04594",
+    "fields": {
+     "what": "A 7-voice analogue-style polysynth in the spirit of the classic American analogue polys: two oscillators with continuously variable shape, hard sync and a sub-octave, a high-pass into a self-oscillating 4-pole low-pass, the classic POLY MOD, VINTAGE voice character (SELECT), VOICE SPREAD…",
+     "category": "Synth",
+     "author": "swtdr34mz"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/prophet67-29b2ab4e.w640.webp",
+     "file": "images/problem6.webp",
+     "sha256": "6f30d62f292744c41d4f65a17744580222988544fda6d7c01428c00cb840abce"
+    }
+   },
+   "tag": "7-voice analogue-style poly",
+   "site": "https://swtdr34mz-afk.github.io/PROBLEM-6/emu/"
+  },
   "purplemonkey": {
    "tag": "For a small child",
    "what": "A first instrument for toddlers: random key bashing and knob turning are rewarded with dancing animated pets and little musical sequences. Press a key, any key.",
@@ -1385,6 +1719,27 @@
    "image": "images/rainbow.png",
    "editor": "https://joshbartlettband-web.github.io/felucca-rainbow/webapp/editor/",
    "port": "Felucca"
+  },
+  "rand": {
+   "what": "A raw percussion synth after the EDGE and DFAM: a Moog-style ladder filter, two VCOs with FM and sync, eight steps with a pitch and a velocity knob each, a clock that speeds up until the rhythm becomes a tone, and a patchbay on the keys with delay, reverb and crush.",
+   "category": "Drums",
+   "author": "swtdr34mz",
+   "image": "images/rand.webp",
+   "hub_meta": {
+    "sha": "28162566",
+    "fields": {
+     "what": "A raw percussion synth after the EDGE and DFAM: a Moog-style ladder filter, two VCOs with FM and sync, eight steps with a pitch and a velocity knob each, a clock that speeds up until the rhythm becomes a tone, and a patchbay on the keys with delay, reverb and crush.",
+     "category": "Drums",
+     "author": "swtdr34mz"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/rand-8025995f.w640.webp",
+     "file": "images/rand.webp",
+     "sha256": "33cf1390756195b42b793378fd655511b63f9cfe1b15e46393cec6bdc22eb12f"
+    }
+   },
+   "tag": "Percussion synth + patchbay",
+   "site": "https://swtdr34mz-afk.github.io/RAND/emu/"
   },
   "ravel": {
    "image": "images/ravel.png",
@@ -1550,6 +1905,27 @@
     }
    }
   },
+  "six_machines": {
+   "what": "A performance drum machine in the spirit of the Elektron boxes and the LXR-02: six synthesized machines with an FM drum and cymbals, four macro knobs each that rest on sweetspots, p-locks, conditions, retrigs, a master with compressor, reverb and delay, and live pads, mutes and FX, MIDI clock and…",
+   "category": "Drums",
+   "author": "swtdr34mz",
+   "image": "images/six_machines.webp",
+   "hub_meta": {
+    "sha": "32407292",
+    "fields": {
+     "what": "A performance drum machine in the spirit of the Elektron boxes and the LXR-02: six synthesized machines with an FM drum and cymbals, four macro knobs each that rest on sweetspots, p-locks, conditions, retrigs, a master with compressor, reverb and delay, and live pads, mutes and FX, MIDI clock and…",
+     "category": "Drums",
+     "author": "swtdr34mz"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/sixmachines-953f0701.w640.webp",
+     "file": "images/six_machines.webp",
+     "sha256": "ebc1fb7e75e2fa6e84cad8d110b21c7d6d214234b3dffa7c42fe7922ef8f4758"
+    }
+   },
+   "tag": "Six-voice drum machine",
+   "site": "https://swtdr34mz-afk.github.io/SIX_MACHINES/emu/"
+  },
   "skiff": {
    "tag": "Six-track groovebox",
    "what": "Six tracks of synths and drums with a groovebox's workflow: fourteen engines, a 64-step sequencer with chords, ratchets, trig conditions and locks, songs, PERFORM with scenes, six themes and a browser editor; FM6 sounds built from scratch on the unit. Built on Felucca, with most of Felucca 1.6.1's work brought over (the second core, MIDI LEARN, INSERT); Felucca's sounds and projects load. Also runs on the SMK-37 Pro. Coming from 1.x: 2.0 saves in new formats – update on Skiff's own page (it backs up and converts), or back up in its editor first.",
@@ -1633,6 +2009,30 @@
    "tag": "Synthesizer with 26 engines…",
    "site": "https://github.com/EberonLtd/stallion-fm1",
    "beta": false
+  },
+  "stranger_synth": {
+   "what": "Big detuned analogue-style sounds with a split keyboard, arpeggiator, one-finger chords, a heartbeat groove and tape effects. A small town at night reacts on screen as you play. This version cannot LINK to a second FM-1.",
+   "category": "Synth",
+   "author": "swtdr34mz",
+   "image": "images/stranger_synth.webp",
+   "hub_meta": {
+    "sha": "55b0d3b0",
+    "fields": {
+     "what": "A performance synth in the spirit of the 80s analogue film scores: walls of detuned saws, arps on either hand following MIDI clock, chords from one finger, a sidechain, a heartbeat as the groove, eight tape and VHS performance effects, LINK to a second FM-1 with SIX MACHINES. A small town at night…",
+     "category": "Synth",
+     "author": "swtdr34mz"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/strangersynth-8a656a7d.w640.webp",
+     "file": "images/stranger_synth.webp",
+     "sha256": "2fcabce804700940e06869acb5f0c5378d4ad6e705abefd0523afdb20278d694"
+    }
+   },
+   "tag": "80s film-score synth",
+   "site": "https://swtdr34mz-afk.github.io/STRANGER_SYNTH/emu/",
+   "overrides": [
+    "what"
+   ]
   },
   "sy1": {
    "tag": "Synth1-inspired polysynth…",
@@ -1765,6 +2165,28 @@
    "beta": false,
    "image": "images/viscera.png",
    "site": "https://de-pattern.github.io/viscera/manual.html"
+  },
+  "volna": {
+   "what": "A wavetable synth for the FM-1 with three oscillators per voice, two filters, a modulation matrix, two effects slots and a step arpeggiator with a pattern per patch.",
+   "category": "Synth",
+   "editor": "https://soundplayground.twc1.net/fm1-firmwares/volna/#editor",
+   "image": "images/volna.webp",
+   "hub_meta": {
+    "sha": "0639b97a",
+    "fields": {
+     "what": "A wavetable synth for the FM-1 with three oscillators per voice, two filters, a modulation matrix, two effects slots and a step arpeggiator with a pattern per patch.",
+     "category": "Synth",
+     "editor": "https://soundplayground.twc1.net/fm1-firmwares/volna/#editor"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/volna-c198a1a7.w640.webp",
+     "file": "images/volna.webp",
+     "sha256": "23eaf998de566b0900a9e866fc7c3b570fb4bf64f4ff0c2f3d668ba043508553"
+    }
+   },
+   "author": "MaxMaximoff",
+   "tag": "Wavetable synth + arp",
+   "site": "https://soundplayground.twc1.net/fm1-firmwares/volna/"
   },
   "x0x": {
    "tag": "909, 808 and 303s",
