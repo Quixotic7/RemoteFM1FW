@@ -642,6 +642,27 @@
     "warnings": []
    }
   },
+  "elixir": {
+   "what": "Deep drum synth and sequencer that ports the Erica Synths LXR-02 and adds 22 more sound engines, generative sequencing, extensive randomization & modulation, live performance tricks, MIDI control of 300 parameters with Launchpad and Launch Control maps (see website), and 8-channel USB audio.",
+   "category": "Drums",
+   "author": "Dan Majka",
+   "image": "images/elixir.webp",
+   "hub_meta": {
+    "sha": "b7ec4d11",
+    "fields": {
+     "what": "Deep drum synth and sequencer that ports the Erica Synths LXR-02 and adds 22 more sound engines, generative sequencing, extensive randomization & modulation, live performance tricks, MIDI control of 300 parameters with Launchpad and Launch Control maps (see website), and 8-channel USB audio.",
+     "category": "Drums",
+     "author": "Dan Majka"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/elixir-be282a31.w640.webp",
+     "file": "images/elixir.webp",
+     "sha256": "93110ef9809fe985fc0a71390efff3253c64822b54460f28da5981d861a8ba5e"
+    }
+   },
+   "tag": "Deep drum synth & sequencer",
+   "site": "https://dmajka.github.io/elixir/"
+  },
   "etch": {
    "image": "images/etch.png",
    "author": "Joppe Sikken",
