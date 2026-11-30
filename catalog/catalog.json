@@ -661,7 +661,10 @@
     }
    },
    "tag": "Deep drum synth & sequencer",
-   "site": "https://dmajka.github.io/elixir/"
+   "site": "https://dmajka.github.io/elixir/",
+   "overrides": [
+    "tag"
+   ]
   },
   "etch": {
    "image": "images/etch.png",
@@ -914,7 +917,8 @@
    "tag": "Six-track polymeter groovebox",
    "site": "https://github.com/StripedBear/freitakt",
    "overrides": [
-    "image"
+    "image",
+    "tag"
    ]
   },
   "gabberkix": {
