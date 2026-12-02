@@ -25,7 +25,7 @@ shows them under About), and the exact source it was built from.
 | `a22-0.7.2.rfm1` | A22 0.7.2 | A22 (abektes), from h1 by Jake Handy | MIT | [abektes/a22](https://github.com/abektes/a22/tree/435039057b1374ec5df5584b6a6d14e8e8ed5817) |
 | `abyss-1.0.1.rfm1` | ABYSS 1.0.1 | Szabolcs (Tentacletunes), Leo Kuroshita (Hügelton Instruments) | GPL-3.0-only | [Tentacletunes/abyss](https://github.com/Tentacletunes/abyss/tree/7e8440b6bedb3f1b045099b8013b7f115329c596) |
 | `after_images-3.10.rfm1` | AFTER IMAGES 3.10 | TheGrizard | MPL-2.0 | [TheGrizard/After-Images](https://github.com/TheGrizard/After-Images/tree/aaebada4e4312be72038dd4db0afa24a90e0cbcf) |
-| `amb-1.3.2.rfm1` | AMB-1 1.3.2 | Charles Vestal | MPL-2.0 | [charlesvestal/fm1-amb](https://github.com/charlesvestal/fm1-amb/tree/7c538516d6c52216ff4c8a4881cf2f0dcb07c44b) |
+| `amb-1.3.3.rfm1` | AMB-1 1.3.3 | Charles Vestal | MPL-2.0 | [charlesvestal/fm1-amb](https://github.com/charlesvestal/fm1-amb/tree/b552bd0b62843894b737e43c90c63b323fb409ca) |
 | `amenity-2.1.1.rfm1` | AMENITY 2.1.1 | Presethead | GPL-3.0-only | [ejtb76/amenity](https://github.com/ejtb76/amenity/tree/f60470cb90ddf7fcdc7240d4c21d86c29675ec67) |
 | `arcticscream-2.1.9.rfm1` | Arctic Scream p0larpatch 2.1.9 | PolarPatch | GPL-3.0-only | [PolarPatch/Arctic-scream-FM-1](https://github.com/PolarPatch/Arctic-scream-FM-1/tree/8e604f16462416b7b3768277d15e337be73a225d) |
 | `aurora-0.8.0.rfm1` | AURORA 0.8.0 | twochannels | GPL-3.0-only | [twochannels/AURORA](https://github.com/twochannels/AURORA/tree/45b231a8efaa30b6c20cd8aade5c5e25bca40514) |
@@ -43,14 +43,14 @@ shows them under About), and the exact source it was built from.
 | `chipbox-1.5.5.rfm1` | Chipbox 1.5.5 | pbarilla | GPL-3.0-only | [pbarilla/chipbox](https://github.com/pbarilla/chipbox/tree/a51c318a22bf30965322fa095d247eb90179ffaa) |
 | `choralroot-0.46.rfm1` | ChoralRoot 0.46 | Quixotic7 | GPL-3.0-only | [Quixotic7/ChoralRootFM1](https://github.com/Quixotic7/ChoralRootFM1/tree/47a2d8048fb43b35a667135836bce46da7310ad9) |
 | `chord_run-2.6.rfm1` | CHORD RUN 2.6 | swtdr34mz (based on Blop by Obsimo) | GPL-3.0-only | [swtdr34mz-afk/CHORD_RUN](https://github.com/swtdr34mz-afk/CHORD_RUN/tree/5b6573b82c4d8296efbdf460c7b00e9efd44d3b0) |
-| `chordism-0.9.rfm1` | CHORDISM 0.9 | Charles Vestal | MPL-2.0 | [charlesvestal/fm1-chordism](https://github.com/charlesvestal/fm1-chordism/tree/bece6f60616798e983e36eea26ee10b1db89a1a9) |
+| `chordism-0.9.1.rfm1` | CHORDISM 0.9.1 | Charles Vestal | MPL-2.0 | [charlesvestal/fm1-chordism](https://github.com/charlesvestal/fm1-chordism/tree/88493194b6644f52be29f0fe852395a7462e5fb6) |
 | `clipper-1.3.1.rfm1` | Clipper 1.3.1 † | isod89 | GPL-3.0-only (+ the Hügelton icons, all rights reserved) | [isod89/clipper-fm1](https://github.com/isod89/clipper-fm1/tree/7bc15a950a8b3fd51aec280514905448e4faaf1b) |
 | `collapse-0.5.0.rfm1` | COLLAPSE 0.5.0 | swtdr34mz | MPL-2.0 | [swtdr34mz-afk/COLLAPSE](https://github.com/swtdr34mz-afk/COLLAPSE/tree/1e97b7307963bebd499ed9636246274ba3bf36fc) |
 | `conductor-1.0.rfm1` | CONDUCTOR 1.0 | MammothCheese | GPL-3.0-only | [MammothCheese/conductor](https://github.com/MammothCheese/conductor/tree/a74fb5ac43fc9f7ce4fac21c7066492396ad3636) |
 | `coralflower-0.7.1.rfm1` | CoralFlower 0.7.1 | FicusFicusov | GPL-3.0-only | [FicusFicusov/CoralFlower](https://github.com/FicusFicusov/CoralFlower/tree/46790b943bdb5e4143212d83dc495c832eefdbb8) |
 | `crt4-1.0.0.rfm1` | CRT-4 1.0.0 | devrvega | GPL-3.0-only | [devrvega/CRT-4](https://github.com/devrvega/CRT-4/tree/661fc79dcbe8d49655b6a3d2cd5c589fbeea33e8) |
 | `csfm1-0.20.0.rfm1` | cursed os 0.20.0 | cursedsound, juanjiant-bit (JIANT), Leo Kuroshita (Hügelton Instruments) (Felucca) | GPL-3.0-only | [cursedsound-music/CS_FM1](https://github.com/cursedsound-music/CS_FM1/tree/d4415c3f08846046d5c8950828b3188e59dc2557) |
-| `ctl-1.0.3.rfm1` | CTL-1 1.0.3 | Charles Vestal | MPL-2.0 | [charlesvestal/fm1-ctl](https://github.com/charlesvestal/fm1-ctl/tree/9bb5abcc6ef6e0af803a868ecda166e76e90d8d6) |
+| `ctl-1.1.1.rfm1` | CTL-1 1.1.1 | Charles Vestal | MPL-2.0 | [charlesvestal/fm1-ctl](https://github.com/charlesvestal/fm1-ctl/tree/57fac24b5c1c6f1d013f655cdc703e17ca0120f9) |
 | `cultbox-1.2.rfm1` | CULTBOX 1.2 † | beatcult | GPL-3.0-only | [beatcult/CULTBOX](https://github.com/beatcult/CULTBOX/tree/c35e403955b166b62b3ea09831087ec8595c5795) |
 | `dabke-0.18.rfm1` | DABKE 0.18 | STUDIOMORPHIK (wissamsader) | MPL-2.0 | [wissamsader/dabke](https://github.com/wissamsader/dabke/tree/b7ba61ba425cd42bd0dd20bed3d9e81f5390563a) |
 | `dog5-0.5.1.rfm1` | DØG-5 0.5.1 | ZIGGY (DØGS) | GPL-3.0-only | [vincentzsk-prod/dog5](https://github.com/vincentzsk-prod/dog5/tree/c7942bd4a88999287caedef88b7b9c3ad8e48622) |
@@ -62,7 +62,7 @@ shows them under About), and the exact source it was built from.
 | `dungeontracker-1.5.rfm1` | Dungeon Tracker 1.5 | BourbonWX | GPL-3.0-only | [BourbonWX/Dungeon-Tracker](https://github.com/BourbonWX/Dungeon-Tracker/tree/4e43c2f34899237f685a10999b00213644aef394) |
 | `dx747-0.1.rfm1` | DX747 0.1 † | Esben von Buchwald | GPL-3.0-only | [esbenvb/fm1-dx747](https://github.com/esbenvb/fm1-dx747/tree/bbae5d4a2222830ac5c9265a41f83dbde6982694) |
 | `echofield-0.2.15.rfm1` | ECHOFIELD 0.2.15 | Philip Bos | MIT | [Philip-Bos/echofield-fm1](https://github.com/Philip-Bos/echofield-fm1/tree/31ef0a0d43b837918f4cacd907aed2b917e3f90b) |
-| `elasticat-0.6.97.rfm1` | Elasticat 0.6.97 ‡ | Quixotic7 | GPL-3.0-only | [Quixotic7/elasticatfm1](https://github.com/Quixotic7/elasticatfm1/tree/8b33de6a9f80b256a4adc42404c4d99ab3c5d9de) |
+| `elasticat-0.6.98.rfm1` | Elasticat 0.6.98 ‡ | Quixotic7 | GPL-3.0-only | [Quixotic7/elasticatfm1](https://github.com/Quixotic7/elasticatfm1/tree/822c67b24d7762201a9c67aa7354eec5293d3ff8) |
 | `elixir-1.5.4.rfm1` | Elixir 1.5.4 † | Dan Majka | GPL-3.0-only | [dmajka/elixir](https://github.com/dmajka/elixir/tree/243d14a71f3d4dc4ae7a63b2bb91a4042f89149a) |
 | `etch-1.88.rfm1` | ETCH 1.88 | SikkenWorks (Joppe Sikken), Leo Kuroshita (Hügelton Instruments) | GPL-3.0-only | [SikkenWorks/ETCH](https://github.com/SikkenWorks/ETCH/tree/2eaaad834f153f64dfae0b910e664e17acbb6901) |
 | `evilgenius-0.1.4.rfm1` | EVILGENIUS 0.1.4 † | Michael P Jones (Quixotic7) | MPL-2.0 | [Quixotic7/evilgenius](https://github.com/Quixotic7/evilgenius/tree/28995448d136b4949c6325a59bff09f96f07a72c) |
@@ -99,7 +99,7 @@ shows them under About), and the exact source it was built from.
 | `kris_jangle-0.15.rfm1` | KRIS JANGLE 0.15 | w33tSnx | MPL-2.0 | [doohinkus/kris-jangle](https://github.com/doohinkus/kris-jangle/tree/63c26f744499ca5168500722cbc2dc807dd21c99) |
 | `kwasub-1.1.03.rfm1` | K-WASUB 1.1.03 | Guizmoh | GPL-3.0-only | [Guizmoh/K-WASUB_Firmware_for_FM1](https://github.com/Guizmoh/K-WASUB_Firmware_for_FM1/tree/83f6a14f0802de3e11b3a70382bd2308561c2d6e) |
 | `loafbreaker-0.9.99.rfm1` | LOAF BREAKER 0.9.99 † | FLEXOR, Laurens Profittlich (CHOPPAH) | MPL-2.0 | [FLEXOR-R/loaf-breaker](https://github.com/FLEXOR-R/loaf-breaker/tree/261843b5ef4fe73afc4e613dc04d02e4017bf065) |
-| `loom-0.20.1.rfm1` | LOOM-8 0.20.1 † | Charles Vestal | GPL-3.0-only | [charlesvestal/fm1-loom](https://github.com/charlesvestal/fm1-loom/tree/329994831dfaa9bc0f1855938833071883d994b2) |
+| `loom-0.20.3.rfm1` | LOOM-8 0.20.3 † | Charles Vestal | GPL-3.0-only | [charlesvestal/fm1-loom](https://github.com/charlesvestal/fm1-loom/tree/e50c0d0d4edca6265e5b26bd87dc6ec4d536a616) |
 | `matryoshka-1.30.1.rfm1` | Matryoshka 1.30.1 | michael glaviano (glvno), morgulbrut | GPL-3.0-only | [glvno/matryoshka](https://github.com/glvno/matryoshka/tree/c582ecba52f4063acb67221bce7dbefdeff36ce2) |
 | `melodee-1.6.1.rfm1` | Melodee 1.6.1 | Kerem Kilic (Ellic Studio) | GPL-3.0-only (+ Apache-2.0, BSD-3-Clause, MIT, MPL-2.0, OFL-1.1 parts: its LICENSING.md) | [keremimo/melodee](https://github.com/keremimo/melodee/tree/165d177a425944f3d30b0b669255a6ed0050c3a5) |
 | `mightyarp-1.5.rfm1` | Mighty Arp 1.5 | Nick Culbertson | MPL-2.0 | [NickCulbertson/FM1-Mighty-Arp](https://github.com/NickCulbertson/FM1-Mighty-Arp/tree/1283d872b3fd3e88b701b9f53fa9cd4db4c24162) |
@@ -180,17 +180,17 @@ shows them under About), and the exact source it was built from.
 **Build provenance** (each file's `built_by`):
 
 - `after_images-3.10.rfm1`: built by the author (fm1-base b4bdfc4 tools/build.py --rfm1, emcc 6.0.10), their release [v3.10](https://github.com/TheGrizard/After-Images/releases/tag/v3.10), unchanged
-- `amb-1.3.2.rfm1`: built by the author (fm1-base 3ae2a65 tools/build.py --rfm1, emcc 6.0.10), their release [v1.3.2](https://github.com/charlesvestal/fm1-amb/releases/tag/v1.3.2), unchanged
+- `amb-1.3.3.rfm1`: built by the author (fm1-base 97bb325 tools/build.py --rfm1, emcc 6.0.10), their release [v1.3.3](https://github.com/charlesvestal/fm1-amb/releases/tag/v1.3.3), unchanged
 - `amenity-2.1.1.rfm1`: built by the author (fm1-base 317cb86 tools/build.py --rfm1, emcc 6.0.10), their release https://github.com/ejtb76/amenity, unchanged
 - `bass_something_2-0.9.4.rfm1`: built by the author (fm1-base bda9a63 tools/build.py --rfm1, emcc 6.0.12-git), their release [v0.9.4](https://github.com/imijes/bass-something-2/releases/tag/v0.9.4), unchanged
-- `chordism-0.9.rfm1`: built by the author (fm1-base 40c28de tools/build.py --rfm1, emcc 6.0.10), their release [v0.9](https://github.com/charlesvestal/fm1-chordism/releases/tag/v0.9), unchanged
-- `ctl-1.0.3.rfm1`: built by the author (fm1-base 3ae2a65 tools/build.py --rfm1, emcc 6.0.10), their release [v1.0.3](https://github.com/charlesvestal/fm1-ctl/releases/tag/v1.0.3), unchanged
+- `chordism-0.9.1.rfm1`: built by the author (fm1-base 97bb325 tools/build.py --rfm1, emcc 6.0.10), their release [v0.9.1](https://github.com/charlesvestal/fm1-chordism/releases/tag/v0.9.1), unchanged
+- `ctl-1.1.1.rfm1`: built by the author (fm1-base d5d27c6 tools/build.py --rfm1, emcc 6.0.10), their release [v1.1.1](https://github.com/charlesvestal/fm1-ctl/releases/tag/v1.1.1), unchanged
 - `dubwise-0.4.2.rfm1`: built by the author (fm1-base b0976f2 tools/build.py --rfm1, emcc 6.0.10), their release [v0.4.2](https://github.com/DocRuzzy/dubwise-fm/releases/tag/v0.4.2), unchanged
 - `fmlarynx-0.4.2.rfm1`: built by the author (fm1-base 317cb86 tools/build.py --rfm1, emcc 6.0.10), their release [v0.4.2](https://github.com/ejtb76/FMLarynx/releases/tag/v0.4.2), unchanged
 - `frasil-3.4.1.rfm1`: built by the author (fm1-base 0246d85 tools/build.py --rfm1, emcc 6.0.12), their release [v3.4.1](https://github.com/styvesgoupil/frasil/releases/tag/v3.4.1), unchanged
 - `gabberkix-1.1.0.rfm1`: built by the author (fm1-base 317cb86 tools/build.py --rfm1, emcc 6.0.10), their release [v1.1.0](https://github.com/ejtb76/gabberkix/releases/tag/v1.1.0), unchanged
 - `kris_jangle-0.15.rfm1`: built by the author (fm1-base 63c26f7 tools/build.py --rfm1, emcc 6.0.10), their release https://github.com/doohinkus/kris-jangle, unchanged
-- `loom-0.20.1.rfm1`: built by the author (fm1-base b90ad47 tools/build.py --rfm1, emcc 6.0.10), their release [v0.20.1](https://github.com/charlesvestal/fm1-loom/releases/tag/v0.20.1), unchanged
+- `loom-0.20.3.rfm1`: built by the author (fm1-base 97bb325 tools/build.py --rfm1, emcc 6.0.10), their release [v0.20.3](https://github.com/charlesvestal/fm1-loom/releases/tag/v0.20.3), unchanged
 - `mumble-0.1.1.rfm1`: built by the author (fm1-base 565fafe tools/build.py --rfm1, emcc 6.0.10), their release [v0.1.1](https://github.com/kdziamura/fm1-mumble/releases/tag/v0.1.1), unchanged
 - `pond-0.1.2.rfm1`: built by the author (fm1-base c8e0599 tools/build.py --rfm1, emcc 6.0.10), their release [v0.1.2](https://github.com/superxor/amb-pond/releases/tag/v0.1.2), unchanged
 - `samsara-1.0.0.rfm1`: built by the author (fm1-base f88dab1 tools/build.py --rfm1, emcc 6.0.10), their release [v1.0.0](https://github.com/tomorrowsman/fm1-samsara/releases/tag/v1.0.0), unchanged
@@ -210,7 +210,7 @@ shows them under About), and the exact source it was built from.
 - FM1VST 0.6.2, commit [`360e5ea`](https://github.com/Quixotic7/FM1VST/tree/360e5ea4019b7a9bc0bc420adbb5cc10d4cf185a), Emscripten 6.0.13: `drumlab-0.1.3-beta.rfm1`
 - FM1VST 0.6.2, commit [`9cd0af7`](https://github.com/Quixotic7/FM1VST/tree/9cd0af7f98de9b8f940f64bbb6e649d6494705f8), Emscripten 6.0.13: `duell-1.3.7.rfm1`
 - FM1VST 0.6.2, commit [`6abdbf5`](https://github.com/Quixotic7/FM1VST/tree/6abdbf5e6994fa0b56bbbea5354320ded88b99da), Emscripten 6.0.13: `dx747-0.1.rfm1`
-- FM1VST 0.6.2, commit [`2063b26`](https://github.com/Quixotic7/FM1VST/tree/2063b26fe3f596086422af7796ad17df4287d91e), Emscripten 6.0.13: `elasticat-0.6.97.rfm1`
+- FM1VST 0.6.2, branch `rfm1-manager`, commit [`275fba0`](https://github.com/Quixotic7/FM1VST/tree/275fba01ffcd5442c7960d4a7a29001ea1cf60bd), Emscripten 6.0.13: `elasticat-0.6.98.rfm1`
 - FM1VST 0.6.2, branch `rfm1-manager`, commit [`b734b7d`](https://github.com/Quixotic7/FM1VST/tree/b734b7d2ad3d48a14e7f2cd8e153aa5d0a97c070), Emscripten 6.0.13: `elixir-1.5.4.rfm1`
 - FM1VST 0.6.2, commit [`7b08318`](https://github.com/Quixotic7/FM1VST/tree/7b08318f3947f61bb71df5c87835eb9f151a3afd), Emscripten 6.0.13: `etch-1.88.rfm1`, `mnm1-1.0.1.rfm1`, `modelar-0.3.rfm1`, `vector37-0.3.2.rfm1`
 - FM1VST 0.6.2, commit [`09a04c9`](https://github.com/Quixotic7/FM1VST/tree/09a04c98597b9e1e9d48288c948edb70b240f0d7), Emscripten 6.0.13: `felucca-1.8.4.rfm1`
