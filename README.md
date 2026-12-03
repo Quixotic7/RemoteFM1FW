@@ -192,7 +192,6 @@ shows them under About), and the exact source it was built from.
 - `frasil-3.4.1.rfm1`: built by the author (fm1-base 0246d85 tools/build.py --rfm1, emcc 6.0.12), their release [v3.4.1](https://github.com/styvesgoupil/frasil/releases/tag/v3.4.1), unchanged
 - `gabberkix-1.1.0.rfm1`: built by the author (fm1-base 317cb86 tools/build.py --rfm1, emcc 6.0.10), their release [v1.1.0](https://github.com/ejtb76/gabberkix/releases/tag/v1.1.0), unchanged
 - `kris_jangle-0.15.rfm1`: built by the author (fm1-base 63c26f7 tools/build.py --rfm1, emcc 6.0.10), their release [v0.15](https://github.com/doohinkus/kris-jangle/releases/tag/v0.15), unchanged
-- `loom-0.22.1.rfm1`: built by the author (fm1-base 0a31f39 tools/build.py --rfm1, emcc 6.0.10), their release [v0.22.1](https://github.com/charlesvestal/fm1-loom/releases/tag/v0.22.1), unchanged
 - `mumble-0.1.1.rfm1`: built by the author (fm1-base 565fafe tools/build.py --rfm1, emcc 6.0.10), their release [v0.1.1](https://github.com/kdziamura/fm1-mumble/releases/tag/v0.1.1), unchanged
 - `pond-0.1.2.rfm1`: built by the author (fm1-base c8e0599 tools/build.py --rfm1, emcc 6.0.10), their release [v0.1.2](https://github.com/superxor/amb-pond/releases/tag/v0.1.2), unchanged
 - `samsara-1.0.0.rfm1`: built by the author (fm1-base f88dab1 tools/build.py --rfm1, emcc 6.0.10), their release [v1.0.0](https://github.com/tomorrowsman/fm1-samsara/releases/tag/v1.0.0), unchanged
@@ -235,6 +234,7 @@ shows them under About), and the exact source it was built from.
 - FM1VST 0.6.2, commit [`0999d14`](https://github.com/Quixotic7/FM1VST/tree/0999d14d7a6529ce4c028abd0e24ddad46f25521), Emscripten 6.0.13: `karma-3.1.6.rfm1`
 - FM1VST 0.6.2, commit [`3602685`](https://github.com/Quixotic7/FM1VST/tree/3602685c5d3d9d222d9058b88fae633cb3d9191f), Emscripten 6.0.13: `kwasub-1.1.03.rfm1`
 - FM1VST 0.6.2, commit [`b1af218`](https://github.com/Quixotic7/FM1VST/tree/b1af2182f098981a64f5e6df37c446e7a2efd15f), Emscripten 6.0.13: `loafbreaker-0.9.115.rfm1`
+- FM1VST 0.6.2, branch `rfm1-manager`, commit [`21d2537`](https://github.com/Quixotic7/FM1VST/tree/21d25370e6bdd5638fdf288bcad21da05f01e439), Emscripten 6.0.13: `loom-0.22.1.rfm1`
 - FM1VST 0.6.2, commit [`96d92b0`](https://github.com/Quixotic7/FM1VST/tree/96d92b0bdefabbb6f9e2a3a99a1592fc55e54243), Emscripten 6.0.13: `matryoshka-1.34.0.rfm1`
 - FM1VST 0.6.2, commit [`bb6677c`](https://github.com/Quixotic7/FM1VST/tree/bb6677c16525094eea42e00394782c0fec171507), Emscripten 6.0.13: `modularkoi-0.1.rfm1`
 - FM1VST 0.6.2, commit [`63b37c3`](https://github.com/Quixotic7/FM1VST/tree/63b37c3dd650f04caea785783aada7e9f24f51ba), Emscripten 6.0.13: `mope1-0.5.0.rfm1`
