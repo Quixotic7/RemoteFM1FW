@@ -88,6 +88,7 @@ export const slugOf = (m) => (/^https:\/\/github\.com\/([^/@\s]+\/[^/@\s]+?)(?:\
 // call; the manager has the same list, RFM1Manager lib/authorrfm1.js AUTHOR_RFM1_HOLD)
 export const HOLD = {
   evilgenius: "held on FM1VST's build (owner, 2026-11-15): fm1-base's --rfm1 host (host/rfm1.c) gives SysEx to its screen reader only, so the app never answers its manager",
+  loom: "held on FM1VST's build (owner, 2026-12-03): the author's --rfm1 build gives SysEx to its screen reader only, so LOOM-8's samples page gets no answer (7D 46 4C)",
 };
 export const isOurBuild = (m) => /^FM1VST /.test(m?.built_by || "");
 const digestSha = (a) => (a?.digest && a.digest.startsWith("sha256:") ? a.digest.slice(7).toLowerCase() : null);
