@@ -93,6 +93,7 @@ shows them under About), and the exact source it was built from.
 | `hawkchua-2.1.7.rfm1` | HAWK CHUA 2.1.7 | plieuwski, Leo Kuroshita (Hügelton Instruments) | GPL-3.0-only | [Plieuw/hawk-chua](https://github.com/Plieuw/hawk-chua/tree/73d0c80517e028cce6e02d200a8f8fbfbfd8af76) |
 | `hortator-1.0.1.rfm1` | Hortator 1.0.1 † | DEADACTIVE, Leo Kuroshita (Hügelton Instruments) | GPL-3.0-only | [deadactive/hortator](https://github.com/deadactive/hortator/tree/c8cca2ce9a6a1ba5a055ef3bd4aadc9ef5237bb4) |
 | `hyp1-1.5.54.rfm1` | HYP-1 1.5.54 | RedtailWorks | GPL-3.0-only | [RustyPawz/fm1-HYP1](https://github.com/RustyPawz/fm1-HYP1/tree/57c456db61826331d356458c9c1a136517da7cbf) |
+| `infekt-1.19.8.rfm1` | InfeKt-FM1 1.19.8 † | J0KERPACK | GPL-3.0-only | [j0kerpack/InfeKt-FM1](https://github.com/j0kerpack/InfeKt-FM1/tree/40a46a7d7ebbff677be64a88d08b361e10e3abbc) |
 | `jamesos-1.0b.rfm1` | JamesOS 1.0b | Aaron Grando | GPL-3.0-only | [aarongrando/JamesOS](https://github.com/aarongrando/JamesOS/tree/c630fe1012ece956c7f3d7b8f18908916d9f48ec) |
 | `jiant-10.26.rfm1` | JIANT FM 10.26 | juanjiant-bit | GPL-3.0-only | [juanjiant-bit/JIANT](https://github.com/juanjiant-bit/JIANT/tree/5db7ffcd2185030ca776404c990c58f2ed54f822) |
 | `karma-3.1.6.rfm1` | KARMA 3.1.6 † | Ariel Muchnik | GPL-3.0-only (+ the Hügelton icons, all rights reserved) | [eatyourgreensstudio-dotcom/karma-fm1](https://github.com/eatyourgreensstudio-dotcom/karma-fm1/tree/1d67ab98475b598263bc38fc43b57742202bcd96) |
@@ -229,6 +230,7 @@ shows them under About), and the exact source it was built from.
 - FM1VST 0.6.2, commit [`3e34404`](https://github.com/Quixotic7/FM1VST/tree/3e344044eb51a79744be71f6a6628ad09b82fab0), Emscripten 6.0.13: `hadal1-1.0.1.rfm1`
 - FM1VST 0.6.2, commit [`c1e3b8d`](https://github.com/Quixotic7/FM1VST/tree/c1e3b8dc70fd976eb0069150415220b794648330), Emscripten 6.0.13: `hawkchua-2.1.7.rfm1`
 - FM1VST 0.6.2, commit [`584fa0c`](https://github.com/Quixotic7/FM1VST/tree/584fa0cd38a4d804f4d927d9e99c03439d0bee80), Emscripten 6.0.13: `hortator-1.0.1.rfm1`
+- FM1VST 0.6.2, branch `rfm1-manager`, commit [`5564f2e`](https://github.com/Quixotic7/FM1VST/tree/5564f2e738f4a1e028d91771296763fd9aa67295), Emscripten 6.0.13: `infekt-1.19.8.rfm1`
 - FM1VST 0.6.2, commit [`ea5e604`](https://github.com/Quixotic7/FM1VST/tree/ea5e6043a3dedc92cc1079ab4c2ce4c5494b583a), Emscripten 6.0.13: `jiant-10.26.rfm1`, `pigeon-0.4.1.rfm1`
 - FM1VST 0.6.2, commit [`0999d14`](https://github.com/Quixotic7/FM1VST/tree/0999d14d7a6529ce4c028abd0e24ddad46f25521), Emscripten 6.0.13: `karma-3.1.6.rfm1`
 - FM1VST 0.6.2, commit [`3602685`](https://github.com/Quixotic7/FM1VST/tree/3602685c5d3d9d222d9058b88fae633cb3d9191f), Emscripten 6.0.13: `kwasub-1.1.03.rfm1`

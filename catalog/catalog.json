@@ -1103,6 +1103,18 @@
    "image": "images/hyp1.png",
    "port": "HYP-1 FM-1"
   },
+  "infekt": {
+   "author": "J0KERPACK",
+   "category": "Synth",
+   "tag": "Virtual analog synth",
+   "what": "A virtual analog synthesizer: three oscillators per voice, two multimode filters, three LFOs, a six-slot modulation matrix, up to 16 voices and two parts. With effects, an arpeggiator, a sequencer and an 11-instrument drum machine.",
+   "site": "https://j0kerpack.github.io/InfeKt-FM1/",
+   "image": "images/infekt.png",
+   "overrides": [
+    "tag",
+    "what"
+   ]
+  },
   "jamesos": {
    "tag": "Plaits groovebox",
    "what": "A groovebox for the FM-1 with three synth tracks, four drum lanes, 24 Plaits engines, 128 starting sounds, a pattern arranger and a 64-step sequencer. Shape your mix with track effects, shared reverb and master controls.",
