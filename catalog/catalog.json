@@ -1113,7 +1113,9 @@
    "overrides": [
     "tag",
     "what"
-   ]
+   ],
+   "editor": "https://j0kerpack.github.io/InfeKt-FM1/app.html",
+   "port": "InfeKt-FM1"
   },
   "jamesos": {
    "tag": "Plaits groovebox",
@@ -1208,7 +1210,9 @@
    "site": "https://github.com/charlesvestal/fm1-loom",
    "tag": "Pocket groovebox",
    "beta": true,
-   "image": "images/loom.png"
+   "image": "images/loom.png",
+   "editor": "https://charlesvestal.github.io/fm1-loom/samples/",
+   "port": "LOOM-8 FM-1"
   },
   "matryoshka": {
    "image": "images/matryoshka.png",
