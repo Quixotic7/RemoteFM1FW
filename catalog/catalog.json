@@ -22,21 +22,21 @@
    }
   },
   "abyss": {
-   "what": "An experimental noise synth inspired by the APTBS x Death By Audio Synthesizer: three cross-modulating oscillators (FM, ring, sync, chaos), six noise types, a resonant filter, six drives, two PT2399-style feedback delays. Up to 4 voices, MIDI clock sync, TRS and USB MIDI, 14 sounds, 10 user slots.",
+   "what": "An experimental noise synth inspired by the APTBS x Death By Audio Synthesizer: three cross-modulating oscillators (FM, ring, sync, chaos), six noise types, a resonant filter, six drives, two PT2399-style feedback delays. Up to 4 voices, MIDI clock sync, TRS and USB MIDI, 21 sounds, 10 user slots.",
    "category": "Synth",
    "author": "Tentacle",
-   "image": "images/abyss.png",
+   "image": "images/abyss.webp",
    "hub_meta": {
-    "sha": "22b10343",
+    "sha": "b1e38231",
     "fields": {
-     "what": "An experimental noise synth inspired by the APTBS x Death By Audio Synthesizer: three cross-modulating oscillators (FM, ring, sync, chaos), six noise types, a resonant filter, six drives, two PT2399-style feedback delays. Up to 4 voices, MIDI clock sync, TRS and USB MIDI, 14 sounds, 10 user slots.",
+     "what": "An experimental noise synth inspired by the APTBS x Death By Audio Synthesizer: three cross-modulating oscillators (FM, ring, sync, chaos), six noise types, a resonant filter, six drives, two PT2399-style feedback delays. Up to 4 voices, MIDI clock sync, TRS and USB MIDI, 21 sounds, 10 user slots.",
      "category": "Synth",
      "author": "Tentacle"
     },
     "image": {
-     "url": "https://thefirmwarehub.com/fw/cards/abyss-4a128b0a.png",
-     "file": "images/abyss.png",
-     "sha256": "4a128b0a114900731c3668c1e8ef191621728c35bfd1f607e17e4e7f12fb29b2"
+     "url": "https://thefirmwarehub.com/fw/cards/abyss-9e67853e.w640.webp",
+     "file": "images/abyss.webp",
+     "sha256": "480d31ff827b110f54be5a711870dd4883e727c4abfb19fd7b8d4aee0ca25dc2"
     }
    },
    "tag": "Experimental noise synth"
@@ -133,9 +133,9 @@
      "author": "saulofilho"
     },
     "image": {
-     "url": "https://thefirmwarehub.com/fw/cards/baile-54faf80c.w640.webp",
+     "url": "https://thefirmwarehub.com/fw/cards/baile-1b1d36ac.w640.webp",
      "file": "images/baile.webp",
-     "sha256": "2228ec67c9dd3c927b6fe32d18021eb615ab17bc163c39d013b2a13d9117354b"
+     "sha256": "8120548d40274360ecbdeec78a84f5551db187779e55a85370da8fb493218f22"
     }
    },
    "tag": "Brazilian funk tracker",
@@ -156,21 +156,16 @@
    "beta": true
   },
   "bourdon": {
-   "what": "A drone instrument for the FM-1. Three voices, each with a style, a free frequency and a link to the voice before it. Twelve LFOs with steps and loops, three disruptors (noise, chop, ring), and a delay, reverb and compressor after the voices.",
+   "what": "A drone instrument for the FM-1. Five voices, each with a style, a free frequency and a link to the voice before it, and a kick drum that can duck them. Twelve LFOs with steps and loops, three disruptors (noise, chop, ring), and a mixer, delay, reverb, DJ filter and compressor after the voices.",
    "category": "Synth",
    "author": "Kevin Sint",
    "image": "images/bourdon.png",
    "hub_meta": {
-    "sha": "5de07fd7",
+    "sha": "2cf8f8b7",
     "fields": {
-     "what": "A drone instrument for the FM-1. Three voices, each with a style, a free frequency and a link to the voice before it. Twelve LFOs with steps and loops, three disruptors (noise, chop, ring), and a delay, reverb and compressor after the voices.",
+     "what": "A drone instrument for the FM-1. Five voices, each with a style, a free frequency and a link to the voice before it, and a kick drum that can duck them. Twelve LFOs with steps and loops, three disruptors (noise, chop, ring), and a mixer, delay, reverb, DJ filter and compressor after the voices.",
      "category": "Synth",
      "author": "Kevin Sint"
-    },
-    "image": {
-     "url": "https://thefirmwarehub.com/fw/cards/bourdon-0d68a20c.w640.webp",
-     "file": "images/bourdon.webp",
-     "sha256": "f86fed1d1f53492cbf685535b986407780f4ac37d9c7f93669dbccea9e5416f2"
     }
    },
    "tag": "Three-voice drone synth",
@@ -1171,15 +1166,15 @@
    "beta": false
   },
   "loafbreaker": {
-   "what": "A hardcore kick synthesizer powerhouse (gabber, terror, speedcore) and a breakbeat chopper (Based on CHOPPAH): twenty kicks with distortion, sliced breaks, effects, drums, songs with drops, a BEGINNER mode. Also a VST for your DAW. The editor adds 5 to 7 breaks: yours or from a library of 90+.",
+   "what": "A hardcore kick synthesizer powerhouse (gabber, terror, speedcore) and a breakbeat chopper (based on CHOPPAH): twenty kicks with distortion, sliced breaks, effects, drums, songs with drops, a BEGINNER mode, a VST. All the tools are on the LOAF BREAKER site; its editor adds 5 to 7 breaks from 90+.",
    "category": "Drums",
    "editor": "https://flexor-r.github.io/loaf-breaker/breaks/",
    "author": "FLEXOR",
    "image": "images/loafbreaker.webp",
    "hub_meta": {
-    "sha": "ff3544b0",
+    "sha": "d00798dd",
     "fields": {
-     "what": "A hardcore kick synthesizer powerhouse (gabber, terror, speedcore) and a breakbeat chopper (Based on CHOPPAH): twenty kicks with distortion, sliced breaks, effects, drums, songs with drops, a BEGINNER mode. Also a VST for your DAW. The editor adds 5 to 7 breaks: yours or from a library of 90+.",
+     "what": "A hardcore kick synthesizer powerhouse (gabber, terror, speedcore) and a breakbeat chopper (based on CHOPPAH): twenty kicks with distortion, sliced breaks, effects, drums, songs with drops, a BEGINNER mode, a VST. All the tools are on the LOAF BREAKER site; its editor adds 5 to 7 breaks from 90+.",
      "category": "Drums",
      "editor": "https://flexor-r.github.io/loaf-breaker/breaks/",
      "author": "FLEXOR"
@@ -1509,7 +1504,7 @@
    "author": "Tentacle",
    "image": "images/nyma.webp",
    "hub_meta": {
-    "sha": "de07e33f",
+    "sha": "584afb03",
     "fields": {
      "what": "Keys that don't play notes: each turns the drone itself into a slowly fading granular layer. Four free-tuned voices, cross FM, a huge reverb with freeze and shimmer, 25 chords, 20 moods with living scenes. Just want a background drone? Turn on AUTO and it plays on by itself.",
      "category": "Synth",
@@ -1540,7 +1535,7 @@
    "author": "MammothCheese",
    "image": "images/obscuraline.webp",
    "hub_meta": {
-    "sha": "c8218a02",
+    "sha": "fe3a089f",
     "fields": {
      "what": "A mysterious train adventure built around the FM-1's keys, knobs and sound engine, blending driving, mechanical puzzles, synth jams and rhythm games. Journey around a synthwave loop, repair forgotten machines through sound and logic, and uncover the mystery at its heart.",
      "category": "Other",
@@ -1887,14 +1882,14 @@
    "port": "Ripple FM-1"
   },
   "ruido": {
-   "what": "Ruido is a 4-oscillator drone and noise synthesizer firmware for the M-VAVE FM-1 with coupled voices, dual resonant filters, scene morphing, and pressure-sensitive performance effects. Designed as a dry stereo sound source for external pedals and modular setups.",
+   "what": "v0.8 is a major upgrade with a warmer sound engine and smoother performance overall. Ruido is a 4 oscillator drone and noise synth with coupled voices, dual resonant filters, scene morphing, and pressure sensitive punch-in effects. Designed as a dry stereo source for FX pedals and modular rigs.",
    "category": "Synth",
    "author": "Miguel Hernández Domenech",
    "image": "images/ruido.webp",
    "hub_meta": {
-    "sha": "53409af7",
+    "sha": "66dae21a",
     "fields": {
-     "what": "Ruido is a 4-oscillator drone and noise synthesizer firmware for the M-VAVE FM-1 with coupled voices, dual resonant filters, scene morphing, and pressure-sensitive performance effects. Designed as a dry stereo sound source for external pedals and modular setups.",
+     "what": "v0.8 is a major upgrade with a warmer sound engine and smoother performance overall. Ruido is a 4 oscillator drone and noise synth with coupled voices, dual resonant filters, scene morphing, and pressure sensitive punch-in effects. Designed as a dry stereo source for FX pedals and modular rigs.",
      "category": "Synth",
      "author": "Miguel Hernández Domenech"
     },
@@ -1946,11 +1941,11 @@
    "site": "https://joakimeriksson.github.io/fm1-emu/fm1-sid/",
    "port": "Felucca",
    "beta": true,
-   "what": "C64 music on the FM-1: a 6510 runs each tune's own code and reSID plays it, PSID and RSID. A GoatTracker 2 editor on the FM-1 itself with ten GT2 example songs, a SID synth with a sequencer and effects, and any .sid sent from the browser plays at once.",
+   "what": "C64 music on the FM-1 and SMK-37: a 6510 runs each tune's own code and reSID plays it, PSID and RSID. A GoatTracker 2 editor on the device itself, with 14 ready-made sounds and copy and paste, ten GT2 example songs, a SID synth with a sequencer, effects, pitch and mod wheels, and keys that play…",
    "hub_meta": {
-    "sha": "349f88d3",
+    "sha": "2a692e31",
     "fields": {
-     "what": "C64 music on the FM-1: a 6510 runs each tune's own code and reSID plays it, PSID and RSID. A GoatTracker 2 editor on the FM-1 itself with ten GT2 example songs, a SID synth with a sequencer and effects, and any .sid sent from the browser plays at once."
+     "what": "C64 music on the FM-1 and SMK-37: a 6510 runs each tune's own code and reSID plays it, PSID and RSID. A GoatTracker 2 editor on the device itself, with 14 ready-made sounds and copy and paste, ten GT2 example songs, a SID synth with a sequencer, effects, pitch and mod wheels, and keys that play…"
     }
    }
   },
@@ -1994,14 +1989,14 @@
    }
   },
   "six_machines": {
-   "what": "A performance drum machine in the spirit of the Elektron boxes and the LXR-02: six synthesized machines with an FM drum and cymbals, four macro knobs each that rest on sweetspots, p-locks, conditions, retrigs, a master with compressor, reverb and delay, and live pads, mutes and FX, MIDI clock and…",
+   "what": "A performance drum machine in the spirit of the Elektron boxes and the LXR-02: six machines with an FM drum and cymbals, four sweetspot macros each, p-locks, conditions, retrigs, a master with compressor, reverb and delay, live pads and mutes; follows MIDI clock in or leads with clock out.",
    "category": "Drums",
    "author": "swtdr34mz",
    "image": "images/six_machines.webp",
    "hub_meta": {
-    "sha": "32407292",
+    "sha": "d4e49dea",
     "fields": {
-     "what": "A performance drum machine in the spirit of the Elektron boxes and the LXR-02: six synthesized machines with an FM drum and cymbals, four macro knobs each that rest on sweetspots, p-locks, conditions, retrigs, a master with compressor, reverb and delay, and live pads, mutes and FX, MIDI clock and…",
+     "what": "A performance drum machine in the spirit of the Elektron boxes and the LXR-02: six machines with an FM drum and cymbals, four sweetspot macros each, p-locks, conditions, retrigs, a master with compressor, reverb and delay, live pads and mutes; follows MIDI clock in or leads with clock out.",
      "category": "Drums",
      "author": "swtdr34mz"
     },
@@ -2054,6 +2049,14 @@
    "site": "https://ihavenocluewhatimdoing.com/smileyface/guide/",
    "port": "Felucca",
    "beta": false
+  },
+  "spampy": {
+   "author": "Spampy-Droid",
+   "category": "Groovebox",
+   "tag": "Synthwave groovebox + games",
+   "what": "A five-track synthwave workstation: four synth tracks and a drum track, 16 sound engines (Prophet, CZ, SID, OberVave, FM6 and more) and over 170 sounds. Neon arpeggiators, scenes, effects and five built-in arcade games.",
+   "site": "https://github.com/Spampy-Droid/SPAMPY-0.0-r949",
+   "image": "images/spampy.png"
   },
   "speak37": {
    "tag": "Talking synth",
