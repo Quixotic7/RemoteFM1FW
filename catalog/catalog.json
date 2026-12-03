@@ -3,21 +3,21 @@
  "about": "Card text and thumbnails for the .rfm1 files of Quixotic7/RemoteFM1FW, by manifest id (catalog/SCHEMA.md).",
  "firmwares": {
   "a22": {
-   "what": "An FM workstation: fourteen engines (FM, electric piano, analog, wavetable, drums, 8-bit chip and more) with eight algorithms each, eight effects, a four-track tape with knob automation, a mixer, sequencers and colour vector graphics. Derived from h1 by Jake Handy.",
+   "what": "An FM workstation: fifteen engines (FM, electric piano, analog, wavetable, drums, 8-bit chip, modelled saxophone, clarinet and flute, and more) with eight algorithms each, eight effects, a four-track tape with knob automation, a mixer, sequencers and colour vector graphics. Derived from h1 by Jake…",
    "category": "Synth",
    "author": "A22",
    "image": "images/a22.webp",
    "hub_meta": {
-    "sha": "122ded34",
+    "sha": "f8ad0502",
     "fields": {
-     "what": "An FM workstation: fourteen engines (FM, electric piano, analog, wavetable, drums, 8-bit chip and more) with eight algorithms each, eight effects, a four-track tape with knob automation, a mixer, sequencers and colour vector graphics. Derived from h1 by Jake Handy.",
+     "what": "An FM workstation: fifteen engines (FM, electric piano, analog, wavetable, drums, 8-bit chip, modelled saxophone, clarinet and flute, and more) with eight algorithms each, eight effects, a four-track tape with knob automation, a mixer, sequencers and colour vector graphics. Derived from h1 by Jake…",
      "category": "Synth",
      "author": "A22"
     },
     "image": {
-     "url": "https://thefirmwarehub.com/fw/cards/a22-f6d7e2ac.w640.webp",
+     "url": "https://thefirmwarehub.com/fw/cards/a22-2ac916fa.w640.webp",
      "file": "images/a22.webp",
-     "sha256": "1af1aca8a19706d09e7ae55236e0a76efea6aeaab035290cc247d5bb6f0fc925"
+     "sha256": "5ab7e7ff62edb90a35787a3ffa77832ff476c5626fe550bdc7052e895f1c3b8c"
     }
    }
   },
@@ -1449,17 +1449,17 @@
    "image": "images/niagaradrift.png",
    "port": "Niagara Drift FM-1",
    "author_meta": {
-    "commit": "c714b154c4086f8718cb13c7f4f6e95c16cd5c37",
+    "commit": "33392bb500af0a922d2b02ee92f28e714b6753ab",
     "fields": {
      "tag": "Drone synth",
-     "what": "Two drones that breathe and drift on their own, shaped by hand: from hypnotic and blissful to harsh, beating and self-oscillating. Presets and macros for instant ambient textures, and deep controls to pilot them into outer space.",
+     "what": "Two drones you play by shaping them, from a glowing hum to harsh, self-oscillating sound: virtual-analog waves or six Mutable Instruments Plaits engines, with Rings strings ringing in sympathy. Presets for instant textures, macros to play over them, and an LFO, Swell and Drift that keep them moving.",
      "port": "Niagara Drift FM-1",
      "category": "Synth",
      "site": "https://evanyerburgh.github.io/niagara-drift/",
      "image": "docs/img/screen-play.png"
     },
     "image": {
-     "sha256": "01fbbae31c1527dd4eee652987a9c383b16006c355be365e6a287d2c596525db"
+     "sha256": "7edd4fee4ca0a3edebc4c5200484178e6a66dd98daa3c2a605a285f5a1a57f9e"
     },
     "skin": false,
     "warnings": []
@@ -1980,11 +1980,11 @@
    "editor": "https://dsablic.github.io/sidou/",
    "port": "SIDOU FM-1",
    "beta": false,
-   "what": "Turns the FM-1 into a C64 SID machine: two SIDs measured on real chips, a GoatTracker 2 tracker and sequencer with swing, Euclid, ratchets and punch pads, .sid playback, .sid to song and sounds, LAB, MIDI parts and chords for a DAW, AI-made songs and sounds, Bluetooth MIDI and keyboards, Live Link.",
+   "what": "Turns the FM-1 into a C64 SID machine: two SIDs measured on real chips, a GoatTracker 2 tracker-sequencer with swing, Euclid, ratchets and punch pads, .sid playback, .sid to song and sounds, LAB, DAW parts and chords, AI-made songs and sounds, Bluetooth MIDI, Bluetooth and USB keyboards, Live Link.",
    "hub_meta": {
-    "sha": "b3460677",
+    "sha": "e4bf9be2",
     "fields": {
-     "what": "Turns the FM-1 into a C64 SID machine: two SIDs measured on real chips, a GoatTracker 2 tracker and sequencer with swing, Euclid, ratchets and punch pads, .sid playback, .sid to song and sounds, LAB, MIDI parts and chords for a DAW, AI-made songs and sounds, Bluetooth MIDI and keyboards, Live Link."
+     "what": "Turns the FM-1 into a C64 SID machine: two SIDs measured on real chips, a GoatTracker 2 tracker-sequencer with swing, Euclid, ratchets and punch pads, .sid playback, .sid to song and sounds, LAB, DAW parts and chords, AI-made songs and sounds, Bluetooth MIDI, Bluetooth and USB keyboards, Live Link."
     }
    }
   },
@@ -2056,7 +2056,10 @@
    "tag": "Synthwave groovebox + games",
    "what": "A five-track synthwave workstation: four synth tracks and a drum track, 16 sound engines (Prophet, CZ, SID, OberVave, FM6 and more) and over 170 sounds. Neon arpeggiators, scenes, effects and five built-in arcade games.",
    "site": "https://github.com/Spampy-Droid/SPAMPY-0.0-r949",
-   "image": "images/spampy.png"
+   "image": "images/spampy.png",
+   "overrides": [
+    "tag"
+   ]
   },
   "speak37": {
    "tag": "Talking synth",
