@@ -62,7 +62,7 @@ shows them under About), and the exact source it was built from.
 | `dungeontracker-1.5.rfm1` | Dungeon Tracker 1.5 | BourbonWX | GPL-3.0-only | [BourbonWX/Dungeon-Tracker](https://github.com/BourbonWX/Dungeon-Tracker/tree/4e43c2f34899237f685a10999b00213644aef394) |
 | `dx747-0.1.rfm1` | DX747 0.1 † | Esben von Buchwald | GPL-3.0-only | [esbenvb/fm1-dx747](https://github.com/esbenvb/fm1-dx747/tree/bbae5d4a2222830ac5c9265a41f83dbde6982694) |
 | `echofield-0.2.15.rfm1` | ECHOFIELD 0.2.15 | Philip Bos | MIT | [Philip-Bos/echofield-fm1](https://github.com/Philip-Bos/echofield-fm1/tree/31ef0a0d43b837918f4cacd907aed2b917e3f90b) |
-| `elasticat-0.6.101.rfm1` | Elasticat 0.6.101 ‡ | Quixotic7 | GPL-3.0-only | [Quixotic7/elasticatfm1](https://github.com/Quixotic7/elasticatfm1/tree/c80d8681750c4e788a432d7106717c727dfe7a29) |
+| `elasticat-0.6.109.rfm1` | Elasticat 0.6.109 ‡ | Quixotic7 | GPL-3.0-only | [Quixotic7/elasticatfm1](https://github.com/Quixotic7/elasticatfm1/tree/6d42da1065a321d9596af4c62730c8da670b93dd) |
 | `elixir-1.7.1.rfm1` | Elixir 1.7.1 † | Dan Majka | GPL-3.0-only | [dmajka/elixir](https://github.com/dmajka/elixir/tree/49d0bd0a91b68c826fcc65ef4cfbabe3039b9f36) |
 | `etch-1.88.rfm1` | ETCH 1.88 | SikkenWorks (Joppe Sikken), Leo Kuroshita (Hügelton Instruments) | GPL-3.0-only | [SikkenWorks/ETCH](https://github.com/SikkenWorks/ETCH/tree/2eaaad834f153f64dfae0b910e664e17acbb6901) |
 | `evilgenius-0.1.4.rfm1` | EVILGENIUS 0.1.4 † | Michael P Jones (Quixotic7) | MPL-2.0 | [Quixotic7/evilgenius](https://github.com/Quixotic7/evilgenius/tree/28995448d136b4949c6325a59bff09f96f07a72c) |
@@ -214,7 +214,7 @@ shows them under About), and the exact source it was built from.
 - FM1VST 0.6.2, commit [`2181354`](https://github.com/Quixotic7/FM1VST/tree/2181354116bf84ae4ff5cc2c89f1f526bc9f75e3), Emscripten 6.0.13: `dub-1.6.0.rfm1`
 - FM1VST 0.6.2, commit [`7da6ba9`](https://github.com/Quixotic7/FM1VST/tree/7da6ba943f0711f6afaf6a475282b228bef7b773), Emscripten 6.0.13: `duell-1.5.1.rfm1`
 - FM1VST 0.6.2, commit [`6abdbf5`](https://github.com/Quixotic7/FM1VST/tree/6abdbf5e6994fa0b56bbbea5354320ded88b99da), Emscripten 6.0.13: `dx747-0.1.rfm1`
-- FM1VST 0.6.2, branch `rfm1-manager`, commit [`ac13a15`](https://github.com/Quixotic7/FM1VST/tree/ac13a15a49a05b3097b453c79d50cbf706e2080b), Emscripten 6.0.13: `elasticat-0.6.101.rfm1`
+- FM1VST 0.6.2, branch `rfm1-manager`, commit [`b27640c`](https://github.com/Quixotic7/FM1VST/tree/b27640c0ba3bdc2a70dd38fc1f60fc8f2effee15), Emscripten 6.0.13: `elasticat-0.6.109.rfm1`
 - FM1VST 0.6.2, commit [`ab172bd`](https://github.com/Quixotic7/FM1VST/tree/ab172bd7de4d8abadb68cd24205c99605c5c308e), Emscripten 6.0.13: `elixir-1.7.1.rfm1`
 - FM1VST 0.6.2, commit [`7b08318`](https://github.com/Quixotic7/FM1VST/tree/7b08318f3947f61bb71df5c87835eb9f151a3afd), Emscripten 6.0.13: `etch-1.88.rfm1`, `mnm1-1.0.1.rfm1`, `modelar-0.3.rfm1`, `vector37-0.3.2.rfm1`
 - FM1VST 0.6.2, commit [`09a04c9`](https://github.com/Quixotic7/FM1VST/tree/09a04c98597b9e1e9d48288c948edb70b240f0d7), Emscripten 6.0.13: `felucca-1.8.4.rfm1`
