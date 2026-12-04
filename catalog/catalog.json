@@ -795,6 +795,27 @@
    "beta": true,
    "image": "images/fizz.png"
   },
+  "flat20": {
+   "what": "A circuit-level model of the Korg MS-20, built from its service manual's part values: KORG35 filters solved sample by sample, the transistor VCA, RC envelopes and a patch panel wired as real circuits. A companion macOS app shows the whole front panel live and patches cables by mouse.",
+   "category": "Synth",
+   "author": "Brandon Matthews",
+   "image": "images/flat20.webp",
+   "hub_meta": {
+    "sha": "57af0a17",
+    "fields": {
+     "what": "A circuit-level model of the Korg MS-20, built from its service manual's part values: KORG35 filters solved sample by sample, the transistor VCA, RC envelopes and a patch panel wired as real circuits. A companion macOS app shows the whole front panel live and patches cables by mouse.",
+     "category": "Synth",
+     "author": "Brandon Matthews"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/flat20-de846c77.w640.webp",
+     "file": "images/flat20.webp",
+     "sha256": "a01f5e2ef66c4124a35d7b732c07d9e6bb669ae998de4ea81edfd1d33fc814b0"
+    }
+   },
+   "tag": "MS-20 circuit model",
+   "site": "https://github.com/thenewwazoo/FLAT-20"
+  },
   "fm1again": {
    "what": "A garage groovebox with soft electric piano, sung syllables, chopped samples and drums. Build-ups, drops and black-key performance effects turn its grooves into a track. This version has no Wi-Fi, Link, Bluetooth or screensaver film.",
    "category": "Groovebox",

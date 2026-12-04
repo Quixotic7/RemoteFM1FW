@@ -72,6 +72,7 @@ shows them under About), and the exact source it was built from.
 | `fikhs-0.4.4.rfm1` | FIKH-S 0.4.4 | swtdr34mz | MPL-2.0 | [swtdr34mz-afk/FIKH-S](https://github.com/swtdr34mz-afk/FIKH-S/tree/100a0c1bc3ddf0c61318ae9a1dba4d4553146742) |
 | `fimba-0.7.0.rfm1` | FiMba-1 0.7.0 | jadamsowers | GPL-3.0-only | [jadamsowers/fm1-fimba](https://github.com/jadamsowers/fm1-fimba/tree/838aa1d233d934c8a388acaaa47358655d6bfffe) |
 | `fizz-0.13.0.rfm1` | FIZZ 0.13.0 | Michael P Jones (Quixotic7) | MPL-2.0 AND GPL-3.0-only AND MIT AND FTL AND OFL-1.1 | [Quixotic7/FIZZ](https://github.com/Quixotic7/FIZZ/tree/5695049baf299d04496dac181986d07da6e9d559) |
+| `flat20-0.4.0.rfm1` | FLAT-20 0.4.0 | Brandon Matthews | GPL-3.0-only | [thenewwazoo/FLAT-20](https://github.com/thenewwazoo/FLAT-20/tree/c56f2b2be7626faf5e51cae9d9e1ba0f92cc1537) |
 | `fm1again-1.0.7.rfm1` | FM-1 Again 1.0.7 | PolarPatch | GPL-3.0-only | [PolarPatch/FM-1-Again](https://github.com/PolarPatch/FM-1-Again/tree/c131a7c891ababedbf62e43b6192285b5c9260df) |
 | `fmav1-0.6.4.rfm1` | FMav-1 0.6.4 | wootrop & gpix, zvenson | GPL-3.0-only | [wootr0p/fmav1](https://github.com/wootr0p/fmav1/tree/945edb2257c9729314c772a6a32cee7948402349) |
 | `fmel1-1.3.rfm1` | FMEL-1 1.3 † | AntonioAltea | GPL-3.0-only | [AntonioAltea/fmel-1](https://github.com/AntonioAltea/fmel-1/tree/cb21b680568a1239c0705c5e6b33730241c50d97) |
@@ -222,6 +223,7 @@ shows them under About), and the exact source it was built from.
 - FM1VST 0.6.2, commit [`09a04c9`](https://github.com/Quixotic7/FM1VST/tree/09a04c98597b9e1e9d48288c948edb70b240f0d7), Emscripten 6.0.13: `felucca-1.8.4.rfm1`
 - FM1VST 0.6.2, commit [`8af1c62`](https://github.com/Quixotic7/FM1VST/tree/8af1c620c667aac99cf49fddae143f77d76e1e7e), Emscripten 6.0.13: `fikhs-0.4.4.rfm1`
 - FM1VST 0.6.2, commit [`4f15309`](https://github.com/Quixotic7/FM1VST/tree/4f153094574b25787aa39a5a406d44b5b6f962c6), Emscripten 6.0.13: `fizz-0.13.0.rfm1`
+- FM1VST 0.6.2, branch `rfm1-manager`, commit [`a7059fa`](https://github.com/Quixotic7/FM1VST/tree/a7059fa1c91380804952fc6d167bebec73777a2d), Emscripten 6.0.13: `flat20-0.4.0.rfm1`
 - FM1VST 0.6.2, commit [`d9e500b`](https://github.com/Quixotic7/FM1VST/tree/d9e500bccf06743fa0c1aa53c51b5c4ff7f97b12), Emscripten 6.0.13: `fomni-0.5.1.rfm1`
 - FM1VST 0.6.2, branch `rfm1-manager`, commit [`3f90bed`](https://github.com/Quixotic7/FM1VST/tree/3f90bede9475514a449b139d59ffa64d09d98295), Emscripten 6.0.13: `freitakt-1.0.1.rfm1`
 - FM1VST 0.6.2, commit [`b7922bf`](https://github.com/Quixotic7/FM1VST/tree/b7922bf3864ab2927cb06a88235edabf78aec9c0), Emscripten 6.0.13: `ghoulbox-2.4.1.rfm1`
