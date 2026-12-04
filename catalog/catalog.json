@@ -268,6 +268,32 @@
    "port": "Felucca",
    "beta": false
   },
+  "choppah": {
+   "what": "An Amen break chopper: eight classic breaks cut into 16 slices on the white keys, hold one to loop it. The black keys are pads for rolls, reverse, freeze, tape stop, gate, filter and dub throws. A live generator, a four-slot FX chain, a DJ filter and a split that joins a bar of two breaks. Its break manager loads packs of your own breaks.",
+   "category": "Drums",
+   "author": "Laurens Profittlich",
+   "image": "images/choppah.webp",
+   "hub_meta": {
+    "sha": "761479d3",
+    "fields": {
+     "what": "An Amen break chopper: six classic breaks cut into 16 slices on the white keys, hold one to loop it. The black keys are pads for rolls, reverse, freeze, tape stop, gate, filter and dub throws. A live generator, MATHCORE scenes, a four-slot FX chain, a DJ filter, fills to bridge two sections, and…",
+     "category": "Drums",
+     "author": "Laurens Profittlich"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/choppah-c05be473.w640.webp",
+     "file": "images/choppah.webp",
+     "sha256": "c0263d02a059c68c48959342c05eb8a8e8628046a1cfc9e23acb35f497786b69"
+    }
+   },
+   "tag": "Amen break chopper",
+   "site": "https://profikid.github.io/fm1-break-choppah/",
+   "editor": "https://profikid.github.io/fm1-break-choppah/breaks/",
+   "port": "CHOPPAH FM-1",
+   "overrides": [
+    "what"
+   ]
+  },
   "choralroot": {
    "tag": "Chord instrument",
    "what": "A Telepathic Orchid-style chord instrument: one hand plays roots, the other shapes chords; voicings, performance modes, bass and a looper.",

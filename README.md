@@ -41,6 +41,7 @@ shows them under About), and the exact source it was built from.
 | `carnacos-0.9.6.rfm1` | Carnac OS 0.9.6 | OrbVorgis | GPL-3.0-only | [OwenKirby/carnac-os](https://github.com/OwenKirby/carnac-os/tree/55cf5b5391951c3393972c83b937e8af344c1ddd) |
 | `chimeravocal-1.1.1.rfm1` | FM-1 Chimera Vocal 1.1.1 | Shan-Sherif | MPL-2.0 AND MIT | [shan-sherif/fm-1-chimera-vocal](https://github.com/shan-sherif/fm-1-chimera-vocal/tree/b3e2edbcd67c6c9ce71ea68f23562e38942aa8a2) |
 | `chipbox-1.5.5.rfm1` | Chipbox 1.5.5 | pbarilla | GPL-3.0-only | [pbarilla/chipbox](https://github.com/pbarilla/chipbox/tree/a51c318a22bf30965322fa095d247eb90179ffaa) |
+| `choppah-1.6.rfm1` | CHOPPAH 1.6 † | Laurens Profittlich | MPL-2.0 | [profikid/fm1-break-choppah](https://github.com/profikid/fm1-break-choppah/tree/31d98402380c27a64c82c10c3e4c5960632f18a3) |
 | `choralroot-0.46.rfm1` | ChoralRoot 0.46 | Quixotic7 | GPL-3.0-only | [Quixotic7/ChoralRootFM1](https://github.com/Quixotic7/ChoralRootFM1/tree/47a2d8048fb43b35a667135836bce46da7310ad9) |
 | `chord_run-2.6.rfm1` | CHORD RUN 2.6 | swtdr34mz (based on Blop by Obsimo) | GPL-3.0-only | [swtdr34mz-afk/CHORD_RUN](https://github.com/swtdr34mz-afk/CHORD_RUN/tree/5b6573b82c4d8296efbdf460c7b00e9efd44d3b0) |
 | `chordism-0.9.1.rfm1` | CHORDISM 0.9.1 | Charles Vestal | MPL-2.0 | [charlesvestal/fm1-chordism](https://github.com/charlesvestal/fm1-chordism/tree/88493194b6644f52be29f0fe852395a7462e5fb6) |
@@ -208,6 +209,7 @@ shows them under About), and the exact source it was built from.
 - FM1VST 0.6.2, commit [`6738847`](https://github.com/Quixotic7/FM1VST/tree/67388472a87a873833e7a941199039e034772e4f), Emscripten 6.0.13: `caravel-1.2.2.rfm1`
 - FM1VST 0.6.2, commit [`bf58400`](https://github.com/Quixotic7/FM1VST/tree/bf584000f1f24fe89a18bc1e7e7bf71404f727bf), Emscripten 6.0.13: `chimeravocal-1.1.1.rfm1`
 - FM1VST 0.6.2, commit [`91b36d9`](https://github.com/Quixotic7/FM1VST/tree/91b36d9935aaeed5043a59fbfe0b1a27c392cebb), Emscripten 6.0.13: `chipbox-1.5.5.rfm1`
+- FM1VST 0.6.2, branch `rfm1-manager`, commit [`3b1d049`](https://github.com/Quixotic7/FM1VST/tree/3b1d0494763e1925601a839f724322cff843199d), Emscripten 6.0.13: `choppah-1.6.rfm1`
 - FM1VST 0.6.2, commit [`1e0d65b`](https://github.com/Quixotic7/FM1VST/tree/1e0d65b5a5a18751a607f50aae0806abac267acc), Emscripten 6.0.13: `conductor-1.0.rfm1`
 - FM1VST 0.6.2, commit [`daadfe2`](https://github.com/Quixotic7/FM1VST/tree/daadfe2f0a74cd4c3a46c8a9973410afc9d78b03), Emscripten 6.0.13: `drift-0.9.6.rfm1`
 - FM1VST 0.6.2, commit [`360e5ea`](https://github.com/Quixotic7/FM1VST/tree/360e5ea4019b7a9bc0bc420adbb5cc10d4cf185a), Emscripten 6.0.13: `drumlab-0.1.3-beta.rfm1`
