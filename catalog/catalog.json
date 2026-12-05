@@ -814,7 +814,10 @@
     }
    },
    "tag": "MS-20 circuit model",
-   "site": "https://github.com/thenewwazoo/FLAT-20"
+   "site": "https://github.com/thenewwazoo/FLAT-20",
+   "overrides": [
+    "tag"
+   ]
   },
   "fm1again": {
    "what": "A garage groovebox with soft electric piano, sung syllables, chopped samples and drums. Build-ups, drops and black-key performance effects turn its grooves into a track. This version has no Wi-Fi, Link, Bluetooth or screensaver film.",
