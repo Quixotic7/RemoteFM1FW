@@ -1091,14 +1091,14 @@
    "port": "Felucca"
   },
   "glitch": {
-   "what": "Neon-noir groovebox firmware for the M-VAVE FM-1: four tracks, seven sources, tape and megacity space FX, sixteen scales (Insen, Hirajoshi, Iwato, whole tone), and forty-four Blade Runner factory sounds. Its screen: a glitched landscape that tears with the sound.",
+   "what": "GR!MM 3.0 for the M-VAVE FM-1 with a glitch lane: any step of any track can carry a glitch (stutter, reverse, tape stop, crush, chop, throw, drop) with its own chance, so the pattern glitches itself, differently every bar. GR!MM's sources, sequencer and effects, a factory bank of its own (44 new…",
    "category": "Groovebox",
    "author": "saulofilho",
    "image": "images/glitch.webp",
    "hub_meta": {
-    "sha": "83e4d742",
+    "sha": "1e31a7e3",
     "fields": {
-     "what": "Neon-noir groovebox firmware for the M-VAVE FM-1: four tracks, seven sources, tape and megacity space FX, sixteen scales (Insen, Hirajoshi, Iwato, whole tone), and forty-four Blade Runner factory sounds. Its screen: a glitched landscape that tears with the sound.",
+     "what": "GR!MM 3.0 for the M-VAVE FM-1 with a glitch lane: any step of any track can carry a glitch (stutter, reverse, tape stop, crush, chop, throw, drop) with its own chance, so the pattern glitches itself, differently every bar. GR!MM's sources, sequencer and effects, a factory bank of its own (44 new…",
      "category": "Groovebox",
      "author": "saulofilho"
     },
