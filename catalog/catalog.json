@@ -745,6 +745,16 @@
    "editor": "https://hugelton.github.io/Felucca/webapp/editor/",
    "port": "Felucca"
   },
+  "felucca_unleashed": {
+   "author": "John Gil Cubas",
+   "category": "Synth",
+   "tag": "Felucca workstation, Fantasy CFW",
+   "what": "Felucca grown into a workstation: 32 voices over four parts (layer, split, crossfade), 55 synth engines, filters, envelopes and LFOs with a mod matrix, three insert effects, and a sequencer with an arpeggiator. Uses the wide screen where the app offers one. A Fantasy CFW: runs in RemoteFM1 only, never on an FM-1.",
+   "site": "https://github.com/cibernakaq/Felucca-Unleashed",
+   "beta": false,
+   "image": "images/felucca_unleashed.png",
+   "virtual": true
+  },
   "fikhs": {
    "what": "Experimental synthesis after the Forge TME VHIKK X: twenty-two algorithms in three banks for drones, basses, textures and strange radios through a FIELD filter into a metallic DUNGEON or a diffuse REFLEKTA delay with a frequency shifter in its feedback. WARP, SPAN, MORPH, FUSE, SEED, SCAN, TIME…",
    "category": "Synth",
