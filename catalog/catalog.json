@@ -335,6 +335,31 @@
   "chordism": {
    "image": "images/chordism.png"
   },
+  "clatter": {
+   "what": "A generative drum machine on the LXR sound engine. Seven voices, kits grown from a seed in 16 characters, a 64-step sequencer with conditions and per-step pitch, patterns generated and mutated in 11 styles, MIDI notes and clock in, and nine named projects.",
+   "category": "Drums",
+   "author": "allmyfriendsaresynths",
+   "image": "images/clatter.webp",
+   "hub_meta": {
+    "sha": "658af15e",
+    "fields": {
+     "what": "A generative drum machine on the LXR sound engine. Seven voices, kits grown from a seed in 16 characters, a 64-step sequencer with conditions and per-step pitch, patterns generated and mutated in 11 styles, MIDI notes and clock in, and nine named projects.",
+     "category": "Drums",
+     "author": "allmyfriendsaresynths"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/clatter-5381947b.w640.webp",
+     "file": "images/clatter.webp",
+     "sha256": "3ac8a1e0ecc9ab0af9685c62cd97c0831cb33a59665f357ed39dabc23d4189f8"
+    }
+   },
+   "tag": "Generative LXR drum machine",
+   "site": "https://clatter-pocket.allmyfriendsaresynths.com/",
+   "beta": false,
+   "overrides": [
+    "tag"
+   ]
+  },
   "clipper": {
    "tag": "SLOOP-family groovebox",
    "what": "A deep synth grown out of SLOOP: 23 engines and 407 sounds, from HYBRID (three oscillators, two filters, a mod matrix) to six-operator FM, wavetables, wave sequencing, a Juno and physical models; arp, step sequencer, MPE and a web editor for every parameter.",
@@ -553,6 +578,34 @@
    "beta": false,
    "image": "images/dub.png"
   },
+  "dubplate": {
+   "what": "Dubstep groovebox firmware: ten styles and 100 pieces, from heavy halftime and grime to footwork, dub roots and a dawn house tilt. An auto-DJ plays a set with drops, breakdowns and builds. Record into any part, or turn the composer off and build a piece from nothing. Works on old and new FM-1s.",
+   "category": "Groovebox",
+   "editor": "https://kylewerle.github.io/DUBPLATE/editor/",
+   "author": "KyleWerle",
+   "image": "images/dubplate.webp",
+   "hub_meta": {
+    "sha": "ee890799",
+    "fields": {
+     "what": "Dubstep groovebox firmware: ten styles and 100 pieces, from heavy halftime and grime to footwork, dub roots and a dawn house tilt. An auto-DJ plays a set with drops, breakdowns and builds. Record into any part, or turn the composer off and build a piece from nothing. Works on old and new FM-1s.",
+     "category": "Groovebox",
+     "editor": "https://kylewerle.github.io/DUBPLATE/editor/",
+     "author": "KyleWerle"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/dubplate-43e65710.w640.webp",
+     "file": "images/dubplate.webp",
+     "sha256": "55cf66cb835797aee3f49bdd4ce1c8c7b77c0f5ec95b82cae4848e9042577ef5"
+    }
+   },
+   "tag": "Dubstep groovebox with auto-DJ",
+   "site": "https://kylewerle.github.io/DUBPLATE/",
+   "port": "HYP-1 FM-1",
+   "beta": false,
+   "overrides": [
+    "tag"
+   ]
+  },
   "dubwise": {
    "tag": "A dub mixing desk you play live",
    "what": "In dub, the mixing desk is the instrument. Dubwise FM is an eight-channel reggae band (FM drums, bass, skank, organ, melodica or horns, sirens and shouts), each channel with a mute and a throw, feeding a tape echo you can push into feedback and a spring reverb you can kick. Quantised mutes land on the one with a countdown, the stepped Big Knob filter clicks like King Tubby's, and every drop, throw and sweep is yours: nothing plays itself. Record your moves into a song, recall them as scenes, or take the eight stems out over USB.",
@@ -755,6 +808,43 @@
    "image": "images/felucca_unleashed.png",
    "virtual": true
   },
+  "feluccatts": {
+   "author": "substatica",
+   "category": "Synth",
+   "tag": "Felucca that speaks its screen",
+   "what": "Felucca 1.8.3 with a voice: it speaks each screen, control and value as you play, for blind and low-vision musicians. Hold HOME + SAVE to switch speech on or off.",
+   "site": "https://substatica.github.io/Felucca-TTS/webapp/try/",
+   "beta": false,
+   "image": "images/feluccatts.png"
+  },
+  "fiendbox": {
+   "what": "Demon synth firmware for the M-VAVE FM-1: JRPG dungeon scenes, animated familiars and coven stage, bytebeat/floatbeat synthesis, DRUM-X 8-voice synthesized drums, hall reverb, tape/crush, and hurdy-gurdy.",
+   "category": "Groovebox",
+   "editor": "https://emilystgeist.github.io/fiendbox/webapp/editor/",
+   "author": "bemily",
+   "image": "images/fiendbox.webp",
+   "hub_meta": {
+    "sha": "608f9a2f",
+    "fields": {
+     "what": "Demon synth firmware for the M-VAVE FM-1: JRPG dungeon scenes, animated familiars and coven stage, bytebeat/floatbeat synthesis, DRUM-X 8-voice synthesized drums, hall reverb, tape/crush, and hurdy-gurdy.",
+     "category": "Groovebox",
+     "editor": "https://github.io",
+     "author": "bemily"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/fiendbox-82e2b76c.w640.webp",
+     "file": "images/fiendbox.webp",
+     "sha256": "b343c2a978daf94cc3de4d7890c4564d0d87b71664362ca4b12b6babe49e3b70"
+    }
+   },
+   "tag": "Demon synth with familiars",
+   "site": "https://emilystgeist.github.io/fiendbox/",
+   "beta": false,
+   "overrides": [
+    "editor",
+    "tag"
+   ]
+  },
   "fikhs": {
    "what": "Experimental synthesis after the Forge TME VHIKK X: twenty-two algorithms in three banks for drones, basses, textures and strange radios through a FIELD filter into a metallic DUNGEON or a diffuse REFLEKTA delay with a frequency shifter in its feedback. WARP, SPAN, MORPH, FUSE, SEED, SCAN, TIME…",
    "category": "Synth",
@@ -828,6 +918,16 @@
    "overrides": [
     "tag"
    ]
+  },
+  "fm1_open": {
+   "author": "M-VAVE",
+   "category": "Groovebox",
+   "tag": "M-VAVE's open groovebox",
+   "what": "M-VAVE's own open-source firmware for the FM-1: eight tracks of DX7-style FM, 303 bass, 808 drums, pluck, chip sound and samples, with a step sequencer and 16 factory song sketches. Its 128-voice DX7 library takes DX7 SysEx banks.",
+   "site": "https://open.m-vave.com/fm1-workbench",
+   "editor": "https://open.m-vave.com/fm1-workbench",
+   "beta": false,
+   "image": "images/fm1_open.png"
   },
   "fm1again": {
    "what": "A garage groovebox with soft electric piano, sung syllables, chopped samples and drums. Build-ups, drops and black-key performance effects turn its grooves into a track. This version has no Wi-Fi, Link, Bluetooth or screensaver film.",
@@ -1086,6 +1186,33 @@
    "port": "GuitChordi FM-1",
    "beta": true
   },
+  "guru600": {
+   "what": "The FM-1 becomes a Prophet-600, and more: 255 sounds, plus what 1982 could not do (high-pass filter, 12 dB slope, sub-oscillator, noise, a wider Poly-Mod, a second LFO, up to eight voices). A web editor in 7 languages, four tracks with sequencer, arpeggiator, morph and two insert effects each…",
+   "category": "Synth",
+   "editor": "https://marcgoudy.github.io/guru-600/editor/",
+   "author": "Marc Massé",
+   "image": "images/guru600.webp",
+   "hub_meta": {
+    "sha": "7e582968",
+    "fields": {
+     "what": "The FM-1 becomes a Prophet-600, and more: 255 sounds, plus what 1982 could not do (high-pass filter, 12 dB slope, sub-oscillator, noise, a wider Poly-Mod, a second LFO, up to eight voices). A web editor in 7 languages, four tracks with sequencer, arpeggiator, morph and two insert effects each…",
+     "category": "Synth",
+     "editor": "https://marcgoudy.github.io/guru-600/editor/",
+     "author": "Marc Massé"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/guru600-aa3821f9.w640.webp",
+     "file": "images/guru600.webp",
+     "sha256": "65c94c42c504051ca83ac0dff1e8df185a3920f28680359eec3b759e6d746d86"
+    }
+   },
+   "tag": "A Prophet-600 on the FM-1",
+   "site": "https://guru-600.com",
+   "beta": false,
+   "overrides": [
+    "tag"
+   ]
+  },
   "h1": {
    "what": "handy-1 (h1): sixteen instruments, each a full-screen animated picture you play. PRESETS changes the instrument, ALGORITHM changes its character, and the four knobs always shape the sound and the picture together. Loop recorder, step sequencer, arpeggiator and metronome built in.",
    "category": "Synth",
@@ -1184,7 +1311,8 @@
    "author": "Aaron Grando",
    "beta": false,
    "image": "images/jamesos.png",
-   "site": "https://github.com/aarongrando/JamesOS"
+   "site": "https://github.com/aarongrando/JamesOS",
+   "editor": "https://gjelly.com/editor"
   },
   "jiant": {
    "tag": "Bio-synthetic OS",
@@ -1273,6 +1401,34 @@
    "image": "images/loom.png",
    "editor": "https://charlesvestal.github.io/fm1-loom/samples/",
    "port": "LOOM-8 FM-1"
+  },
+  "lrry": {
+   "what": "A stereo-field morphing synth. Five sources, two filters and two stereo dirt stages, each with its own pan, in 9 filter routings. True stereo chorus, delay and reverb keep every sound where it sits. A morph glides between two versions of every patch. 12-slot mod matrix. Best with headphones.",
+   "category": "Synth",
+   "editor": "https://oscillr.github.io/LRRY/editor/",
+   "author": "OSCILL/R",
+   "image": "images/lrry.webp",
+   "hub_meta": {
+    "sha": "ccd4d4dc",
+    "fields": {
+     "what": "A stereo-field morphing synth. Five sources, two filters and two stereo dirt stages, each with its own pan, in 9 filter routings. True stereo chorus, delay and reverb keep every sound where it sits. A morph glides between two versions of every patch. 12-slot mod matrix. Best with headphones.",
+     "category": "Synth",
+     "editor": "https://oscillr.github.io/LRRY/editor/",
+     "author": "OSCILL/R"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/lrry-1e6c5393.w640.webp",
+     "file": "images/lrry.webp",
+     "sha256": "40ba8c287c0ff1fecbf97b5b06497ed10a4031ad83a71a02d1a85a66e79d3244"
+    }
+   },
+   "tag": "Stereo-field morphing synth",
+   "site": "https://oscillr.github.io/LRRY/emu/",
+   "port": "FM-1 LRRY",
+   "beta": true,
+   "overrides": [
+    "tag"
+   ]
   },
   "matryoshka": {
    "image": "images/matryoshka.png",
@@ -1505,6 +1661,32 @@
    "tag": "Synth2, the open-source…",
    "site": "https://github.com/bk40-home/M-Vsynth2",
    "beta": false
+  },
+  "mworm": {
+   "what": "M-WORM 1.5 is an open-source six-track FM-1 groovebox: new UI with track map, mutes on HOME+step, Euclid in the steps, live record, copy/paste/clear, TRANSIENT, AMP VU meters, 128 steps, 8x16 patterns, VA/WT/FM and two drum engines, filters, four LFOs and FX. Drums are one-shot and skip filters.",
+   "category": "Groovebox",
+   "author": "RAWJUNGLE",
+   "image": "images/mworm.webp",
+   "hub_meta": {
+    "sha": "f5b6eece",
+    "fields": {
+     "what": "M-WORM 1.5 is an open-source six-track FM-1 groovebox: new UI with track map, mutes on HOME+step, Euclid in the steps, live record, copy/paste/clear, TRANSIENT, AMP VU meters, 128 steps, 8x16 patterns, VA/WT/FM and two drum engines, filters, four LFOs and FX. Drums are one-shot and skip filters.",
+     "category": "Groovebox",
+     "author": "RAWJUNGLE"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/mworm-7049dc6a.w640.webp",
+     "file": "images/mworm.webp",
+     "sha256": "2848080e9a5ff93e101cb42b26d55585266009313ee5fe09c7d4a554f2b1d56d"
+    }
+   },
+   "tag": "Six-track groovebox",
+   "site": "https://rawjungle.github.io/M-WORM/MANUAL_EN.html",
+   "port": "M-WORM FM-1",
+   "beta": false,
+   "overrides": [
+    "tag"
+   ]
   },
   "nachtfahrt": {
    "author": "Cranky Man",
@@ -2180,6 +2362,31 @@
    "site": "https://github.com/EberonLtd/stallion-fm1",
    "beta": false
   },
+  "stardistroyer": {
+   "what": "A starship FM synth: sixteen oscillators morphed on an X/Y field, a morphing resonator, multiband destruction, a delay, a tape looper and a plate reverb. 30 patches in MONO, DUO or POLY, a two-track step sequencer with chords and song mode, a random looping modulator and an arpeggiator.",
+   "category": "Synth",
+   "author": "joakimskurk",
+   "image": "images/stardistroyer.webp",
+   "hub_meta": {
+    "sha": "3208d800",
+    "fields": {
+     "what": "A starship FM synth: sixteen oscillators morphed on an X/Y field, a morphing resonator, multiband destruction, a delay, a tape looper and a plate reverb. 30 patches in MONO, DUO or POLY, a two-track step sequencer with chords and song mode, a random looping modulator and an arpeggiator.",
+     "category": "Synth",
+     "author": "joakimskurk"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/stardistroyer-c90334dd.w640.webp",
+     "file": "images/stardistroyer.webp",
+     "sha256": "96b7bb8f72ec5d921adab4c3a36bde71ab9c10e6a4049e74c4f7ac1a33b9b3d1"
+    }
+   },
+   "tag": "Starship FM synth",
+   "site": "https://joakimskurk.github.io/fm1stardistroyer/",
+   "beta": true,
+   "overrides": [
+    "tag"
+   ]
+  },
   "stranger_synth": {
    "what": "Big detuned analogue-style sounds with a split keyboard, arpeggiator, one-finger chords, a heartbeat groove and tape effects. A small town at night reacts on screen as you play. This version cannot LINK to a second FM-1.",
    "category": "Synth",
@@ -2306,6 +2513,31 @@
      "what": "A Mega Drive / Genesis music tracker. It emulates the YM2612 and SN76489 chips: six FM channels, three square waves and noise, with Deflemask-style effects, 128 FM presets, a drum kit on the DAC, 256 song slots, a demo song and VGM export."
     }
    }
+  },
+  "vavehero": {
+   "what": "A rhythm game: notes come down a neon highway, you play them on the white keys while the key LEDs show what comes next, and a synthwave band plays along, every sound made on the FM-1. Eight songs from EASY to EXP, FREE SOLO parts, and MIDI MODE for a DAW.",
+   "category": "Other",
+   "author": "joakimskurk",
+   "image": "images/vavehero.webp",
+   "hub_meta": {
+    "sha": "804fdbe0",
+    "fields": {
+     "what": "A rhythm game: notes come down a neon highway, you play them on the white keys while the key LEDs show what comes next, and a synthwave band plays along, every sound made on the FM-1. Eight songs from EASY to EXP, FREE SOLO parts, and MIDI MODE for a DAW.",
+     "category": "Other",
+     "author": "joakimskurk"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/vavehero-32b95a32.w640.webp",
+     "file": "images/vavehero.webp",
+     "sha256": "87e546b4a1d1fd718e8cbe48f2321355b5c404b201417a30f5dfe1cffec87f97"
+    }
+   },
+   "tag": "Rhythm game",
+   "site": "https://joakimskurk.github.io/fm1vavehero/",
+   "beta": false,
+   "overrides": [
+    "tag"
+   ]
   },
   "vector37": {
    "image": "images/vector37.png",
