@@ -955,6 +955,25 @@
     "what"
    ]
   },
+  "fm1dock": {
+   "what": "One firmware, many synths: hold HOME and pick CS-1, Scintilla (the Elka Synthex), OberVave or a sine, no reflashing. Add PROPHET, B3 ORGAN, Niagara Drift, ARTIHIVE, FM-106, FM-1 SID, AMB-1, FoMni, MONK-1, FiMba-1, GATOR, DUB-1, FMINI-1, FM6, ATEK303, KEYS, FLAT-20, ESQ-1, ARP 2600, JT-80X0 and…",
+   "category": "Synth",
+   "hub_meta": {
+    "sha": "b66774b8",
+    "fields": {
+     "what": "One firmware, many synths: hold HOME and pick CS-1, Scintilla (the Elka Synthex), OberVave or a sine, no reflashing. Add PROPHET, B3 ORGAN, Niagara Drift, ARTIHIVE, FM-106, FM-1 SID, AMB-1, FoMni, MONK-1, FiMba-1, GATOR, DUB-1, FMINI-1, FM6, ATEK303, KEYS, FLAT-20, ESQ-1, ARP 2600, JT-80X0 and…",
+     "category": "Synth"
+    }
+   },
+   "tag": "One firmware, many synths",
+   "site": "https://joakimeriksson.github.io/fm1-dock/",
+   "port": "FM-1_921",
+   "beta": false,
+   "image": "images/fm1dock.png",
+   "overrides": [
+    "tag"
+   ]
+  },
   "fmav1": {
    "what": "A semi-modular mono synth: VCO, self-oscillating 4-pole ladder filter, LFO, ADSR, VCA, wave folder, S+H, mixer and a patchbay with normals and dummy plugs. Four tracks on their own MIDI channels, MIDI clock sync, arpeggiator, chorus, delay and reverb, 90 sounds. Made for blind players too.",
    "category": "Synth",
@@ -1429,6 +1448,17 @@
    "overrides": [
     "tag"
    ]
+  },
+  "mashina": {
+   "author": "Misha Mashina",
+   "category": "Synth",
+   "tag": "Six-track live MIDI sound module",
+   "what": "Misha Mashina's JIANT-based firmware turns the FM-1 into a sound module for external keyboards and pads: six tracks with their own MIDI channels, key and velocity zones, ten synth and four drum engines, and 128 presets in projects you recall live. No song sequencer.",
+   "site": "https://mishamashinamm.github.io/mashina-fm1-fw/",
+   "editor": "https://mishamashinamm.github.io/mashina-fm1-fw/webapp/editor/",
+   "port": "MASHINA",
+   "beta": false,
+   "image": "images/mashina.png"
   },
   "matryoshka": {
    "image": "images/matryoshka.png",
@@ -2191,6 +2221,25 @@
    "beta": false,
    "image": "images/samsara.png"
   },
+  "shineon": {
+   "what": "A string ensemble in the spirit of the late-70s machines, grown out of OberVave: divide-down keyers with 16', 8' and 4' footages, register filters, a BBD ensemble and a phaser per sound. Now on four tracks with a mixer, delay, reverb, drive, a master and the step sequencer.",
+   "category": "Synth",
+   "hub_meta": {
+    "sha": "3344a7ae",
+    "fields": {
+     "what": "A string ensemble in the spirit of the late-70s machines, grown out of OberVave: divide-down keyers with 16', 8' and 4' footages, register filters, a BBD ensemble and a phaser per sound. Now on four tracks with a mixer, delay, reverb, drive, a master and the step sequencer.",
+     "category": "Synth"
+    }
+   },
+   "tag": "String ensemble, four tracks",
+   "site": "https://github.com/zvenson/shineon",
+   "port": "Felucca",
+   "beta": false,
+   "image": "images/shineon.png",
+   "overrides": [
+    "tag"
+   ]
+  },
   "sid": {
    "image": "images/sid.png",
    "author": "Joakim Eriksson",
@@ -2245,6 +2294,34 @@
      "what": "Turns the FM-1 into a C64 SID machine: two SIDs measured on real chips, a GoatTracker 2 tracker-sequencer with swing, Euclid, ratchets and punch pads, .sid playback, .sid to song and sounds, LAB, DAW parts and chords, AI-made songs and sounds, Bluetooth MIDI, Bluetooth and USB keyboards, Live Link."
     }
    }
+  },
+  "sillage": {
+   "what": "Sillage 3.8: an 8-track groovebox for the M-VAVE FM-1, based on Skiff and Felucca. Up to 256 steps per track, polymeter, and a new wavetable engine with five tables, smooth morphing, tempo-synced modulation and per-voice drift. Latched GLO opens LIVE JAM: mute and solo tracks, select a track and…",
+   "category": "Groovebox",
+   "editor": "https://lelacnoir-lab.github.io/Sillage/editor.html",
+   "author": "T-TAURI",
+   "image": "images/sillage.webp",
+   "hub_meta": {
+    "sha": "24ea0b81",
+    "fields": {
+     "what": "Sillage 3.8: an 8-track groovebox for the M-VAVE FM-1, based on Skiff and Felucca. Up to 256 steps per track, polymeter, and a new wavetable engine with five tables, smooth morphing, tempo-synced modulation and per-voice drift. Latched GLO opens LIVE JAM: mute and solo tracks, select a track and…",
+     "category": "Groovebox",
+     "editor": "https://lelacnoir-lab.github.io/Sillage/editor.html",
+     "author": "T-TAURI"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/sillage-7eded664.w640.webp",
+     "file": "images/sillage.webp",
+     "sha256": "d10485cd77093ae19855290e57785e1475abe09e58148302e96e18bff3fe9fa1"
+    }
+   },
+   "tag": "Eight-track groovebox, 256 steps",
+   "site": "https://lelacnoir-lab.github.io/Sillage/",
+   "port": "Felucca",
+   "beta": false,
+   "overrides": [
+    "tag"
+   ]
   },
   "six_machines": {
    "what": "A performance drum machine in the spirit of the Elektron boxes and the LXR-02: six machines with an FM drum and cymbals, four sweetspot macros each, p-locks, conditions, retrigs, a master with compressor, reverb and delay, live pads and mutes; follows MIDI clock in or leads with clock out.",
