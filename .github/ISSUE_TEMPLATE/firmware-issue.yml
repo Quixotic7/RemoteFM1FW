@@ -1,0 +1,62 @@
+name: Report a problem with a firmware
+description: A firmware in the catalog doesn't load, sounds wrong, hangs or behaves differently than on the FM-1.
+title: "[issue] <firmware name>: <short description>"
+labels: ["firmware-issue"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Firmware (name and version)
+      description: As the player's header shows it, e.g. "Felucca 1.8.3".
+    validations:
+      required: true
+
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where does it happen?
+      multiple: true
+      options:
+        - remotefm1.com (browser)
+        - RemoteFM1 for iOS
+        - RemoteFM1 for Android
+        - FM-1Ception (VST / AU / desktop)
+        - Ableton Move
+        - Somewhere else
+    validations:
+      required: true
+
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of problem?
+      options:
+        - It doesn't load or start
+        - It hangs or crashes
+        - The sound is wrong, glitchy or missing
+        - The screen or LEDs are wrong
+        - Keys, knobs or MIDI don't work right
+        - Saving or loading doesn't work
+        - Something else
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: What happened?
+      description: What you did, what you expected and what happened instead. Does the same firmware work on a real FM-1?
+    validations:
+      required: true
+
+  - type: input
+    id: setup
+    attributes:
+      label: Browser, device and OS
+      description: e.g. "Chrome 131, MacBook Air M2, macOS 15", and whether an FM-1 was connected.
+
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots, recordings or console output
+      description: Optional. Drag files here.
