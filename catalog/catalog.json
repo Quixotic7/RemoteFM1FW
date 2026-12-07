@@ -1382,16 +1382,11 @@
    "author": "StripedBear",
    "image": "images/freitakt.png",
    "hub_meta": {
-    "sha": "00a48bf0",
+    "sha": "c8e01f75",
     "fields": {
      "what": "A Model:Cycles-style groovebox: 6 tracks with free polymeter and polyrhythm, parameter and machine locks, per-step note length, ARP/retrigger, a CHORD machine and MIDI out. A fork of Hortator.",
      "category": "Groovebox",
      "author": "StripedBear"
-    },
-    "image": {
-     "url": "https://thefirmwarehub.com/fw/cards/freitakt-a5266ca3.w640.webp",
-     "file": "images/freitakt.webp",
-     "sha256": "dc0989bc7dd51431a03f300890c63ec6a20aaefb7f03ec627482e8bb0e1dd103"
     }
    },
    "tag": "Six-track polymeter groovebox",
@@ -2200,14 +2195,14 @@
    "beta": true
   },
   "nyma": {
-   "what": "Keys that don't play notes: each turns the drone itself into a slowly fading granular layer. Four free-tuned voices, cross FM, a huge reverb with freeze and shimmer, 25 chords, 20 moods with living scenes. Just want a background drone? Turn on AUTO and it plays on by itself.",
+   "what": "Turns the FM-1 into an ambient machine. A four-voice drone with 20 animated moods; press REC, play a few notes, and a music box fits them to the drone and plays them on, never quite the same, with an auto pad and a touch of tape. Keys add granular layers; AUTO plays by itself.",
    "category": "Synth",
    "author": "Tentacle",
    "image": "images/nyma.webp",
    "hub_meta": {
-    "sha": "584afb03",
+    "sha": "67466167",
     "fields": {
-     "what": "Keys that don't play notes: each turns the drone itself into a slowly fading granular layer. Four free-tuned voices, cross FM, a huge reverb with freeze and shimmer, 25 chords, 20 moods with living scenes. Just want a background drone? Turn on AUTO and it plays on by itself.",
+     "what": "Turns the FM-1 into an ambient machine. A four-voice drone with 20 animated moods; press REC, play a few notes, and a music box fits them to the drone and plays them on, never quite the same, with an auto pad and a touch of tape. Keys add granular layers; AUTO plays by itself.",
      "category": "Synth",
      "author": "Tentacle"
     },
@@ -3337,6 +3332,15 @@
    "beta": false,
    "image": "images/x0x.png",
    "port": "X0X FM-1"
+  },
+  "x0x_rmx": {
+   "author": "Mr. Roboto",
+   "category": "Groovebox",
+   "tag": "Orb-inspired Remix for FM-1",
+   "site": "https://mr-roboto.github.io/fm1-x0x-rmx/",
+   "beta": false,
+   "image": "images/x0x_rmx.png",
+   "what": "A fork of Charles Vestal's X0X: a stereo groovebox with a 909, an 808, two 303s and a breakbeat player, plus an Orb-inspired Remix that picks bank and pattern per part, Grids MAP and EUCLID drum generation, an extended TB-3PO, a 303 Morph waveform and six LCD colour schemes."
   },
   "yehnah": {
    "what": "Six-track groovebox firmware with 25 synthesis engines, 800+ presets and no samples. Chord layouts you play with one thumb, a 64-step sequencer, idea generators, songs with arrangement, SWARM, TRACE and XYZ sound-morphing pads, a browser editor and emulator.",
