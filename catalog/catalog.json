@@ -1533,15 +1533,15 @@
    "beta": true
   },
   "guru600": {
-   "what": "The FM-1 becomes a Prophet-600, and more: 255 sounds, plus what 1982 could not do (high-pass filter, 12 dB slope, sub-oscillator, noise, a wider Poly-Mod, a second LFO, up to eight voices). A web editor in 7 languages, four tracks with sequencer, arpeggiator, morph and two insert effects each…",
+   "what": "FM-1 becomes Prophet-600: 255 sounds, HPF, 12 dB slope, sub-osc, noise, 2nd LFO, wider Poly-Mod, unison, 8 voices. MORPH, MUTATE. 4 tracks: sequencer, arp, 2 inserts each. Chord memory. MIDI knobs. Full backup. 7-language web editor. Mac/PC app, web: emulator linked to FM-1, big screen.",
    "category": "Synth",
    "editor": "https://marcgoudy.github.io/guru-600/editor/",
    "author": "Marc Massé",
    "image": "images/guru600.webp",
    "hub_meta": {
-    "sha": "7e582968",
+    "sha": "cd17611e",
     "fields": {
-     "what": "The FM-1 becomes a Prophet-600, and more: 255 sounds, plus what 1982 could not do (high-pass filter, 12 dB slope, sub-oscillator, noise, a wider Poly-Mod, a second LFO, up to eight voices). A web editor in 7 languages, four tracks with sequencer, arpeggiator, morph and two insert effects each…",
+     "what": "FM-1 becomes Prophet-600: 255 sounds, HPF, 12 dB slope, sub-osc, noise, 2nd LFO, wider Poly-Mod, unison, 8 voices. MORPH, MUTATE. 4 tracks: sequencer, arp, 2 inserts each. Chord memory. MIDI knobs. Full backup. 7-language web editor. Mac/PC app, web: emulator linked to FM-1, big screen.",
      "category": "Synth",
      "editor": "https://marcgoudy.github.io/guru-600/editor/",
      "author": "Marc Massé"
@@ -2178,9 +2178,9 @@
      "author": "Uendeligh"
     },
     "image": {
-     "url": "https://thefirmwarehub.com/fw/cards/noeulim-246876a0.w640.webp",
+     "url": "https://thefirmwarehub.com/fw/cards/noeulim-6e279622.w640.webp",
      "file": "images/noeulim.webp",
-     "sha256": "93e22ff7aa82912ce620b204a7780e4d110aa1e693926fdd7fd5b0b8453054c1"
+     "sha256": "88adc6bd4021cb29529f86c3702d8ba751ef9ec15924110b70a701c16133110a"
     }
    },
    "tag": "Ink landscapes that play"
