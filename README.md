@@ -140,7 +140,9 @@ shows them under About), and the exact source it was built from.
 | `jamtrack-0.2.3.rfm1` | JAMTRACK 0.2.3 | Philip Bos | MIT | [Philip-Bos/jamtrack-fm1](https://github.com/Philip-Bos/jamtrack-fm1/tree/53e98ae12cbabd9b8d9a2ed804f72167ad5f4911) |
 | `jangada-1.0.1.rfm1` | Jangada 1.0.1 | zednaked | GPL-3.0-only | [zednaked/jangada](https://github.com/zednaked/jangada/tree/46e6c2c2ed94b609918aa6f5f7381fac915ffc45) |
 | `jekyllhyde-1.0.1.rfm1` | JEKYLL/HYDE 1.0.1 † | Skylark Sound Design | GPL-3.0-only | [SkylarkSoundDesign/jekyll-hyde](https://github.com/SkylarkSoundDesign/jekyll-hyde/tree/aab7ee124a007e0afbd53e7e141f4a82e0706a94) |
-| `jiant-10.26.rfm1` | JIANT FM 10.26 | juanjiant-bit | GPL-3.0-only | [juanjiant-bit/JIANT](https://github.com/juanjiant-bit/JIANT/tree/5db7ffcd2185030ca776404c990c58f2ed54f822) |
+| `jiant-10.9.07.rfm1` | JIANT FM 10.9.07 | juanjiant-bit | GPL-3.0-only | [juanjiant-bit/JIANT](https://github.com/juanjiant-bit/JIANT/tree/c1fb1571a3e45f51f63936446ad8ed27ab84171c) |
+| `jiantbyte-1.8.1.rfm1` | JIANT BYTE 1.8.1 † | juanjiant-bit (Juan Jiant), Leo Kuroshita (Hügelton Instruments) (Felucca) | GPL-3.0-only | [juanjiant-bit/JIANT-BYTE](https://github.com/juanjiant-bit/JIANT-BYTE/tree/b8a99dc8746d3836ffdf165075adcd769a0ca43a) |
+| `jiantear-beta104.rfm1` | JIANT EAR beta104 † | juanjiant-bit (Juan Jiant) | GPL-3.0-only | [juanjiant-bit/JIANT](https://github.com/juanjiant-bit/JIANT/tree/ee522039da8adbcb2b300c2e5cf5e19dfb1cb161) |
 | `karma-3.1.6.rfm1` | KARMA 3.1.6 † | Ariel Muchnik | GPL-3.0-only (+ the Hügelton icons, all rights reserved) | [eatyourgreensstudio-dotcom/karma-fm1](https://github.com/eatyourgreensstudio-dotcom/karma-fm1/tree/1d67ab98475b598263bc38fc43b57742202bcd96) |
 | `kawa-0.9.rfm1` | KAWA 0.9 | Omnipotard | GPL-3.0-only | [Guizmoh/Kawa-Tracker-Fm1](https://github.com/Guizmoh/Kawa-Tracker-Fm1/tree/757b4bdab86816351000dd7184e5d802398707f7) |
 | `klpmusicbank-1.2.1.rfm1` | KLP Music Bank 1.2.1 | Kai Laigo Productions | MPL-2.0 | [Kaikani/klp-music-bank](https://github.com/Kaikani/klp-music-bank/tree/40b915b7d70019d2050c4fae98fdb21922e42bcd) |
@@ -335,7 +337,7 @@ shows them under About), and the exact source it was built from.
 - FM1VST 0.6.2, branch `rfm1-manager`, commit [`4e5ea8d`](https://github.com/Quixotic7/FM1VST/tree/4e5ea8dc15bd9d0a77538ba095465871228be227), Emscripten 6.0.13: `hv303-2.2.8-3030.rfm1`, `roosterbb1-1.0.rfm1`
 - FM1VST 0.6.2, branch `rfm1-manager`, commit [`5564f2e`](https://github.com/Quixotic7/FM1VST/tree/5564f2e738f4a1e028d91771296763fd9aa67295), Emscripten 6.0.13: `infekt-1.19.8.rfm1`
 - FM1VST 0.8.0, the author's fork, commit [`e0e5b27`](https://github.com/aarongrando/FM1VST/tree/e0e5b27f080bde7370b04d75a4c14e381cdda476), Emscripten 6.0.13: `jamesos-1.0.1.rfm1`
-- FM1VST 0.6.2, commit [`ea5e604`](https://github.com/Quixotic7/FM1VST/tree/ea5e6043a3dedc92cc1079ab4c2ce4c5494b583a), Emscripten 6.0.13: `jiant-10.26.rfm1`, `pigeon-0.4.1.rfm1`
+- FM1VST 0.6.2, branch `rfm1-manager`, commit [`088338f`](https://github.com/Quixotic7/FM1VST/tree/088338f7c40be32bd5a789a6e9f557ac52ccf58f), Emscripten 6.0.13: `jiant-10.9.07.rfm1`, `jiantbyte-1.8.1.rfm1`, `jiantear-beta104.rfm1`
 - FM1VST 0.6.2, commit [`0999d14`](https://github.com/Quixotic7/FM1VST/tree/0999d14d7a6529ce4c028abd0e24ddad46f25521), Emscripten 6.0.13: `karma-3.1.6.rfm1`
 - FM1VST 0.6.2, commit [`3602685`](https://github.com/Quixotic7/FM1VST/tree/3602685c5d3d9d222d9058b88fae633cb3d9191f), Emscripten 6.0.13: `kwasub-1.1.03.rfm1`
 - FM1VST 0.6.2, branch `rfm1-manager`, commit [`a458d06`](https://github.com/Quixotic7/FM1VST/tree/a458d067e683318ace89161750001f879924c67b), Emscripten 6.0.13: `loafbreaker-0.9.130.rfm1`
@@ -355,6 +357,7 @@ shows them under About), and the exact source it was built from.
 - FM1VST 0.6.2, commit [`3395a0f`](https://github.com/Quixotic7/FM1VST/tree/3395a0f55e45e6443521ad4ffd89dbb46e10b012), Emscripten 6.0.13: `patchwerk-1.0.3.rfm1`
 - FM1VST 0.6.2, commit [`3c6bc65`](https://github.com/Quixotic7/FM1VST/tree/3c6bc659af735f7cca69b5bd3de956ffbbc85e52), Emscripten 6.0.13: `penumbra-1.14.rfm1`
 - FM1VST 0.6.2, branch `rfm1-manager`, commit [`aa8aa3e`](https://github.com/Quixotic7/FM1VST/tree/aa8aa3e441a833471a985b453f3cb2cba73cd942), Emscripten 6.0.13: `perilcrosser-1.1.0.rfm1`
+- FM1VST 0.6.2, commit [`ea5e604`](https://github.com/Quixotic7/FM1VST/tree/ea5e6043a3dedc92cc1079ab4c2ce4c5494b583a), Emscripten 6.0.13: `pigeon-0.4.1.rfm1`
 - FM1VST 0.6.2, branch `rfm1-manager`, commit [`ff85db0`](https://github.com/Quixotic7/FM1VST/tree/ff85db0d3f994e3ff4fc0cb88bb4734178eabb31), Emscripten 6.0.13: `playloopfm-2.1.1.rfm1`
 - FM1VST 0.6.2, branch `rfm1-manager`, commit [`99e1e02`](https://github.com/Quixotic7/FM1VST/tree/99e1e02c08c21daccf20606e1b7552019581de5e), Emscripten 6.0.13: `problem6-1.7.0.rfm1`
 - FM1VST 0.6.2, commit [`aff8cdf`](https://github.com/Quixotic7/FM1VST/tree/aff8cdf9ae2115d3928e155bb9a4dd558337ef91), Emscripten 6.0.13: `purplemonkey-0.12.rfm1`

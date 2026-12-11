@@ -2131,13 +2131,35 @@
   },
   "jiant": {
    "tag": "Bio-synthetic OS",
-   "what": "A bio-synthetic groovebox: six tracks drawn as living beings in thermal colours, eight engines (FM6 with Dexed, analog, phase, voice…), mutating macros, song mode from SLOOP. Not yet tested much on a real FM-1.",
+   "what": "A bio-synthetic groovebox: six tracks drawn as living beings in thermal colours, eight engines (FM6 with Dexed, analog, phase, voice…), mutating macros, song mode from SLOOP.",
    "category": "Groovebox",
    "author": "juanjiant",
    "site": "https://juanjiant-bit.github.io/JIANT/",
    "beta": false,
    "image": "images/jiant.png",
    "editor": "https://juanjiant-bit.github.io/JIANT/webapp/editor/",
+   "port": "FM-1"
+  },
+  "jiantbyte": {
+   "tag": "Bytebeat groovebox",
+   "what": "Bytebeat, floatbeat and formula firmware: every sound, drum, drone and punch-in is a formula of time, on six tracks. Built on JIANT FM, with its sequencer, songs and effects, plus a formula radio you play as a sampler.",
+   "category": "Groovebox",
+   "author": "juanjiant",
+   "site": "https://juanjiant-bit.github.io/JIANT/studio/",
+   "beta": false,
+   "image": "images/jiantbyte.png",
+   "editor": "https://juanjiant-bit.github.io/JIANT-BYTE/webapp/editor/",
+   "port": "FM-1"
+  },
+  "jiantear": {
+   "tag": "Sampler groovebox (beta)",
+   "what": "Turns the FM-1 into a sampler groovebox: record and chop your own sounds, play them through drum-kit, GRAIN and RADIO engines, and sequence them in songs. A beta of Juan Jiant's sample firmware from JIANT Studio, built on JIANT FM.",
+   "category": "Groovebox",
+   "author": "juanjiant",
+   "site": "https://juanjiant-bit.github.io/JIANT/studio/",
+   "beta": true,
+   "image": "images/jiantear.png",
+   "editor": "https://juanjiant-bit.github.io/JIANT/studio/ear/webapp/editor/",
    "port": "FM-1"
   },
   "karma": {
