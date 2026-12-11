@@ -2,6 +2,15 @@
  "schema": 1,
  "about": "Card text and thumbnails for the .rfm1 files of Quixotic7/RemoteFM1FW, by manifest id (catalog/SCHEMA.md).",
  "firmwares": {
+  "386dx": {
+   "what": "A karaoke robot with a band: it sings songs from karaoke and MIDI files, or lines you type, to the notes you play. Its face is the voice. Keys, bass and drums play along, with a step sequencer and sixteen punch-in effects.",
+   "category": "Other",
+   "author": "seajaysec",
+   "beta": false,
+   "image": "images/386dx.png",
+   "site": "https://386dx.linecross.ing/",
+   "editor": "https://386dx.linecross.ing/"
+  },
   "a22": {
    "what": "An FM workstation: fifteen engines (FM, electric piano, analog, wavetable, drums, 8-bit chip, modelled saxophone, clarinet and flute, and more) with eight algorithms each, eight effects, a four-track tape with knob automation, a mixer, sequencers and colour vector graphics. Derived from h1 by Jake…",
    "category": "Synth",
@@ -41,8 +50,48 @@
    },
    "tag": "Experimental noise synth"
   },
+  "adrift": {
+   "what": "Adrift transforms the M-VAVE FM-1 into a 16-voice, 6-part Bucket-Brigade Resonator synthesizer, capable of plucked guitars, bowed cellos, buzzing sitars, granular clouds, hands-free drones, and massive unison leads.",
+   "category": "Synth",
+   "author": "Romain Guy",
+   "image": "images/adrift.webp",
+   "hub_meta": {
+    "sha": "e45ce4c5",
+    "fields": {
+     "what": "Adrift transforms the M-VAVE FM-1 into a 16-voice, 6-part Bucket-Brigade Resonator synthesizer, capable of plucked guitars, bowed cellos, buzzing sitars, granular clouds, hands-free drones, and massive unison leads.",
+     "category": "Synth",
+     "author": "Romain Guy"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/adrift-5a5daf7e.w640.webp",
+     "file": "images/adrift.webp",
+     "sha256": "afba4c0da2bd07493a150a5b1764baf115efd7bd01a7fdee55a2dc894e6aa201"
+    }
+   }
+  },
   "after_images": {
    "image": "images/after_images.png"
+  },
+  "aisling": {
+   "what": "Irish ambient music that plays itself for ever: harps, flute and drone. Eight pieces to steer, or play along. New in 1.9: SESH. Several FM-1s play together as a pub session band, one leading, the others following as fiddle, bouzouki, bodhrán, pipes and whistle.",
+   "category": "Synth",
+   "editor": "https://stephencummins.github.io/fm1-aisling/editor/",
+   "author": "CU_STE",
+   "image": "images/aisling.webp",
+   "hub_meta": {
+    "sha": "4ed49a16",
+    "fields": {
+     "what": "Irish ambient music that plays itself for ever: harps, flute and drone. Eight pieces to steer, or play along. New in 1.9: SESH. Several FM-1s play together as a pub session band, one leading, the others following as fiddle, bouzouki, bodhrán, pipes and whistle.",
+     "category": "Synth",
+     "editor": "https://stephencummins.github.io/fm1-aisling/editor/",
+     "author": "CU_STE"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/aisling-d8c8094e.w640.webp",
+     "file": "images/aisling.webp",
+     "sha256": "10cf3855114f6b520f4e6ad90621db6c885570c71b016f1497bcad2b07c7af3b"
+    }
+   }
   },
   "amb": {
    "tag": "Generative ambient",
@@ -78,6 +127,46 @@
    "site": "https://github.com/ejtb76/amenity",
    "beta": false
   },
+  "anemoa": {
+   "what": "A generative groovebox: four tracks in one scale, each playing its steps or a generator (TURING, MARKOV, TREE, EUCLID, ATLAS, BALLS, CHORDS, ANSWER) that keeps evolving. SUB, CHIP, FM and drum kits on 12 voices, reverb, tape delay, ducking, LFOs, automation, punch-in, and a pixel-art sunset.",
+   "category": "Groovebox",
+   "author": "HijolGit",
+   "image": "images/anemoa.webp",
+   "hub_meta": {
+    "sha": "b46c5394",
+    "fields": {
+     "what": "A generative groovebox: four tracks in one scale, each playing its steps or a generator (TURING, MARKOV, TREE, EUCLID, ATLAS, BALLS, CHORDS, ANSWER) that keeps evolving. SUB, CHIP, FM and drum kits on 12 voices, reverb, tape delay, ducking, LFOs, automation, punch-in, and a pixel-art sunset.",
+     "category": "Groovebox",
+     "author": "HijolGit"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/anemoa-6df6c457.w640.webp",
+     "file": "images/anemoa.webp",
+     "sha256": "39016615acfa0305df447bdd2f756328ac3c13791cc3b512587a380003322bb3"
+    }
+   }
+  },
+  "araminta": {
+   "what": "Synthesizer firmware for the M-VAVE FM-1. A Felucca 1.5.1 fork with free take, punch-ins, DRUM-X, 13 engines, and a chainable effects list.",
+   "category": "Groovebox",
+   "editor": "https://wulgaren.github.io/Araminta/webapp/editor/",
+   "author": "Wulgaren",
+   "image": "images/araminta.webp",
+   "hub_meta": {
+    "sha": "d22d221a",
+    "fields": {
+     "what": "Synthesizer firmware for the M-VAVE FM-1. A Felucca 1.5.1 fork with free take, punch-ins, DRUM-X, 13 engines, and a chainable effects list.",
+     "category": "Groovebox",
+     "editor": "https://wulgaren.github.io/Araminta/webapp/editor/",
+     "author": "Wulgaren"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/araminta-6d7e8fe8.w640.webp",
+     "file": "images/araminta.webp",
+     "sha256": "2cca78a18ca981a86eec7500722d6bd90dc4496d8ec28e9abd3d5af90c820646"
+    }
+   }
+  },
   "arcticscream": {
    "image": "images/arcticscream.png",
    "author": "PolarPatch",
@@ -89,6 +178,86 @@
    "port": "Arctic Scream",
    "beta": false
   },
+  "arcturus": {
+   "what": "An experimental, self-playing wavetable instrument for generative, evolving soundscapes. Four PPG-style oscillators, Serge-style function generators, sample-and-holds and logic, patched through mod and gate matrices. 12 bit, 22kHz, green phosphor CRT, Fairlight-style pages.",
+   "category": "Synth",
+   "author": "Zeptosecond DSP",
+   "image": "images/arcturus.webp",
+   "hub_meta": {
+    "sha": "8b4e23a2",
+    "fields": {
+     "what": "An experimental, self-playing wavetable instrument for generative, evolving soundscapes. Four PPG-style oscillators, Serge-style function generators, sample-and-holds and logic, patched through mod and gate matrices. 12 bit, 22kHz, green phosphor CRT, Fairlight-style pages.",
+     "category": "Synth",
+     "author": "Zeptosecond DSP"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/arcturus-7b338464.w640.webp",
+     "file": "images/arcturus.webp",
+     "sha256": "76b9855edfeff851976dbd02bd18cd146e7efb2d730ae35b16b1e9804d86ee52"
+    }
+   }
+  },
+  "assid": {
+   "what": "The ATEK303 acid groovebox plus a drum track on the same clock: eight synthesized TR-808/909/707 voices, no samples, a seeded 64-step generator with mutations and LOCK for both tracks, an 8x16 drum matrix, swing, three kits, drive, chorus, delay, reverb and eight factory presets.",
+   "category": "Groovebox",
+   "author": "altessproduction",
+   "image": "images/assid.webp",
+   "hub_meta": {
+    "sha": "6a7b45ee",
+    "fields": {
+     "what": "The ATEK303 acid groovebox plus a drum track on the same clock: eight synthesized TR-808/909/707 voices, no samples, a seeded 64-step generator with mutations and LOCK for both tracks, an 8x16 drum matrix, swing, three kits, drive, chorus, delay, reverb and eight factory presets.",
+     "category": "Groovebox",
+     "author": "altessproduction"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/assid-0aecc465.w640.webp",
+     "file": "images/assid.webp",
+     "sha256": "75ecd9a70fe82f0ed33682402302d2bb3843e0e0e021969ab2c3602a1d435d6d"
+    }
+   }
+  },
+  "atek303": {
+   "what": "A TB-303 style acid synth with its own pattern generator: press PLAY and a line plays. Generate, mutate and undo patterns up to 64 steps, edit steps in a piano roll, add drive, chorus, synced delay and plate reverb. The ATEK303 engine from VCV Rack with 14 oscillators and its fine tuning, 15…",
+   "category": "Synth",
+   "editor": "https://animatek.github.io/FM1-Animatek/atek303/editor/",
+   "author": "Animatek",
+   "image": "images/atek303.webp",
+   "hub_meta": {
+    "sha": "a346d245",
+    "fields": {
+     "what": "A TB-303 style acid synth with its own pattern generator: press PLAY and a line plays. Generate, mutate and undo patterns up to 64 steps, edit steps in a piano roll, add drive, chorus, synced delay and plate reverb. The ATEK303 engine from VCV Rack with 14 oscillators and its fine tuning, 15…",
+     "category": "Synth",
+     "editor": "https://animatek.github.io/FM1-Animatek/atek303/editor/",
+     "author": "Animatek"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/atek303-743d0852.w640.webp",
+     "file": "images/atek303.webp",
+     "sha256": "036407c6eb1841a2984f6a6a21fdf4718e2a00ffc1a8a08bcab3e1c55c569840"
+    }
+   }
+  },
+  "atlatl": {
+   "what": "A six-track groovebox for the FM-1, forked from Skiff 2.7: a SYNTH with analog, 303 and Plaits-style oscillators, an acid filter and OberVave presets, supersaw unison with stacks, a Minimoog voice, classic drum models, more trig conditions, a step arpeggiator, a multiband compressor, 8-channel USB…",
+   "category": "Groovebox",
+   "editor": "https://likst4.github.io/skiff-atlatl/editor/",
+   "author": "LIkst4",
+   "image": "images/atlatl.webp",
+   "hub_meta": {
+    "sha": "fdfa9b45",
+    "fields": {
+     "what": "A six-track groovebox for the FM-1, forked from Skiff 2.7: a SYNTH with analog, 303 and Plaits-style oscillators, an acid filter and OberVave presets, supersaw unison with stacks, a Minimoog voice, classic drum models, more trig conditions, a step arpeggiator, a multiband compressor, 8-channel USB…",
+     "category": "Groovebox",
+     "editor": "https://likst4.github.io/skiff-atlatl/editor/",
+     "author": "LIkst4"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/atlatl-9aa2a5a0.w640.webp",
+     "file": "images/atlatl.webp",
+     "sha256": "cdff37dbdc3a6a2389328b8e016d8938c854260dacf640101f1acc22e4e72e2b"
+    }
+   }
+  },
   "aurora": {
    "author": "twochannels",
    "category": "Synth",
@@ -98,6 +267,46 @@
    "beta": true,
    "image": "images/aurora.png",
    "port": "Felucca"
+  },
+  "aurorafm1": {
+   "what": "Generative ambient that plays by itself and never quite repeats: pads move through chords and return to a motif, bells play phrases of it, and the piece drifts through moods and keys over a drone, wind and a huge reverb. Play pads, bells or a real choir on the keys, under an aurora.",
+   "category": "Groovebox",
+   "author": "Andrew D'Amelio",
+   "image": "images/aurorafm1.webp",
+   "hub_meta": {
+    "sha": "b6f0de4e",
+    "fields": {
+     "what": "Generative ambient that plays by itself and never quite repeats: pads move through chords and return to a motif, bells play phrases of it, and the piece drifts through moods and keys over a drone, wind and a huge reverb. Play pads, bells or a real choir on the keys, under an aurora.",
+     "category": "Groovebox",
+     "author": "Andrew D'Amelio"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/aurora-f23d331f.w640.webp",
+     "file": "images/aurorafm1.webp",
+     "sha256": "5868d819201fef533aaaf2c623985b218df92a426aebb806ca6b5433600c1761"
+    }
+   }
+  },
+  "b3organ": {
+   "what": "A B3 tonewheel organ computed from setBfree's own data: 91 wheels, drawbars for three manuals, key click, vibrato and chorus, percussion, overdrive, reverb, a Leslie and an output equalizer. All 110 setBfree programs, 16 of your own, and a web editor that reads and stores the FM-1's sound.",
+   "category": "Synth",
+   "editor": "https://r-jeb.github.io/setBfree-fm1/editor/",
+   "author": "R-Jeb",
+   "image": "images/b3organ.webp",
+   "hub_meta": {
+    "sha": "3c4534b2",
+    "fields": {
+     "what": "A B3 tonewheel organ computed from setBfree's own data: 91 wheels, drawbars for three manuals, key click, vibrato and chorus, percussion, overdrive, reverb, a Leslie and an output equalizer. All 110 setBfree programs, 16 of your own, and a web editor that reads and stores the FM-1's sound.",
+     "category": "Synth",
+     "editor": "https://r-jeb.github.io/setBfree-fm1/editor/",
+     "author": "R-Jeb"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/b3organ-71b884ee.w640.webp",
+     "file": "images/b3organ.webp",
+     "sha256": "88101c6ce6f1158e3ad605e567c2591bcf39d93fd2259bf58bd5ceef3030b2a9"
+    }
+   }
   },
   "ba55": {
    "what": "A bassline after the Erica Synths DB-01, with only what the DB-01 has: one VCO with sub and noise, BBD detune, overdrive, a Polivoks-style LP/BP filter, a drone-capable VCA, an LFO with 10 shapes, and its 64-step sequencer with accent, slide, mod track, pitch envelope and probability per step…",
@@ -171,6 +380,13 @@
   "bass_something_2": {
    "image": "images/bass_something_2.png"
   },
+  "bb1": {
+   "what": "Two drum machines, sampled classics, a synthesised 808 and Dillo acid bass—our armadillo with the low end. Capture what just happened, recall song FX, edit live and send the mix over USB.",
+   "category": "Drums",
+   "author": "TexasRADIO",
+   "beta": false,
+   "image": "images/bb1.png"
+  },
   "bbljambox": {
    "what": "A 6-track groovebox for jamming, in the style of Digitone and Model:Cycles: FM drums and synth, 808 drums, a mono synth and a sampler, with p-locks, slides, LFOs and live recording.",
    "category": "Groovebox",
@@ -196,6 +412,27 @@
    "overrides": [
     "tag"
    ]
+  },
+  "beetle": {
+   "what": "BEETLE transforms the FM-1 into a powerful 6-channel music workstation. Create beats, design sounds with retro-inspired synth engines, sequence entire songs, and perform with live effects. A complete pocket-sized tracker, drum machine, and synthesizer. Built for creativity, born out of passion.",
+   "category": "Other",
+   "editor": "https://sikkenworks.github.io/BEETLE/BEETLE-Project-Manager.html",
+   "author": "Joppe Sikken (SikkenWorks)",
+   "image": "images/beetle.png",
+   "hub_meta": {
+    "sha": "a1c19e2a",
+    "fields": {
+     "what": "BEETLE transforms the FM-1 into a powerful 6-channel music workstation. Create beats, design sounds with retro-inspired synth engines, sequence entire songs, and perform with live effects. A complete pocket-sized tracker, drum machine, and synthesizer. Built for creativity, born out of passion.",
+     "category": "Other",
+     "editor": "https://sikkenworks.github.io/BEETLE/BEETLE-Project-Manager.html",
+     "author": "Joppe Sikken (SikkenWorks)"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/beetle-caa935c6.png",
+     "file": "images/beetle.png",
+     "sha256": "caa935c69ba0a267fb840ff8404cefe73d5cffed38b5f6e318d52db0a707b060"
+    }
+   }
   },
   "berlinan": {
    "image": "images/berlinan.png",
@@ -324,6 +561,13 @@
     "tag"
    ]
   },
+  "bloom": {
+   "what": "Physical models instead of FM: strings that bend with how hard you hit, gongs that bloom, bowls and bars you bow by leaning on a key, drums, and a tape deck of old film voices, through a fracturing delay, a freezable room and tape wow. Four parts, a kit and two tape decks play at once over MIDI.",
+   "category": "Synth",
+   "author": "alextrzyna",
+   "beta": false,
+   "image": "images/bloom.png"
+  },
   "bourdon": {
    "what": "A drone instrument for the FM-1. Five voices, each with a style, a feedback loop and a VCA, twelve envelopes, and a kick drum with its own sequencer that can duck them. Twelve LFOs with steps and loops, three disruptors (noise, chop, ring), and a mixer, delay, reverb, DJ filter and compressor…",
    "category": "Synth",
@@ -425,6 +669,26 @@
    },
    "tag": "Singing human voice for the…",
    "beta": false
+  },
+  "chimes": {
+   "what": "Six tuned wind chimes for the M-VAVE FM-1. Play the tubes with keys or MIDI, let simulated gusts play them, and shape the tuning, wind, ring, echo and reverb.",
+   "category": "Synth",
+   "author": "Trust This Mechanism",
+   "image": "images/chimes.webp",
+   "hub_meta": {
+    "sha": "4eac01e8",
+    "fields": {
+     "what": "Six tuned wind chimes for the M-VAVE FM-1. Play the tubes with keys or MIDI, let simulated gusts play them, and shape the tuning, wind, ring, echo and reverb.",
+     "category": "Synth",
+     "author": "Trust This Mechanism"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/chimes-ebe87a3a.w640.webp",
+     "file": "images/chimes.webp",
+     "sha256": "d82f413b7adbfd5df6b3cc952e1f8c65acad8f286791cc51457b6eed86732edd"
+    }
+   },
+   "beta": true
   },
   "chipbox": {
    "image": "images/chipbox.png",
@@ -843,6 +1107,25 @@
    "overrides": [
     "tag"
    ]
+  },
+  "delrio": {
+   "what": "A rhythm box of ceremony percussion: djembe, cajon, udu, clapsticks, maracas and triangle on the black keys, a step sequencer on the white keys. The berimbau and the capoeira's bateria have their own page. A tanpura and a shruti box sound alone or under the rhythm.",
+   "category": "Drums",
+   "author": "Jess Del Rio",
+   "image": "images/delrio.webp",
+   "hub_meta": {
+    "sha": "9a8d4f2b",
+    "fields": {
+     "what": "A rhythm box of ceremony percussion: djembe, cajon, udu, clapsticks, maracas and triangle on the black keys, a step sequencer on the white keys. The berimbau and the capoeira's bateria have their own page. A tanpura and a shruti box sound alone or under the rhythm.",
+     "category": "Drums",
+     "author": "Jess Del Rio"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/delrio-fd6a9aff.w640.webp",
+     "file": "images/delrio.webp",
+     "sha256": "9b5d87c8e927d6804d7c73d9931839a27931137e597f91af175f5d1ee30cd370"
+    }
+   }
   },
   "demake": {
    "what": "An ambient lofi machine on 64 of its author's own pedal recordings: three synths, each with a piano roll, eight patterns, its own reverb, delay or tape echo and motion; huge shared reverbs, colour and old media over the whole mix; a chord machine and an arpeggiator, sixteen scenes, a song mode.",
@@ -1766,6 +2049,13 @@
     "tag"
    ]
   },
+  "gator": {
+   "what": "A monophonic macro-oscillator on the open Plaits DSP: all 24 models with harmonics, timbre and morph, an 8-slot mod matrix fed by an envelope, two LFOs, velocity, aftertouch and random, a low-pass gate, and a DRONE mode.",
+   "category": "Synth",
+   "author": "npi3pak",
+   "beta": false,
+   "image": "images/gator.png"
+  },
   "ghoulbox": {
    "tag": "Dungeon synth",
    "what": "Dungeon synth: a cathedral hall reverb, tape and crush, a hurdy-gurdy engine, choirs, organs and recorded psaltery and harp, an old-RPG screen with wall torches.",
@@ -1776,6 +2066,26 @@
    "image": "images/ghoulbox.png",
    "editor": "https://jasonpersinger.me/ghoulbox-fm1-dungeon-synth/webapp/editor/",
    "port": "Felucca"
+  },
+  "gio": {
+   "what": "A generative disco machine after Giorgio Moroder's Munich sound. It plays itself: a sequenced bass, strings or choir, a lead that answers what you play on the white keys, four-on-the-floor drums. Nine songs, each a form with its own chords. Pick a song, key and bass pattern; hold or skip sections.",
+   "category": "Groovebox",
+   "author": "Guinan",
+   "image": "images/gio.webp",
+   "hub_meta": {
+    "sha": "5e4c22ab",
+    "fields": {
+     "what": "A generative disco machine after Giorgio Moroder's Munich sound. It plays itself: a sequenced bass, strings or choir, a lead that answers what you play on the white keys, four-on-the-floor drums. Nine songs, each a form with its own chords. Pick a song, key and bass pattern; hold or skip sections.",
+     "category": "Groovebox",
+     "author": "Guinan"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/gio-aacda145.w640.webp",
+     "file": "images/gio.webp",
+     "sha256": "255f91e7fe9db263c7c174c90fc3b73df85418e70bbb291d41f3e4dbca630a1d"
+    }
+   },
+   "beta": true
   },
   "glitch": {
    "what": "GR!MM 3.0 for the M-VAVE FM-1 with a glitch lane: any step of any track can carry a glitch (stutter, reverse, tape stop, crush, chop, throw, drop) with its own chance, so the pattern glitches itself, differently every bar. GR!MM's sources, sequencer and effects, a factory bank of its own (44 new…",
@@ -1983,6 +2293,25 @@
    "port": "Felucca",
    "beta": false
   },
+  "helios": {
+   "what": "A live synth with one fat, paraphonic voice: two oscillators with hard sync, a resonant ladder filter, two envelopes, an LFO, chorus, phaser and tremolo, a lo-fi echo you can throw into self-oscillation and a warm hall. On the screen a gold sun moves with the sound.",
+   "category": "Synth",
+   "author": "Filipp D.",
+   "image": "images/helios.webp",
+   "hub_meta": {
+    "sha": "650bcafb",
+    "fields": {
+     "what": "A live synth with one fat, paraphonic voice: two oscillators with hard sync, a resonant ladder filter, two envelopes, an LFO, chorus, phaser and tremolo, a lo-fi echo you can throw into self-oscillation and a warm hall. On the screen a gold sun moves with the sound.",
+     "category": "Synth",
+     "author": "Filipp D."
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/helios-05c02008.w640.webp",
+     "file": "images/helios.webp",
+     "sha256": "762258e4c370355289d78fb43083a28ce6494ffa21878c638e7aa243ba0a7a79"
+    }
+   }
+  },
   "hortator": {
    "tag": "Drum machine",
    "what": "A drum machine: eight tracks of drums, a step sequencer, Grids, a pumping compressor, LFOs, resonators and live effects. Play it in the browser first.",
@@ -1992,6 +2321,25 @@
    "beta": true,
    "image": "images/hortator.png",
    "port": "Hortator"
+  },
+  "hungrytravis": {
+   "what": "A spoon-feeding balance game with a beatless ambient soundtrack and voiced reactions. Balance a bean, guide the spoon and try to feed Travis. Every fifth bite sets off a transformation.",
+   "category": "Other",
+   "author": "Trust This Mechanism",
+   "image": "images/hungrytravis.webp",
+   "hub_meta": {
+    "sha": "0d67f98c",
+    "fields": {
+     "what": "A spoon-feeding balance game with a beatless ambient soundtrack and voiced reactions. Balance a bean, guide the spoon and try to feed Travis. Every fifth bite sets off a transformation.",
+     "category": "Other",
+     "author": "Trust This Mechanism"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/hungrytravis-fb229ed9.w640.webp",
+     "file": "images/hungrytravis.webp",
+     "sha256": "e7fa7c78cca0be4111c65dc9c51f32a8b7dd13cb125edfdc876cf4d13a57b78c"
+    }
+   }
   },
   "hv303": {
    "what": "HV-303 90s Acid Dream Box: TB-303-style acid synth for the M-VAVE FM-1. ORIGINAL and DEVILFISH models, ACID GEN with EVOLVE, GHOST generative pad, 303 delay and reverb, 10-band 303 EQ, LIVE and RADIO with a robot DJ, calmer pads, house song structure, and Hanz Volt's own 808 and 909 drum recordings.",
@@ -2194,6 +2542,20 @@
    ],
    "image": "images/kawa.png"
   },
+  "kittenrack": {
+   "what": "A Eurorack-style modular synth: 57 modules (VCOs, a chord VCO with arpeggiator, a Moog-style ladder, a Moog 960-style sequencer that plays your voices, a low pass gate, Turing, Marbles, chaos, effects) patched with cables on the FM-1 itself, a 64-step sequencer with live recording, 33 factory…",
+   "category": "Synth",
+   "editor": "https://blackkittendevices.github.io/kitten-rack/",
+   "hub_meta": {
+    "sha": "f68573ef",
+    "fields": {
+     "what": "A Eurorack-style modular synth: 57 modules (VCOs, a chord VCO with arpeggiator, a Moog-style ladder, a Moog 960-style sequencer that plays your voices, a low pass gate, Turing, Marbles, chaos, effects) patched with cables on the FM-1 itself, a 64-step sequencer with live recording, 33 factory…",
+     "category": "Synth",
+     "editor": "https://blackkittendevices.github.io/kitten-rack/"
+    }
+   },
+   "image": "images/kittenrack.png"
+  },
   "klpmusicbank": {
    "what": "A band in a box, not a groovebox you program. One button writes a whole song - melody, chords, bass and drums - in one of eight styles, and plays it on its own synth. Built to back you up: hand the lead back to yourself and rap or play over the rest. Four MIDI channels and four dry stems over USB.",
    "category": "Groovebox",
@@ -2349,6 +2711,13 @@
    "port": "Matryoshka",
    "beta": false
   },
+  "mc1": {
+   "what": "An original four-part groovebox with a 1990s workflow: three melodic parts and a 16-lane drum part, 128 melodic presets, eight drum kits, song arrangement, an arpeggiator and recorded knob moves.",
+   "category": "Groovebox",
+   "author": "dspaudio",
+   "beta": false,
+   "image": "images/mc1.png"
+  },
   "melodee": {
    "tag": "Multi-engine synth",
    "what": "Total playing pleasure, far beyond Felucca: recording without quantize, microtonal scales, a Casio CZ-1, a bit-by-bit Dexed, scale modes made for an MPC Sample as its companion.",
@@ -2408,6 +2777,13 @@
    "site": "https://github.com/NickCulbertson/FM1-Mighty-Arp",
    "beta": false
   },
+  "min1": {
+   "what": "A tiny minimalist ensemble after Philip Glass: it starts playing when you switch on, you join whenever you like. In EASY mode every white key is a chord that fits. Four models, twenty pieces.",
+   "category": "Other",
+   "author": "Reytian",
+   "beta": false,
+   "image": "images/min1.png"
+  },
   "minitone": {
    "tag": "Six-track multi-engine",
    "what": "Felucca with six tracks and new engines: SID, Braids' 48 models, a TB-303 and engines after Elektron's Analog Four, SY Chip and Digitone 2, a ping-pong delay and a new reverb. Built on Felucca 1.5.",
@@ -2417,6 +2793,25 @@
    "beta": false,
    "image": "images/minitone.png",
    "port": "Felucca"
+  },
+  "minolab": {
+   "what": "A generative synth in a maze, inspired by Moog's Labyrinth. Sine and triangle oscillators with FM, ring mod and noise feed a wavefolder and filter, in series or parallel. Two 8-step sequencers rewrite themselves as they play while Theseus and the Minotaur walk the steps. Drives synths over MIDI.",
+   "category": "Synth",
+   "author": "Chewie",
+   "image": "images/minolab.webp",
+   "hub_meta": {
+    "sha": "1c78474e",
+    "fields": {
+     "what": "A generative synth in a maze, inspired by Moog's Labyrinth. Sine and triangle oscillators with FM, ring mod and noise feed a wavefolder and filter, in series or parallel. Two 8-step sequencers rewrite themselves as they play while Theseus and the Minotaur walk the steps. Drives synths over MIDI.",
+     "category": "Synth",
+     "author": "Chewie"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/minolab-91057f33.w640.webp",
+     "file": "images/minolab.webp",
+     "sha256": "b489ae8ca71ec119b7926a2490da81655f6c4c550040c97605624f75de461b4d"
+    }
+   }
   },
   "mnm1": {
    "image": "images/mnm1.png",
@@ -2593,6 +2988,13 @@
    "tag": "Learn and use Morse code",
    "site": "https://github.com/daviddwlee84/fm1-morse",
    "beta": true
+  },
+  "moss": {
+   "what": "Ambient firmware: lofi chords, nature scenes and generative pads and bells, each with its own pixel picture. Play and the music follows: notes loop in an eight layer looper, each layer in its own voice. Build any chord progression or play whole chords live, program your own drums and a bass line…",
+   "category": "Other",
+   "author": "theowecker",
+   "beta": false,
+   "image": "images/moss.png"
   },
   "mpyre": {
    "what": "A riffbox for rock and metal: real guitar, bass and drum samples, an amp engine with cabinet IRs, pedals and guitar effects, plus all of SLOOP's synth engines. Bend strings, play whammy, wah and palm mutes live, record on the 4-track and turn riffs into songs.",
@@ -2916,6 +3318,27 @@
    "site": "https://github.com/dspaudio/orbit",
    "beta": false,
    "image": "images/orbit.png"
+  },
+  "organvave": {
+   "what": "A Hammond B3 emulation for the FM-1 and SMK-37. Based on our beloved SetBFree with extras added.",
+   "category": "Synth",
+   "editor": "https://ruppert.github.io/organvave/editor/",
+   "author": "Ruppert",
+   "image": "images/organvave.webp",
+   "hub_meta": {
+    "sha": "8b6113ab",
+    "fields": {
+     "what": "A Hammond B3 emulation for the FM-1 and SMK-37. Based on our beloved SetBFree with extras added.",
+     "category": "Synth",
+     "editor": "https://ruppert.github.io/organvave/editor/",
+     "author": "Ruppert"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/organvave-529301ec.w640.webp",
+     "file": "images/organvave.webp",
+     "sha256": "dacf42a66f2ae8422840d53cbf3284b8fc8ac8e083efa3ff4b1fc92265b96c4b"
+    }
+   }
   },
   "orgigs": {
    "what": "It's an organ. Nine drawbars for each of two manuals and four for the pedal, 84 free-running tone generators with no voice stealing, sixteen models from tonewheel and combo organs to four historical pipe organs and free reeds, percussion, rotary, drive, delay and reverb, 16 performance setups…",
@@ -3254,6 +3677,13 @@
    "site": "https://github.com/F0nski/quartz",
    "beta": true
   },
+  "r10_groove": {
+   "what": "A hip-hop groovebox: 12 tracks and 64 patterns with p-locks, swing, ratchets, chords and arps; drum kits, bass, keys, piano, strings, brass, choir, synths and more; inserts, sends and 32 punch-in FX; stems and MIDI export.",
+   "category": "Groovebox",
+   "author": "r10makesbeats",
+   "beta": false,
+   "image": "images/r10_groove.png"
+  },
   "rainbow": {
    "tag": "Music toy",
    "what": "A music toy for little children: 63 cartoon friends, every key in tune, chords, strumming, songs to follow and an ear game, notes on a staff, a volume cap for small ears.",
@@ -3285,6 +3715,25 @@
    },
    "tag": "Percussion synth + patchbay",
    "site": "https://swtdr34mz-afk.github.io/RAND/emu/"
+  },
+  "randomsleight": {
+   "what": "A self-playing random instrument. Eight random channels loop, evolve or lock, like a Random8 inside the FM-1, and play a dark drone, bass, FM lead, noise hats and kick through a runaway feedback delay, reverb and bit crusher. Each channel is a glowing polygon on screen: constellation or orbits.",
+   "category": "Synth",
+   "author": "Chewie",
+   "image": "images/randomsleight.webp",
+   "hub_meta": {
+    "sha": "a13b14f1",
+    "fields": {
+     "what": "A self-playing random instrument. Eight random channels loop, evolve or lock, like a Random8 inside the FM-1, and play a dark drone, bass, FM lead, noise hats and kick through a runaway feedback delay, reverb and bit crusher. Each channel is a glowing polygon on screen: constellation or orbits.",
+     "category": "Synth",
+     "author": "Chewie"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/randomsleight-065202ce.w640.webp",
+     "file": "images/randomsleight.webp",
+     "sha256": "0380c46338a3dcd3f97fd24365d091d2462b8692bb9de2382f307bfb30c7ec6a"
+    }
+   }
   },
   "ravefm2": {
    "what": "Early hardcore groovebox: 6 tracks (kick, break, 909, bass, lead, stab), 108 hardcore kicks, sliced breaks, rave leads and hoovers, 4 patterns, song mode and live FX on the keys: risers, drops, rolls, filters, mutes, tape stop.",
@@ -3498,6 +3947,26 @@
    "site": "https://github.com/tomorrowsman/fm1-samsara",
    "beta": false,
    "image": "images/samsara.png"
+  },
+  "satie1": {
+   "what": "Erik. Evolved. Ten Satie pieces become an evolving electronic soundtrack in five moods. Choose a tune, set the pace and blend Solo, Duet or Trio. Shape each instrument, add vinyl colour and synced delay, or simply let it play. GLO opens the quick guide.",
+   "category": "Groovebox",
+   "author": "OCKM Studio",
+   "image": "images/satie1.webp",
+   "hub_meta": {
+    "sha": "c5b05945",
+    "fields": {
+     "what": "Erik. Evolved. Ten Satie pieces become an evolving electronic soundtrack in five moods. Choose a tune, set the pace and blend Solo, Duet or Trio. Shape each instrument, add vinyl colour and synced delay, or simply let it play. GLO opens the quick guide.",
+     "category": "Groovebox",
+     "author": "OCKM Studio"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/satie1-9c0c4556.w640.webp",
+     "file": "images/satie1.webp",
+     "sha256": "35cd1266a16d9c70030b6322cb5e26328c406aa3c821370f3751883ef79f8177"
+    }
+   },
+   "beta": true
   },
   "shineon": {
    "what": "A string ensemble in the spirit of the late-70s machines, grown out of OberVave: divide-down keyers with 16', 8' and 4' footages, register filters, a BBD ensemble and a phaser per sound. Now on four tracks with a mixer, delay, reverb, drive, a master and the step sequencer.",
@@ -3816,6 +4285,25 @@
     "what"
    ]
   },
+  "switchblade20": {
+   "what": "A four-part groovebox: eight synth engines (OB-Z, WAVE, NANO, JUNO, JP-Z, CZ-Z, PRO-5, MICRO), any four at once, 400 presets, plus BEAT-Z drums on SEL. Step sequencer with locks and ratchets, 16 scenes with MORPH, 16 live effects on the keys. Saves on newer FM-1s. Built on Felucca.",
+   "category": "Groovebox",
+   "author": "Ollie Nicklin",
+   "image": "images/switchblade20.webp",
+   "hub_meta": {
+    "sha": "82cf3386",
+    "fields": {
+     "what": "A four-part groovebox: eight synth engines (OB-Z, WAVE, NANO, JUNO, JP-Z, CZ-Z, PRO-5, MICRO), any four at once, 400 presets, plus BEAT-Z drums on SEL. Step sequencer with locks and ratchets, 16 scenes with MORPH, 16 live effects on the keys. Saves on newer FM-1s. Built on Felucca.",
+     "category": "Groovebox",
+     "author": "Ollie Nicklin"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/switchblade20-e5d12c1d.w640.webp",
+     "file": "images/switchblade20.webp",
+     "sha256": "aa4367cd649a1154eab9f4d305736d80a7ee165cd7de8ad6b7b124159af271a8"
+    }
+   }
+  },
   "sy1": {
    "tag": "Synth1-inspired polysynth…",
    "what": "A Synth1-inspired polysynth that plays two sounds at once in bitimbral mode: layered, split or on two MIDI channels. 256 presets in 13 categories, 1,024 user slots. Two oscillators plus sub, FM, ring mod, sync, four filters, arp, drone and effects. 3,174 more sounds in the Patch Manager.",
@@ -3836,6 +4324,15 @@
      "sha256": "d2288403f3ea1b44cf297f1aee0e12b3c63484e7ffdb08c4625dee1ddb248f75"
     }
    }
+  },
+  "tastywaves": {
+   "what": "A 12-voice wavetable synth: two oscillators a voice, a resonant filter, two envelopes, an LFO, four effects, an arpeggiator and two step sequencers for chords and counterpoint; load your own Serum, WaveEdit, Ableton or Surge tables.",
+   "category": "Synth",
+   "author": "Mark Weiss",
+   "beta": false,
+   "image": "images/tastywaves.png",
+   "site": "https://marksweiss.github.io/tastywaves/",
+   "editor": "https://marksweiss.github.io/tastywaves/"
   },
   "tekstuur": {
    "what": "An instrument for slow, evolving sound. Four layers play recorded sources as drifting loops, grains, time-stretch or resonating strings, mixed by a vector point that moves by itself, with shimmer reverb and freeze.",
@@ -3984,6 +4481,25 @@
     "tag"
    ]
   },
+  "trumpagotchi": {
+   "what": "An unofficial parody virtual pet with a playable pentatonic keyboard. Feed, praise, clean up after and rest the pet. When he's happy, he joins your playing on bongos.",
+   "category": "Other",
+   "author": "Trust This Mechanism",
+   "image": "images/trumpagotchi.webp",
+   "hub_meta": {
+    "sha": "2a2ae24c",
+    "fields": {
+     "what": "An unofficial parody virtual pet with a playable pentatonic keyboard. Feed, praise, clean up after and rest the pet. When he's happy, he joins your playing on bongos.",
+     "category": "Other",
+     "author": "Trust This Mechanism"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/trumpagotchi-6a16409b.w640.webp",
+     "file": "images/trumpagotchi.webp",
+     "sha256": "b9b6bd5cea3cfd1ec94abccc985158a80c74040081cf6afb1fcde8b320a372a3"
+    }
+   }
+  },
   "twirl": {
    "what": "A friendly four-track tracker a child can read. Lanes run left to right, notes are blocks put in with the keys, drums are pictures, patterns chain into a song. Five built-in lessons, eight songs, chords, safe scales and a play-along game. One line always says what to press.",
    "category": "Groovebox",
@@ -4122,6 +4638,48 @@
     "tag",
     "what"
    ]
+  },
+  "xchord": {
+   "what": "A chord and scale MIDI controller. The keys light the scale and every key plays a chord (complexity, inversion, octave and sus per key) or a single note over USB MIDI. A 16-step sequencer holds chords or notes with length, velocity and a CC per step. Strum, velocity modes, CC knob banks, 16 presets and a small built-in preview sound (EPIANO, DUBSTAB, PAD). Bluetooth MIDI is on the hardware only.",
+   "category": "Chords",
+   "author": "XRCST",
+   "image": "images/xchord.webp",
+   "hub_meta": {
+    "sha": "f0ecf557",
+    "fields": {
+     "what": "A chord and scale MIDI controller: every key plays a chord or a note from the scale over USB and Bluetooth MIDI, with a 16-step chord sequencer, strum, CC knobs and a small built-in sound to hear it without a synth.",
+     "category": "Chords",
+     "author": "XRCST"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/xchord-a75f7eff.w640.webp",
+     "file": "images/xchord.webp",
+     "sha256": "191de46bee84291a80804b0e3decbc028ec972a4736e72c6918f10b2d72510e8"
+    }
+   },
+   "beta": true,
+   "tag": "Chord and scale MIDI controller",
+   "site": "https://xrcstrecords.github.io/fm1-xchord/"
+  },
+  "xmod": {
+   "what": "A MOD / XM tracker, sampler and groovebox: play, write and save FastTracker 2 and ProTracker songs on the FM-1, up to 32 channels, with a ProTracker mode for MODs and a song manager in the browser for moving songs to and from the computer.",
+   "category": "Other",
+   "author": "Kot Morderca",
+   "image": "images/xmod.webp",
+   "hub_meta": {
+    "sha": "f8686e67",
+    "fields": {
+     "what": "A MOD / XM tracker, sampler and groovebox: play, write and save FastTracker 2 and ProTracker songs on the FM-1, up to 32 channels, with a ProTracker mode for MODs and a song manager in the browser for moving songs to and from the computer.",
+     "category": "Other",
+     "editor": "https://kotmorderca.github.io/XMOD/",
+     "author": "Kot Morderca"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/xmod-a7737b2e.w640.webp",
+     "file": "images/xmod.webp",
+     "sha256": "7c718f7f8cb5d6c86534f1e316b7776139819c103d5b9e92236333750edf3558"
+    }
+   }
   },
   "yehnah": {
    "what": "Six-track groovebox firmware with 25 synthesis engines, 800+ presets and no samples. Chord layouts you play with one thumb, a 64-step sequencer, idea generators, songs with arrangement, SWARM, TRACE and XYZ sound-morphing pads, a browser editor and emulator.",
