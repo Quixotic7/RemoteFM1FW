@@ -69,6 +69,25 @@
     }
    }
   },
+  "affine": {
+   "what": "A PS1-era jungle break chopper: royalty-free Amens in sixteen slices on the keys, twenty-two effects held on the black keys in two rows (rolls, reverse, vinyl break, freeze, stutter, tape stop, wash), and an era sound chip's reverbs, codec grit, bit crush and redux.",
+   "category": "Drums",
+   "author": "Sequencist",
+   "image": "images/affine.png",
+   "hub_meta": {
+    "sha": "ee64c10f",
+    "fields": {
+     "what": "A PS1-era jungle break chopper: royalty-free Amens in sixteen slices on the keys, twenty-two effects held on the black keys in two rows (rolls, reverse, vinyl break, freeze, stutter, tape stop, wash), and an era sound chip's reverbs, codec grit, bit crush and redux.",
+     "category": "Drums",
+     "author": "Sequencist"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/affine-07752e13.png",
+     "file": "images/affine.png",
+     "sha256": "07752e1312aa501d6579c0949b93ba7c22fef961f639f73875626c781d54e4ef"
+    }
+   }
+  },
   "after_images": {
    "image": "images/after_images.png"
   },
@@ -351,6 +370,25 @@
    "site": "https://saulofilho.github.io/baile-fm1/en/",
    "editor": "https://saulofilho.github.io/baile-fm1/samples.en.html"
   },
+  "bap1": {
+   "what": "A boom bap beat machine. It plays from power-on: a keys loop chopped like a phrase off a record, a bass line, a horn hook and sampled drums. Twenty pieces, step sequencers for the drums, the bass and the chops, a song mode, and effects you can aim at one instrument.",
+   "category": "Groovebox",
+   "author": "s1nka",
+   "image": "images/bap1.png",
+   "hub_meta": {
+    "sha": "b4a34023",
+    "fields": {
+     "what": "A boom bap beat machine. It plays from power-on: a keys loop chopped like a phrase off a record, a bass line, a horn hook and sampled drums. Twenty pieces, step sequencers for the drums, the bass and the chops, a song mode, and effects you can aim at one instrument.",
+     "category": "Groovebox",
+     "author": "s1nka"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/bap1-8e3b5ba1.png",
+     "file": "images/bap1.png",
+     "sha256": "8e3b5ba11231589f1d5057051957e8667f5df4b5d176581dbc1fb383d61264de"
+    }
+   }
+  },
   "barkep": {
    "what": "Bark EP: a physically modeled electric piano (Rhodes and Wurlitzer 140B and 200A), vibraphone, and marimba with calibrated bark, studio stereo FX, 6-point velocity curve editor, black-key velocity offset, arpeggiator, sequencer, and 31 factory presets. No samples.",
    "category": "Synth",
@@ -386,6 +424,25 @@
    "author": "TexasRADIO",
    "beta": false,
    "image": "images/bb1.png"
+  },
+  "bbbob": {
+   "what": "A 50-tune Western swing bandstand with generated originals, band cues, steel solos and a Then / Now control that brings in acid bass and drum-machine beats.",
+   "category": "Groovebox",
+   "author": "Big Beat Studio",
+   "image": "images/bbbob.webp",
+   "hub_meta": {
+    "sha": "5ce8ea0a",
+    "fields": {
+     "what": "A 50-tune Western swing bandstand with generated originals, band cues, steel solos and a Then / Now control that brings in acid bass and drum-machine beats.",
+     "category": "Groovebox",
+     "author": "Big Beat Studio"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/bbbob-15825af8.w640.webp",
+     "file": "images/bbbob.webp",
+     "sha256": "5ceb520623ca7dbbe8868bcb520c38723e293af67044bfac0f5339e5c433d2b6"
+    }
+   }
   },
   "bbljambox": {
    "what": "A 6-track groovebox for jamming, in the style of Digitone and Model:Cycles: FM drums and synth, 808 drums, a mono synth and a sampler, with p-locks, slides, LFOs and live recording.",
@@ -701,6 +758,25 @@
    "port": "Felucca",
    "beta": false
   },
+  "chiptrack": {
+   "what": "A five-track chiptune tracker. Build songs from notes, phrases and chains; shape pulse, wave and noise with ADSR and tables. Play LIVE ARP, stay in key with scales, and record your performance. Includes 808/909 drums and original LEAD, ARP and NOISE presets by Serëja.",
+   "category": "Other",
+   "author": "Serëja",
+   "image": "images/chiptrack.webp",
+   "hub_meta": {
+    "sha": "af812d97",
+    "fields": {
+     "what": "A five-track chiptune tracker. Build songs from notes, phrases and chains; shape pulse, wave and noise with ADSR and tables. Play LIVE ARP, stay in key with scales, and record your performance. Includes 808/909 drums and original LEAD, ARP and NOISE presets by Serëja.",
+     "category": "Other",
+     "author": "Serëja"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/chiptrack-7326cb98.w640.webp",
+     "file": "images/chiptrack.webp",
+     "sha256": "17b46e193a815acc6dc1aa080bcfd29258cbdc0d486a6f9ae92441ef32ac7728"
+    }
+   }
+  },
   "choppah": {
    "what": "An Amen break chopper: eight classic breaks cut into 16 slices on the white keys, hold one to loop it. The black keys are pads for rolls, reverse, freeze, tape stop, gate, filter and dub throws. A live generator, a four-slot FX chain, a DJ filter and a split that joins a bar of two breaks. Its break manager loads packs of your own breaks.",
    "category": "Drums",
@@ -777,6 +853,25 @@
    },
    "tag": "One-finger chords",
    "site": "https://swtdr34mz-afk.github.io/CHORD_RUN/emu/"
+  },
+  "chordcompanion": {
+   "what": "A chord companion: write a progression and a drone, a synth (arpeggio or its own pattern), a bass, a MIDI melody and a drum machine all follow it. Scenes, help cards on every page, ANCHOR and SWELL for playing live.",
+   "category": "Chords",
+   "author": "Radio 32",
+   "image": "images/chordcompanion.webp",
+   "hub_meta": {
+    "sha": "e7de7316",
+    "fields": {
+     "what": "A chord companion: write a progression and a drone, a synth (arpeggio or its own pattern), a bass, a MIDI melody and a drum machine all follow it. Scenes, help cards on every page, ANCHOR and SWELL for playing live.",
+     "category": "Chords",
+     "author": "Radio 32"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/chordcompanion-bfc8a35c.w640.webp",
+     "file": "images/chordcompanion.webp",
+     "sha256": "f4518cf66321149d817c2007207a58fd4568612e544ddfdba91a9b71fb57ed54"
+    }
+   }
   },
   "chordism": {
    "image": "images/chordism.png"
@@ -1082,6 +1177,25 @@
    "site": "https://github.com/wissamsader/dabke",
    "beta": true
   },
+  "dark1": {
+   "what": "Dark-music firmware for the FM-1: 21 genres, 210 pieces, dark techno to dark ambient and darkwave. Wander evolves it on its own. Arp, Dice, step editor, new visuals, simpler settings, bigger text. Works on older and newer FM-1s (both flash chips).",
+   "category": "Groovebox",
+   "author": "Polystellarflow",
+   "image": "images/dark1.webp",
+   "hub_meta": {
+    "sha": "1368d1a3",
+    "fields": {
+     "what": "Dark-music firmware for the FM-1: 21 genres, 210 pieces, dark techno to dark ambient and darkwave. Wander evolves it on its own. Arp, Dice, step editor, new visuals, simpler settings, bigger text. Works on older and newer FM-1s (both flash chips).",
+     "category": "Groovebox",
+     "author": "Polystellarflow"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/dark1-ec1b22dd.w640.webp",
+     "file": "images/dark1.webp",
+     "sha256": "7bd56c138fe671812dd95ff430e72c1ff39ca86a98ad9ef92888b0bae0e6fdff"
+    }
+   }
+  },
   "davidschoirs": {
    "what": "A 4-voice vocal choir synth inspired by David Li's Adult Swim Choir. Play one key for evolving SATB harmonies with backing-voice lag, or switch to 4-voice Free Poly. Shape vowels and mouth stretch with knobs and key pressure while four shaded mouths sing.",
    "category": "Synth",
@@ -1219,6 +1333,25 @@
    "beta": true,
    "image": "images/drift.png",
    "editor": "https://www.fbnfrtg.de/tools/fm1/drift/webplayer/samples/"
+  },
+  "drne": {
+   "what": "A dark ambient drone synthesizer. Nine engines: swarms of detuned oscillators, layers, resonators, a choir, grains cut live from what the others play, and more. They run into a reverb from 1.5 seconds to for ever with FREEZE. Keys latch, so a chord stands while you shape it.",
+   "category": "Synth",
+   "author": "PHRAGMENTS",
+   "image": "images/drne.webp",
+   "hub_meta": {
+    "sha": "79a80015",
+    "fields": {
+     "what": "A dark ambient drone synthesizer. Nine engines: swarms of detuned oscillators, layers, resonators, a choir, grains cut live from what the others play, and more. They run into a reverb from 1.5 seconds to for ever with FREEZE. Keys latch, so a chord stands while you shape it.",
+     "category": "Synth",
+     "author": "PHRAGMENTS"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/drne-2dc7019b.w640.webp",
+     "file": "images/drne.webp",
+     "sha256": "70662eff78833084249f8ca3f19a62bddcd508f7170e37f33e689c979611acdd"
+    }
+   }
   },
   "drumlab": {
    "what": "Microtonic, for the FM-1! Roll the dice for a kit, build one from scratch, or bring in your Microtonic presets and patterns. Share kits and patterns as files, and send it all to your Teenage Engineering PO-32! Built on Chipbox!",
@@ -1576,6 +1709,25 @@
    "image": "images/fimba.png",
    "port": "FiMba FM-1"
   },
+  "fingerpaint": {
+   "what": "A synth for your fingers on the FM-1, played from a ROLI Lightpad over Bluetooth or USB: four parts loop every press, slide and glide, 30 wavetable sounds, a FIELD of painted notes plays on in the order you played, 16 punch-in effects and dice you can keep.",
+   "category": "Synth",
+   "author": "Evan",
+   "image": "images/fingerpaint.webp",
+   "hub_meta": {
+    "sha": "da1f82f7",
+    "fields": {
+     "what": "A synth for your fingers on the FM-1, played from a ROLI Lightpad over Bluetooth or USB: four parts loop every press, slide and glide, 30 wavetable sounds, a FIELD of painted notes plays on in the order you played, 16 punch-in effects and dice you can keep.",
+     "category": "Synth",
+     "author": "Evan"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/fingerpaint-4b492832.w640.webp",
+     "file": "images/fingerpaint.webp",
+     "sha256": "a5088bc65f8b9df61203b06bff4e34dcbc67e22b796f529cc8b056bec4b383fb"
+    }
+   }
+  },
   "fizz": {
    "what": "A groovebox around one engine, ChoralRoot's FM TONE: eight tracks, p-locks and preset sound locks, conditions, ratchets, chords, and MIDI FX for generative patterns and for reworking the ones you have. Bluetooth MIDI, and recording over USB audio.",
    "category": "Groovebox",
@@ -1923,6 +2075,27 @@
    "beta": true,
    "image": "images/fmlarynx.png"
   },
+  "fmpc3000": {
+   "what": "A four-sample lo-fi sampler for the FM-1 with MPC3000-style swing. Load four samples, chop them on the device or in the web editor, put a chop on every step and give any step its own sound with parameter locks: tune, cut, decay, distortion, pan, reverb. Open source, built on Hortator.",
+   "category": "Groovebox",
+   "editor": "https://jazzyrhythmer.github.io/fmpc3000/webapp/editor/",
+   "author": "Jazzy Rhythmer",
+   "image": "images/fmpc3000.webp",
+   "hub_meta": {
+    "sha": "5dee5c0f",
+    "fields": {
+     "what": "A four-sample lo-fi sampler for the FM-1 with MPC3000-style swing. Load four samples, chop them on the device or in the web editor, put a chop on every step and give any step its own sound with parameter locks: tune, cut, decay, distortion, pan, reverb. Open source, built on Hortator.",
+     "category": "Groovebox",
+     "editor": "https://jazzyrhythmer.github.io/fmpc3000/webapp/editor/",
+     "author": "Jazzy Rhythmer"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/fmpc3000-5a3d6093.w640.webp",
+     "file": "images/fmpc3000.webp",
+     "sha256": "f3a6445ebca6bafb85370fbf3a7b254d65d20ffb24bfba07dd5073c0a2ec0810"
+    }
+   }
+  },
   "fmy262": {
    "what": "An OPL3 (YMF262) chip tracker in the spirit of Adlib Tracker II: 20 tracks on 18 FM voices with 4-op and percussion modes, AT2 effects, arpeggio and vibrato tables, FM register macros, a waveform view and four song slots. Imports Adlib Tracker II and RAD songs over USB.",
    "category": "Other",
@@ -1959,6 +2132,25 @@
    "beta": true,
    "image": "images/fomni.png",
    "port": "FoMni FM-1"
+  },
+  "fractalscope": {
+   "what": "Fractal synthesis: four instruments, one per slot. Each synth voice has three oscillators, each a window onto a fractal you zoom and pan, a basic shape, a hand-drawn wave, a plucked string or a chaos attractor. The fourth slot is a drum machine with fractal and Euclidean rhythms.",
+   "category": "Synth",
+   "author": "bitmat1",
+   "image": "images/fractalscope.webp",
+   "hub_meta": {
+    "sha": "d6fe4fdc",
+    "fields": {
+     "what": "Fractal synthesis: four instruments, one per slot. Each synth voice has three oscillators, each a window onto a fractal you zoom and pan, a basic shape, a hand-drawn wave, a plucked string or a chaos attractor. The fourth slot is a drum machine with fractal and Euclidean rhythms.",
+     "category": "Synth",
+     "author": "bitmat1"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/fractalscope-a501c9d9.w640.webp",
+     "file": "images/fractalscope.webp",
+     "sha256": "5eb75dd9a13b0fc050bc76566eaae54555ebe3ee130243db1e3eaa3b5c9534a4"
+    }
+   }
   },
   "frasil": {
    "author": "Styves Goupil",
@@ -2056,6 +2248,27 @@
    "beta": false,
    "image": "images/gator.png"
   },
+  "geomeusic": {
+   "what": "visual geometric explorative fun for all minds of the ruliad",
+   "category": "Synth",
+   "editor": "https://jdr377.github.io/geomeusic/webapp/editor/",
+   "author": "jdr377",
+   "image": "images/geomeusic.webp",
+   "hub_meta": {
+    "sha": "0e0b685d",
+    "fields": {
+     "what": "visual geometric explorative fun for all minds of the ruliad",
+     "category": "Synth",
+     "editor": "https://jdr377.github.io/geomeusic/webapp/editor/",
+     "author": "jdr377"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/geomeusic-978e312a.w640.webp",
+     "file": "images/geomeusic.webp",
+     "sha256": "92720521a2badd85ea34e37b7db97fade7079583d627de49d63932ecc4ba15d2"
+    }
+   }
+  },
   "ghoulbox": {
    "tag": "Dungeon synth",
    "what": "Dungeon synth: a cathedral hall reverb, tape and crush, a hurdy-gurdy engine, choirs, organs and recorded psaltery and harp, an old-RPG screen with wall torches.",
@@ -2108,6 +2321,25 @@
    "tag": "Neon-noir groovebox firmware…",
    "site": "https://github.com/saulofilho/glitch",
    "beta": false
+  },
+  "glyphboxfm1pocket": {
+   "what": "An eight-track music tracker for the FM-1. Build songs from reusable 16-step phrases, shape pulse, wave and noise instruments, and use tracker commands, filter, drive and delay. Save up to four songs on the device.",
+   "category": "Other",
+   "author": "NoxBright",
+   "image": "images/glyphboxfm1pocket.webp",
+   "hub_meta": {
+    "sha": "ef2ae9c7",
+    "fields": {
+     "what": "An eight-track music tracker for the FM-1. Build songs from reusable 16-step phrases, shape pulse, wave and noise instruments, and use tracker commands, filter, drive and delay. Save up to four songs on the device.",
+     "category": "Other",
+     "author": "NoxBright"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/glyphboxfm1pocket-a996d95c.w640.webp",
+     "file": "images/glyphboxfm1pocket.webp",
+     "sha256": "24d3efac5f279851817a1fc50db783d31058135065efa5dd42bcde15b609781e"
+    }
+   }
   },
   "gm1": {
    "what": "Turns the FM-1 into a General MIDI sound module: MIDI over USB, Bluetooth LE or TRS plays the 128 GM instruments and the drum kit on 16 channels, with 24 voices and a dot-matrix LCD showing every track.",
@@ -2510,6 +2742,24 @@
    "editor": "https://juanjiant-bit.github.io/JIANT/studio/ear/webapp/editor/",
    "port": "FM-1"
   },
+  "kalk": {
+   "what": "A Limelite-style beat composer on a lime-slice screen: five voices, 8 dark/techno/glitch kits and random kits, patterns and chains, 127 remixes, a gate lane, an XY effect you can record, an animated crusher, tape delay, reverb and a perc that follows your drums' pitch.",
+   "category": "Groovebox",
+   "image": "images/kalk.webp",
+   "hub_meta": {
+    "sha": "a761c6c7",
+    "fields": {
+     "what": "A Limelite-style beat composer on a lime-slice screen: five voices, 8 dark/techno/glitch kits and random kits, patterns and chains, 127 remixes, a gate lane, an XY effect you can record, an animated crusher, tape delay, reverb and a perc that follows your drums' pitch.",
+     "category": "Groovebox"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/kalk-7258b31a.w640.webp",
+     "file": "images/kalk.webp",
+     "sha256": "91aa652c6fb90ae5e50a4a439f902b4abb3c9d754061ac7e671874a750cd1c79"
+    }
+   },
+   "beta": true
+  },
   "karma": {
    "tag": "SLOOP-family groovebox",
    "what": "A four-track groovebox: an acid bass or a Juno-style poly, physical modelling, two dozen synthesis models and a drum synth. A 64-step sequencer with song mode, generators that write parts on one chord plan, pixel characters, and USB audio with six stems, MIDI out and DAW sync.",
@@ -2636,6 +2886,26 @@
    "tag": "Hardcore kick synthesizer…",
    "site": "https://github.com/FLEXOR-R/loaf-breaker",
    "beta": true
+  },
+  "lofm1": {
+   "what": "A lofi record player. A small band plays a tune onto a worn record, with soft drums and a bass behind. The knobs are filter, wobble, dust and chop; the keys cut the record up. Thirty-two records from the record store, or write your own. New in 0.4.0: the covers move, and one record is in five.",
+   "category": "Other",
+   "author": "Stephen Cummins",
+   "image": "images/lofm1.webp",
+   "hub_meta": {
+    "sha": "3d7b1298",
+    "fields": {
+     "what": "A lofi record player. A small band plays a tune onto a worn record, with soft drums and a bass behind. The knobs are filter, wobble, dust and chop; the keys cut the record up. Thirty-two records from the record store, or write your own. New in 0.4.0: the covers move, and one record is in five.",
+     "category": "Other",
+     "author": "Stephen Cummins"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/lofm1-18db8c47.w640.webp",
+     "file": "images/lofm1.webp",
+     "sha256": "2c6676db24ff94f41bd3551b57b6652e9e91ce64454a66dee6ddb74e68e61587"
+    }
+   },
+   "editor": "https://lofm.stephen8n.com/"
   },
   "loom": {
    "author": "Charles Vestal",
@@ -3295,6 +3565,44 @@
    "tag": "80s brass drone synth",
    "site": "https://swtdr34mz-afk.github.io/OFFWORLD/emu/"
   },
+  "opdream": {
+   "what": "An OP-1-style workflow for the FM-1: play, record and layer full songs on 6 tracks in real time, with no quantizing, plus a step sequencer. EDIT opens a Vital-style two-wave synth: design a sound, then send it to a track. Simple project and sound saving, on-screen tips. Based on Skiff.",
+   "category": "Groovebox",
+   "author": "James",
+   "image": "images/opdream.webp",
+   "hub_meta": {
+    "sha": "aa8602bb",
+    "fields": {
+     "what": "An OP-1-style workflow for the FM-1: play, record and layer full songs on 6 tracks in real time, with no quantizing, plus a step sequencer. EDIT opens a Vital-style two-wave synth: design a sound, then send it to a track. Simple project and sound saving, on-screen tips. Based on Skiff.",
+     "category": "Groovebox",
+     "author": "James"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/opdream-0389336a.w640.webp",
+     "file": "images/opdream.webp",
+     "sha256": "8669be1af4686dde08923e3bf1b243a869921a1302963abf3406f472f75af509"
+    }
+   }
+  },
+  "oplbendtracker": {
+   "what": "An LSDJ-style tracker on an OPL3-style FM engine, with 2,103 presets. The keyboard doubles as a gamepad to write songs fast, with FX inspired by circuit bending, a drum machine and a looper. Songs open and export as AdLib Tracker II .A2M files.",
+   "category": "Other",
+   "author": "Audren",
+   "image": "images/oplbendtracker.webp",
+   "hub_meta": {
+    "sha": "c228a827",
+    "fields": {
+     "what": "An LSDJ-style tracker on an OPL3-style FM engine, with 2,103 presets. The keyboard doubles as a gamepad to write songs fast, with FX inspired by circuit bending, a drum machine and a looper. Songs open and export as AdLib Tracker II .A2M files.",
+     "category": "Other",
+     "author": "Audren"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/oplbendtracker-06334896.w640.webp",
+     "file": "images/oplbendtracker.webp",
+     "sha256": "57b08f00701ee046a5fa6255d7ea1c4783233212b446d1ef7780443b6ce00b3f"
+    }
+   }
+  },
   "optimist": {
    "author": "w0ts",
    "category": "Groovebox",
@@ -3529,6 +3837,25 @@
     "tag"
    ]
   },
+  "poly5": {
+   "what": "Five synths in one. Every note you play goes to the next synth, or to a random one. Lofi and melodic, with worn tape, wow and flutter. 24 patches, each with its own sequence, an arpeggiator, a step sequencer and eight master effects. One button rolls five new sounds.",
+   "category": "Synth",
+   "author": "B. Danos",
+   "image": "images/poly5.webp",
+   "hub_meta": {
+    "sha": "037b8896",
+    "fields": {
+     "what": "Five synths in one. Every note you play goes to the next synth, or to a random one. Lofi and melodic, with worn tape, wow and flutter. 24 patches, each with its own sequence, an arpeggiator, a step sequencer and eight master effects. One button rolls five new sounds.",
+     "category": "Synth",
+     "author": "B. Danos"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/poly5-731c876e.w640.webp",
+     "file": "images/poly5.webp",
+     "sha256": "1b3f5d80702e96136cd3fb8052fc88f585ed561ead244df5fbbcc0441c5fcc2d"
+    }
+   }
+  },
   "pond": {
    "tag": "Generative garden pond",
    "what": "A generative garden pond. Switch it on and it plays itself: breathing voices, water drops, a gliding bass and quiet drips, with echo and reverb. Nine pieces, from a quiet pond to rain and thunder. Pick a piece and a scale, take notes out or put them back, and let it grow.",
@@ -3630,6 +3957,25 @@
     "editor",
     "tag"
    ]
+  },
+  "qc33": {
+   "what": "An eight-track groovebox with chord sequencing, synth engines, drum kits, and a live sampler. Assign a sound, sample range, and effects to a step, queue patterns from the track grid, and arrange them into songs.",
+   "category": "Groovebox",
+   "author": "QuadraCollision",
+   "image": "images/qc33.webp",
+   "hub_meta": {
+    "sha": "11359b2c",
+    "fields": {
+     "what": "An eight-track groovebox with chord sequencing, synth engines, drum kits, and a live sampler. Assign a sound, sample range, and effects to a step, queue patterns from the track grid, and arrange them into songs.",
+     "category": "Groovebox",
+     "author": "QuadraCollision"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/qc33-55a27d95.w640.webp",
+     "file": "images/qc33.webp",
+     "sha256": "4728bdaf6f75a8ab1609a1aa15c1fd7500ab9efc044abd287c7678376f67dc8e"
+    }
+   }
   },
   "quantumgammawave": {
    "what": "A six-track groovebox for the M-VAVE FM-1: nine engines and 273 sounds (analog, six-operator FM, wavetable, digital drums), a 64-step sequencer with probability and ratchets, song mode, scales and chords, a mod matrix and three FX buses, plus a browser emulator and a web editor.",
@@ -3770,6 +4116,25 @@
    "site": "https://de-pattern.github.io/Ravel_FM1/",
    "port": "Ravel FM-1",
    "beta": false
+  },
+  "redoutable": {
+   "what": "Redoutable is a block-based live-coding groovebox for the FM-1: 8 tracks, dynamic 12-block Strudel chain (16 types, 48 ALGO recipes), 64 voices (32 classic + 32 math formulas), 72 genre packs (12 styles x 6), 8 scenes (A-H), 16-step song arranger, 8 project save slots, stereo FX and ROM help.",
+   "category": "Groovebox",
+   "author": "GT RedLink",
+   "image": "images/redoutable.webp",
+   "hub_meta": {
+    "sha": "11574535",
+    "fields": {
+     "what": "Redoutable is a block-based live-coding groovebox for the FM-1: 8 tracks, dynamic 12-block Strudel chain (16 types, 48 ALGO recipes), 64 voices (32 classic + 32 math formulas), 72 genre packs (12 styles x 6), 8 scenes (A-H), 16-step song arranger, 8 project save slots, stereo FX and ROM help.",
+     "category": "Groovebox",
+     "author": "GT RedLink"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/redoutable-75d5d992.w640.webp",
+     "file": "images/redoutable.webp",
+     "sha256": "ba9ecb4eac8f5f83a409163d703ccdcccbf76c74f2787c65121b2d33d6c5886a"
+    }
+   }
   },
   "remotefm1": {
    "image": "images/remotefm1.png",
@@ -4070,6 +4435,40 @@
     "tag"
    ]
   },
+  "sillon": {
+   "tag": "Ambient / Lo-Fi / OST",
+   "what": "Sillon — harmonic ambient, lo-fi and film/game-score instrument for the FM-1: dual drones, Analog 3, 12 synth voices, 8 drum kits, a 5-track Euclidean/Groove sequencer, 56 Worlds, arpeggiator/chord hold, Evolve and a four-stem layer mixer.",
+   "category": "Synth",
+   "site": "https://github.com/gtredlink/sillon",
+   "port": "Sillon",
+   "image": "images/sillon.png",
+   "author_meta": {
+    "commit": "d018b4b324ee93aae3a5cc82ee627ecc4bed7204",
+    "fields": {
+     "tag": "Ambient / Lo-Fi / OST",
+     "what": "Sillon — harmonic ambient, lo-fi and film/game-score instrument for the FM-1: dual drones, Analog 3, 12 synth voices, 8 drum kits, a 5-track Euclidean/Groove sequencer, 56 Worlds, arpeggiator/chord hold, Evolve and a four-stem layer mixer.",
+     "port": "Sillon",
+     "category": "Synth",
+     "site": "https://github.com/gtredlink/sillon",
+     "image": "docs/screens/home.png"
+    },
+    "image": {
+     "file": "images/sillon.png",
+     "sha256": "a1454d5dd0608961f5ab76f966c5b037ab39d02e94f25583985121abfb25e0c8"
+    },
+    "skin": false,
+    "warnings": [
+     "card.image docs/screens/home.png: 240 px is small (512 px is recommended): used"
+    ]
+   },
+   "author": "GT RedLink",
+   "hub_meta": {
+    "sha": "c09767ba",
+    "fields": {
+     "author": "GT RedLink"
+    }
+   }
+  },
   "six_machines": {
    "what": "A performance drum machine in the spirit of the Elektron boxes and the LXR-02: six machines with an FM drum and cymbals, four sweetspot macros each, p-locks, conditions, retrigs, a master with compressor, reverb and delay, live pads and mutes; follows MIDI clock in or leads with clock out.",
    "category": "Drums",
@@ -4102,6 +4501,25 @@
    "editor": "https://illuminus5.github.io/skiff/webapp/editor/",
    "port": "Felucca"
   },
+  "skrewellfm1": {
+   "what": "4-track 64-step chaotic groovebox inspired by Reaktor Skrewell. Pairs a 4-voice 8-lever chaotic synth with a 6-voice algorithmic drum kit, acid bass, 3-osc lead, 5-stage FX rack, live drum and synth performance keys, 24 presets, and a fullscreen 240x240 reactive visualizer.",
+   "category": "Groovebox",
+   "author": "GoM (T-Brothers)",
+   "image": "images/skrewellfm1.webp",
+   "hub_meta": {
+    "sha": "2d5cd3cf",
+    "fields": {
+     "what": "4-track 64-step chaotic groovebox inspired by Reaktor Skrewell. Pairs a 4-voice 8-lever chaotic synth with a 6-voice algorithmic drum kit, acid bass, 3-osc lead, 5-stage FX rack, live drum and synth performance keys, 24 presets, and a fullscreen 240x240 reactive visualizer.",
+     "category": "Groovebox",
+     "author": "GoM (T-Brothers)"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/skrewellfm1-89a855c7.w640.webp",
+     "file": "images/skrewellfm1.webp",
+     "sha256": "73f3929a157c52d9521b5c71123b151896597096abb17de6ffc331270407aafd"
+    }
+   }
+  },
   "sloop": {
    "tag": "Live groovebox",
    "what": "A live groovebox: tracks, layers, a step sequencer, song mode, punch-in effects and samples, played on the FM-1 in real time.",
@@ -4131,6 +4549,23 @@
    "site": "https://ihavenocluewhatimdoing.com/smileyface/guide/",
    "port": "Felucca",
    "beta": false
+  },
+  "sonofperk": {
+   "what": "Original 4-voice drum synth inspired by the workflow of the Erica Synths Perkons HD-01. Not affiliated with or endorsed by Erica Synths.",
+   "category": "Groovebox",
+   "image": "images/sonofperk.webp",
+   "hub_meta": {
+    "sha": "180dd555",
+    "fields": {
+     "what": "Original 4-voice drum synth inspired by the workflow of the Erica Synths Perkons HD-01. Not affiliated with or endorsed by Erica Synths.",
+     "category": "Groovebox"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/sonofperk-40d9bc76.w640.webp",
+     "file": "images/sonofperk.webp",
+     "sha256": "3db69066b1147fd52c79e2130d0039b57819e7f9b62adf13254bf83da91c1be2"
+    }
+   }
   },
   "spampy": {
    "author": "Spampy-Droid",
@@ -4284,6 +4719,46 @@
    "overrides": [
     "what"
    ]
+  },
+  "subtract_101": {
+   "what": "A subtractive synth you can learn on: 15 short lessons and an ear trainer teach sound design on the FM-1 itself, and every knob explains what it does. 64 factory patches, 64 of your own, a rhythm generator, and a screen reader, large-print Zoom and high-contrast themes.",
+   "category": "Synth",
+   "author": "BestChickCorea",
+   "image": "images/subtract_101.webp",
+   "hub_meta": {
+    "sha": "9e5bbfed",
+    "fields": {
+     "what": "A subtractive synth you can learn on: 15 short lessons and an ear trainer teach sound design on the FM-1 itself, and every knob explains what it does. 64 factory patches, 64 of your own, a rhythm generator, and a screen reader, large-print Zoom and high-contrast themes.",
+     "category": "Synth",
+     "author": "BestChickCorea"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/subtract101-4c9dc4d8.w640.webp",
+     "file": "images/subtract_101.webp",
+     "sha256": "84ee4bd5307ddff00d94a035805f4b0c9e3002f3f1937a808b557d1e9ac78abd"
+    }
+   },
+   "beta": true
+  },
+  "subtract101": {
+   "what": "A subtractive synth you can learn on: 15 short lessons and an ear trainer teach sound design on the FM-1 itself, and every knob explains what it does. 64 factory patches, 64 of your own, a rhythm generator, and a screen reader, large-print Zoom and high-contrast themes.",
+   "category": "Synth",
+   "author": "BestChickCorea",
+   "image": "images/subtract101.webp",
+   "hub_meta": {
+    "sha": "9e5bbfed",
+    "fields": {
+     "what": "A subtractive synth you can learn on: 15 short lessons and an ear trainer teach sound design on the FM-1 itself, and every knob explains what it does. 64 factory patches, 64 of your own, a rhythm generator, and a screen reader, large-print Zoom and high-contrast themes.",
+     "category": "Synth",
+     "author": "BestChickCorea"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/subtract101-4c9dc4d8.w640.webp",
+     "file": "images/subtract101.webp",
+     "sha256": "84ee4bd5307ddff00d94a035805f4b0c9e3002f3f1937a808b557d1e9ac78abd"
+    }
+   },
+   "beta": true
   },
   "switchblade20": {
    "what": "A four-part groovebox: eight synth engines (OB-Z, WAVE, NANO, JUNO, JP-Z, CZ-Z, PRO-5, MICRO), any four at once, 400 presets, plus BEAT-Z drums on SEL. Step sequencer with locks and ratchets, 16 scenes with MORPH, 16 live effects on the keys. Saves on newer FM-1s. Built on Felucca.",
@@ -4571,6 +5046,65 @@
    "port": "VESPER FM-1",
    "beta": false
   },
+  "vibemachinebeatedition": {
+   "what": "Sister of VIBEMACHINE WAVE EDITION, made for creating and playing live: build patterns fast, play them and throw FX on them at the same time. Drum machine: 25 synthesized 16-bit kits, 6x16 patterns, song mode, 11 FX on the black keys, easy MIDI link to WAVE.",
+   "category": "Drums",
+   "author": "Naik",
+   "image": "images/vibemachinebeatedition.webp",
+   "hub_meta": {
+    "sha": "d2710560",
+    "fields": {
+     "what": "Sister of VIBEMACHINE WAVE EDITION, made for creating and playing live: build patterns fast, play them and throw FX on them at the same time. Drum machine: 25 synthesized 16-bit kits, 6x16 patterns, song mode, 11 FX on the black keys, easy MIDI link to WAVE.",
+     "category": "Drums",
+     "author": "Naik"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/vibemachinebeatedition-ac39c796.w640.webp",
+     "file": "images/vibemachinebeatedition.webp",
+     "sha256": "5283be78dc86f09284349ddb547b634ca001456d25e16a0bf9ddbb0db250894c"
+    }
+   }
+  },
+  "vibemachinewaveedition": {
+   "what": "Sister of VIBEMACHINE BEAT EDITION, made for creating and playing live: build patterns fast, play them and throw FX on them at the same time. Synth groovebox: 3 tracks from 40 deep-editable sounds, 6x16 patterns, song mode, 11 FX on the black keys, easy MIDI link to BEAT.",
+   "category": "Synth",
+   "author": "Naik",
+   "image": "images/vibemachinewaveedition.webp",
+   "hub_meta": {
+    "sha": "0d58288d",
+    "fields": {
+     "what": "Sister of VIBEMACHINE BEAT EDITION, made for creating and playing live: build patterns fast, play them and throw FX on them at the same time. Synth groovebox: 3 tracks from 40 deep-editable sounds, 6x16 patterns, song mode, 11 FX on the black keys, easy MIDI link to BEAT.",
+     "category": "Synth",
+     "author": "Naik"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/vibemachinewaveedition-0d0846a3.w640.webp",
+     "file": "images/vibemachinewaveedition.webp",
+     "sha256": "7651ff828aaca77dc410d7c839c5d8499f695d066c8afc5e5456688c10e942dd"
+    }
+   }
+  },
+  "viber": {
+   "what": "Six-track groovebox for the FM-1: synths and drums, a wavetable engine, clips on two pages, Ableton-style knobs and a master VU meter. Based on Skiff and Felucca.",
+   "category": "Groovebox",
+   "editor": "https://ant25fr.github.io/viber/webapp/editor/",
+   "author": "Anto",
+   "image": "images/viber.webp",
+   "hub_meta": {
+    "sha": "a3529edb",
+    "fields": {
+     "what": "Six-track groovebox for the FM-1: synths and drums, a wavetable engine, clips on two pages, Ableton-style knobs and a master VU meter. Based on Skiff and Felucca.",
+     "category": "Groovebox",
+     "editor": "https://ant25fr.github.io/viber/webapp/editor/",
+     "author": "Anto"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/viber-931d1367.w640.webp",
+     "file": "images/viber.webp",
+     "sha256": "1d45390aa49157d4c30791d9586fe904dc7ae7291a57ac899ad07bdf5a70814d"
+    }
+   }
+  },
   "viscera": {
    "tag": "Four-track tape looper",
    "what": "A four-track tape looper in the spirit of a cassette Portastudio. Record from Bluetooth or USB audio, overdub and punch in, set each track's speed, pitch and pan, bounce through a resonant filterbank, record knob motion, slice loops, and route two LFOs to any knob.",
@@ -4614,6 +5148,47 @@
    "overrides": [
     "tag"
    ]
+  },
+  "wirfahrn": {
+   "what": "A generative electronic music machine for the FM-1: a night motorway, a breathing drone, circling sequences, a chromatic lead to play over them and a drum section. Inspired by Kraftwerk, Jarre and Eno. A fork of Nachtfahrt.",
+   "category": "Synth",
+   "author": "alb:bis",
+   "image": "images/wirfahrn.webp",
+   "hub_meta": {
+    "sha": "af50c7d7",
+    "fields": {
+     "what": "A generative electronic music machine for the FM-1: a night motorway, a breathing drone, circling sequences, a chromatic lead to play over them and a drum section. Inspired by Kraftwerk, Jarre and Eno. A fork of Nachtfahrt.",
+     "category": "Synth",
+     "author": "alb:bis"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/wirfahrn-59d68b48.w640.webp",
+     "file": "images/wirfahrn.webp",
+     "sha256": "d45ceb162856836258d11248eec07980f4c10046d52e3399f4831c5461107f02"
+    }
+   }
+  },
+  "wt2": {
+   "what": "Wavetable synth for the FM-1: two wavetable oscillators with unison and warp, sub and noise, two filters, three envelopes, two LFOs with drawable shapes, an 8-slot mod matrix, effects, a step sequencer and an arpeggiator. Open source.",
+   "category": "Synth",
+   "editor": "https://thatsoundshot.com/wt-2/editor/",
+   "author": "That Sounds Hot",
+   "image": "images/wt2.webp",
+   "hub_meta": {
+    "sha": "76fa16e3",
+    "fields": {
+     "what": "Wavetable synth for the FM-1: two wavetable oscillators with unison and warp, sub and noise, two filters, three envelopes, two LFOs with drawable shapes, an 8-slot mod matrix, effects, a step sequencer and an arpeggiator. Open source.",
+     "category": "Synth",
+     "editor": "https://thatsoundshot.com/wt-2/editor/",
+     "author": "That Sounds Hot"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/wt2-01b2cc37.w640.webp",
+     "file": "images/wt2.webp",
+     "sha256": "c1af743881d9e604febb4cb6e54362b58672f8b4967a1a5649dfe73949235237"
+    }
+   },
+   "beta": true
   },
   "x0x": {
    "tag": "909, 808 and 303s",
