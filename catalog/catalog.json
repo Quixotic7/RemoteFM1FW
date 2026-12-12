@@ -1155,6 +1155,43 @@
     }
    }
   },
+  "cumbia": {
+   "tag": "Cumbia generator, Monterrey style",
+   "what": "A cumbia generator in the Monterrey Colombian tradition: roll the die for a new song with accordion, bass, guacharaca and congas, throw in sonidero shouts with echo, and slow it all down like a cumbia rebajada. Play the accordion on the white keys and the shouts on the black ones. Tribute to Celso Piña and Sonido Dueñez. By Alan Daf.",
+   "category": "Groovebox",
+   "site": "https://pocketcumbia.com/",
+   "image": "images/cumbia.png",
+   "author_meta": {
+    "commit": "625270c4aad70fe40ceb0cbc04ebb78c2bf92377",
+    "fields": {
+     "tag": "Cumbia generator, Monterrey style",
+     "what": "A cumbia generator in the Monterrey Colombian tradition: roll the die for a new song with accordion, bass, guacharaca and congas, throw in sonidero shouts with echo, and slow it all down like a cumbia rebajada. Play the accordion on the white keys and the shouts on the black ones. Tribute to Celso Piña and Sonido Dueñez. By Alan Daf.",
+     "category": "Groovebox",
+     "site": "https://pocketcumbia.com/",
+     "image": "docs/remotefm1/card.png"
+    },
+    "image": {
+     "file": "images/cumbia.png",
+     "sha256": "5f80abe0b9702d235f91432176821559ff8aff9ef7bdafb16976320f5f47a47e"
+    },
+    "skin": true,
+    "labels": {
+     "buttons": 12,
+     "knobs": 7
+    },
+    "warnings": []
+   },
+   "author": "Alan Daf",
+   "hub_meta": {
+    "sha": "f8618110",
+    "fields": {
+     "author": "Alan Daf"
+    }
+   },
+   "overrides": [
+    "image"
+   ]
+  },
   "dabke": {
    "what": "An Arabic wedding keyboard. Maqam scales with quarter tones on any note, dabke and shaabi rhythms, mijwiz, zurna, oud and qanun voices, a drone, eight tracks with loops and steps. Lean on a key and the note bends. An Akai MIDImix works as its mixer.",
    "category": "Groovebox",
@@ -3304,6 +3341,44 @@
    "site": "https://github.com/HistoryOfSky/m-pyre",
    "beta": false
   },
+  "multiverse1": {
+   "what": "Ten instruments from the FM-1 Multiverse in one firmware. At power-on a picker lists K-Tea, Maradonna, Manhattan, Maestr0, Wa-Tur, G0 Han, Melt with Miami, C0D3 4H, Mo Art Feud and BoleTE; press a key or turn a knob to choose. Each one keeps its own sound engine, screen visuals, controls and saved patches, so they feel like ten different machines that happen to share a box.",
+   "category": "Synth",
+   "author": "Matias Gay",
+   "image": "images/multiverse1.png",
+   "hub_meta": {
+    "sha": "30997a16",
+    "fields": {
+     "category": "Synth",
+     "author": "Matias Gay"
+    }
+   },
+   "tag": "10 audiovisual instruments, one picker",
+   "site": "https://matiasg-rgb.github.io/fm1-multiverse/",
+   "overrides": [
+    "image",
+    "what"
+   ]
+  },
+  "multiverse2": {
+   "what": "The second FM-1 Multiverse volume: Blot and Pr0 Blem, two audiovisual instruments that didn't fit beside the other ten. Pick one at power-on. Each has its own sound engine, screen visuals, controls and saved patches.",
+   "category": "Synth",
+   "author": "Matias Gay",
+   "image": "images/multiverse2.png",
+   "hub_meta": {
+    "sha": "30997a16",
+    "fields": {
+     "category": "Synth",
+     "author": "Matias Gay"
+    }
+   },
+   "tag": "Blot and Pr0 Blem, audiovisual synths",
+   "site": "https://matiasg-rgb.github.io/fm1-multiverse/",
+   "overrides": [
+    "image",
+    "what"
+   ]
+  },
   "mumble": {
    "image": "images/mumble.png"
   },
@@ -4580,6 +4655,33 @@
      "sha256": "3db69066b1147fd52c79e2130d0039b57819e7f9b62adf13254bf83da91c1be2"
     }
    }
+  },
+  "soundplant": {
+   "what": "SoundPlant 2.1 is the all-in-one FM-1 studio for sound designers, beatmakers, performers, and songwriters. Play a deep super-synth with arps, Chord Studio, and 4-mode generators, or run a full 8-track beat lab where every melodic track gets its own unified Flora synth (216 presets, 25 kits). Build beats from scratch, load 9-genre algorithmic templates (full or groove-only) with live lock/fill/swap/break keys, perform with 24-key Glitch Lab, 256-step sequencer, 8-preset Auto-Silk & LoFi Vinyl master, 10-ch USB/BLE, and a 6-stage roguelike incremental RPG. Proudly forked from LOOM-8.",
+   "category": "Groovebox",
+   "editor": "https://daemon-summoner.github.io/fm1-soundplant/project/",
+   "author": "daemon-summoner",
+   "image": "images/soundplant.png",
+   "hub_meta": {
+    "sha": "08f1c43c",
+    "fields": {
+     "what": "Ultimate FM-1 studio: super-synth (216 presets, arps, Chord Studio), 8-track Flora beat lab (25 kits), 9-genre algorithmic beat machine, Glitch Lab, roguelike incremental RPG, 8-preset Auto-Silk/LoFi master & 10-ch USB/BLE. Jam, design, perform, produce. Proudly forked from LOOM-8.",
+     "category": "Groovebox",
+     "editor": "https://daemon-summoner.github.io/fm1-soundplant/project/",
+     "author": "daemon-summoner"
+    },
+    "image": {
+     "url": "https://thefirmwarehub.com/fw/cards/soundplant-17d6e833.w640.webp",
+     "file": "images/soundplant.webp",
+     "sha256": "b6c81d0e8b72ec31066703ae6179b4e671c00f03fa9b3fd4d8612e1f7b97f927"
+    }
+   },
+   "tag": "Super-synth, beat lab & roguelike RPG",
+   "site": "https://daemon-summoner.github.io/fm1-soundplant/",
+   "overrides": [
+    "image",
+    "what"
+   ]
   },
   "spampy": {
    "author": "Spampy-Droid",

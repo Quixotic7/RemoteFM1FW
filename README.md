@@ -87,6 +87,7 @@ shows them under About), and the exact source it was built from.
 | `csfm1-0.21.0.rfm1` | cursed os 0.21.0 | cursedsound, juanjiant-bit (JIANT), Leo Kuroshita (Hügelton Instruments) (Felucca) | GPL-3.0-only | [cursedsound-music/CS_FM1](https://github.com/cursedsound-music/CS_FM1/tree/d1e4c217c86fae36b4ac63d9d79a6b0b7877943a) |
 | `ctl-1.1.1.rfm1` | CTL-1 1.1.1 | Charles Vestal | MPL-2.0 | [charlesvestal/fm1-ctl](https://github.com/charlesvestal/fm1-ctl/tree/57fac24b5c1c6f1d013f655cdc703e17ca0120f9) |
 | `cultbox-1.2.rfm1` | CULTBOX 1.2 † | beatcult | GPL-3.0-only | [beatcult/CULTBOX](https://github.com/beatcult/CULTBOX/tree/c35e403955b166b62b3ea09831087ec8595c5795) |
+| `cumbia-1.0.5.rfm1` | CUMBIA 1.0.5 † | Alan Daf, Leo Kuroshita (Hügelton Instruments) (Felucca) | GPL-3.0-only | [alandaf-lab/cumbia-fm1](https://github.com/alandaf-lab/cumbia-fm1/tree/625270c4aad70fe40ceb0cbc04ebb78c2bf92377) |
 | `dabke-0.18.rfm1` | DABKE 0.18 | STUDIOMORPHIK (wissamsader) | MPL-2.0 | [wissamsader/dabke](https://github.com/wissamsader/dabke/tree/b7ba61ba425cd42bd0dd20bed3d9e81f5390563a) |
 | `dark1-1.0.7.rfm1` | DARK-1 1.0.7 | Polystellarflow | GPL-3.0-only | [sparky480v/Dark-1](https://github.com/sparky480v/Dark-1/tree/518372aca446b5570390307d51add77a340e48f1) |
 | `davidschoirs-0.1.0.rfm1` | CHOIR-1 0.1.0 | Alan Sapede | MIT | [crystalin/fm1choirs](https://github.com/crystalin/fm1choirs/tree/3a75afa45b150cdce613b837ae1b218fa213cfe7) |
@@ -211,6 +212,8 @@ shows them under About), and the exact source it was built from.
 | `morse-0.8.rfm1` | MORSE 0.8 | Da-Wei Lee (daviddwlee84) | GPL-3.0-or-later | [daviddwlee84/fm1-morse](https://github.com/daviddwlee84/fm1-morse/tree/8467a08295fcd6c3609e2483869f0e2908815866) |
 | `moss-1.0.rfm1` | MOSS-1 1.0 | Theo Wecker | MPL-2.0 | [theowecker/fm1-moss](https://github.com/theowecker/fm1-moss/tree/e5356834e05b35f8536869a91b8433e1ebd1197f) |
 | `mpyre-1.0.3.rfm1` | M-PYRE 1.0.3 † | History Of Sky | GPL-3.0-only | [HistoryOfSky/m-pyre](https://github.com/HistoryOfSky/m-pyre/tree/f50926b251c49a67df882cc8d33d1044005cf9d8) |
+| `multiverse1-1.0.0.rfm1` | FM-1 Multiverse Vol. 1 1.0.0 † | Matias Gay | GPL-3.0-only | [matiasg-rgb/fm1-multiverse-combined](https://github.com/matiasg-rgb/fm1-multiverse-combined/tree/e4c67342c8ec84a6b1fe75df3d512f22ebbcde26) |
+| `multiverse2-1.0.0.rfm1` | FM-1 Multiverse Vol. 2 1.0.0 † | Matias Gay | GPL-3.0-only | [matiasg-rgb/fm1-multiverse-combined](https://github.com/matiasg-rgb/fm1-multiverse-combined/tree/e4c67342c8ec84a6b1fe75df3d512f22ebbcde26) |
 | `mumble-0.1.1.rfm1` | MUMBLE 0.1.1 | Kiryl Dziamura | GPL-3.0-only | [kdziamura/fm1-mumble](https://github.com/kdziamura/fm1-mumble/tree/a49b263f5c6dd5dd77a480d5fc242963ad89af71) |
 | `mutabledreams-2.5.rfm1` | Mutable Dreams 2.5 | Kid Bunka / Christoph Link | GPL-3.0-only | [kidbee85-beep/mutable-dreams](https://github.com/kidbee85-beep/mutable-dreams/tree/473862a600b3f1d115a8094817043026e14e9ac2) |
 | `mvance-3.3.1.rfm1` | JT-80x0 3.3.1 | Kris (bk40-home), zvenson | GPL-3.0-only | [bk40-home/M-vance](https://github.com/bk40-home/M-vance/tree/359bff4065729406a1068e23916317fc8cb32433) |
@@ -282,6 +285,7 @@ shows them under About), and the exact source it was built from.
 | `sloop3-3.4.0.rfm1` | SLOOP 3 3.4.0 | isod89 | GPL-3.0-only | [isod89/sloop3-fm1](https://github.com/isod89/sloop3-fm1/tree/2228313f3abe0ad6c8f28ef0cd9b9d8167c01330) |
 | `smileyface-1.1.5.rfm1` | Smileyface 1.1.5 | pbarilla | GPL-3.0-only | [pbarilla/smileyface](https://github.com/pbarilla/smileyface/tree/2b698855864c9313f216a44543d753f4e7713e1d) |
 | `sonofperk-0.9.rfm1` | Son of Perk 0.9 | ShadyBaklawa | GPL-3.0-only | [ShadyBaklawa/son-of-perk](https://github.com/ShadyBaklawa/son-of-perk/tree/c1a541b4f9de864a535a43ef992e4cd354634eab) |
+| `soundplant-2.1.1.rfm1` | SoundPlant 2.1.1 † | daemon-summoner | GPL-3.0-only | [daemon-summoner/fm1-soundplant](https://github.com/daemon-summoner/fm1-soundplant/tree/3b75da6b38014c8659754595684d9f75326475c6) |
 | `spampy-1.2-r080.rfm1` | SPAMPY 1.2-r080 † | Spampy-Droid | GPL-3.0-only | [Quixotic7/spampy-fm1-source](https://github.com/Quixotic7/spampy-fm1-source/tree/a6456fe493cd0714f739b542029a8b7f3f39586f) |
 | `speak37-1.0.rfm1` | Speak37 1.0 | genkigenki | GPL-3.0-only | [genkigenki/Speak37](https://github.com/genkigenki/Speak37/tree/a617d60fca316bd8c72ac9041579367f6633c0ab) |
 | `spellbox-0.3.rfm1` | SPELLBOX 0.3 | pjac1810 | GPL-3.0-only | [pjac1810/spellbox](https://github.com/pjac1810/spellbox/tree/d1b90ea5d22200d424fbf2ab154bf52923378abe) |
@@ -378,6 +382,7 @@ shows them under About), and the exact source it was built from.
 - FM1VST 0.6.2, commit [`1e0d65b`](https://github.com/Quixotic7/FM1VST/tree/1e0d65b5a5a18751a607f50aae0806abac267acc), Emscripten 6.0.13: `conductor-1.0.rfm1`
 - FM1VST 0.6.2, branch `rfm1-manager`, commit [`9eb5682`](https://github.com/Quixotic7/FM1VST/tree/9eb5682b7fd25b3a460b3d360bfd31df04011c79), Emscripten 6.0.13: `coralflower-8.0.2.rfm1`
 - FM1VST 0.6.2, branch `rfm1-manager`, commit [`67a05a7`](https://github.com/Quixotic7/FM1VST/tree/67a05a72265d14c974e85bf7d515d5de45195c78), Emscripten 6.0.13: `crt4-1.0.0.rfm1`, `dog5-0.5.1.rfm1`, `fm1again-1.0.7.rfm1`, `grain_piano-1.5.rfm1`, `offworld-0.5.0.rfm1`, `rand-1.1.0.rfm1`, `volna-1.1.rfm1`
+- FM1VST 0.6.2, branch `rfm1-manager`, commit [`f82fbe3`](https://github.com/Quixotic7/FM1VST/tree/f82fbe393f1280a53297039fffaf16417c7b5526), Emscripten 6.0.13: `cumbia-1.0.5.rfm1`, `multiverse1-1.0.0.rfm1`, `multiverse2-1.0.0.rfm1`, `soundplant-2.1.1.rfm1`
 - FM1VST 0.6.2, branch `rfm1-manager`, commit [`73af625`](https://github.com/Quixotic7/FM1VST/tree/73af6251e18c1df5a04ed82456cb1a27bfd0326b), Emscripten 6.0.13: `drift-1.1.1.rfm1`
 - FM1VST 0.6.2, commit [`360e5ea`](https://github.com/Quixotic7/FM1VST/tree/360e5ea4019b7a9bc0bc420adbb5cc10d4cf185a), Emscripten 6.0.13: `drumlab-0.1.3-beta.rfm1`
 - FM1VST 0.6.2, branch `rfm1-manager`, commit [`edf8a81`](https://github.com/Quixotic7/FM1VST/tree/edf8a816999340f74b1a8b8c6462c79e34840d81), Emscripten 6.0.13: `dub-1.6.2.rfm1`
