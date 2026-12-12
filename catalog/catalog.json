@@ -1262,6 +1262,13 @@
     "tag"
    ]
   },
+  "deviant": {
+   "author": "Amin Astaneh",
+   "category": "Synth",
+   "what": "A playable four-voice synth on 16 Plaits-style engines: filter, ADSR or low pass gate, LFO, cycling envelope, 8-slot mod matrix, chorus/phaser/flanger/drive/crush, delay and reverb, arpeggiator, 64-step sequencer with GENERATE, 128 presets, velocity and pressure, full MIDI in and out.",
+   "site": "https://github.com/aastaneh/deviant",
+   "image": "images/deviant.webp"
+  },
   "dinghyfw": {
    "category": "Other",
    "tag": "A sine to build your firmware on",
@@ -1573,6 +1580,13 @@
     "category",
     "tag"
    ]
+  },
+  "estela": {
+   "author": "Carlos Lopez-Paez (based on AMB-1 by Charles Vestal)",
+   "category": "Synth",
+   "what": "Generative space ambient: the FM-1 writes and plays endless songs by itself, with verses, choruses and a returning theme, over strings, a singing lead, arpeggios, bass, a rhythm box and cosmic sounds. Play along on the keys, or play the melody yourself. Every song can be saved from its seed.",
+   "site": "https://github.com/carloslpf/estela",
+   "image": "images/estela.webp"
   },
   "etch": {
    "image": "images/etch.png",
