@@ -4663,17 +4663,11 @@
    "author": "daemon-summoner",
    "image": "images/soundplant.png",
    "hub_meta": {
-    "sha": "08f1c43c",
+    "sha": "0291f555",
     "fields": {
-     "what": "Ultimate FM-1 studio: super-synth (216 presets, arps, Chord Studio), 8-track Flora beat lab (25 kits), 9-genre algorithmic beat machine, Glitch Lab, roguelike incremental RPG, 8-preset Auto-Silk/LoFi master & 10-ch USB/BLE. Jam, design, perform, produce. Proudly forked from LOOM-8.",
      "category": "Groovebox",
      "editor": "https://daemon-summoner.github.io/fm1-soundplant/project/",
      "author": "daemon-summoner"
-    },
-    "image": {
-     "url": "https://thefirmwarehub.com/fw/cards/soundplant-17d6e833.w640.webp",
-     "file": "images/soundplant.webp",
-     "sha256": "b6c81d0e8b72ec31066703ae6179b4e671c00f03fa9b3fd4d8612e1f7b97f927"
     }
    },
    "tag": "Super-synth, beat lab & roguelike RPG",
