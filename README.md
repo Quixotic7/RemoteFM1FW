@@ -93,7 +93,7 @@ shows them under About), and the exact source it was built from.
 | `davidschoirs-0.1.0.rfm1` | CHOIR-1 0.1.0 | Alan Sapede | MIT | [crystalin/fm1choirs](https://github.com/crystalin/fm1choirs/tree/3a75afa45b150cdce613b837ae1b218fa213cfe7) |
 | `delrio-1.0.1.rfm1` | Del Rio 1.0.1 | Jess Del Rio | MPL-2.0 | [jsopdebeeck/fm1-delrio](https://github.com/jsopdebeeck/fm1-delrio/tree/dcfeff1fec695ed13ff63f50863927618f867dea) |
 | `demake-0.4.25.rfm1` | Demake 0.4.25 | Iñigo Hernandez (Sequencist) | GPL-3.0-only | [InigoHernandez/demake-synth](https://github.com/InigoHernandez/demake-synth/tree/805269b2a0f5972d0cafa990d8f7f9c6e32be81e) |
-| `deviant-0.5.rfm1` | DEVIANT 0.5 | Amin Astaneh | GPL-3.0-only | [aastaneh/deviant](https://github.com/aastaneh/deviant/tree/29a06b972f1c454a354cd664063b86953bb11776) |
+| `deviant-0.6.rfm1` | DEVIANT 0.6 | Amin Astaneh | GPL-3.0-only | [aastaneh/deviant](https://github.com/aastaneh/deviant/tree/c438e3068000a0df361e6049860983f66afe1f53) |
 | `dinghyfw-0.6.1.rfm1` | Dinghy 0.6.1 | zvenson | GPL-3.0-only | [zvenson/dinghy](https://github.com/zvenson/dinghy/tree/db6625d25f5f94ae244c4f013251126c68649007) |
 | `dog5-0.5.1.rfm1` | DØG-5 0.5.1 | ZIGGY (DØGS) | GPL-3.0-only | [vincentzsk-prod/dog5](https://github.com/vincentzsk-prod/dog5/tree/c7942bd4a88999287caedef88b7b9c3ad8e48622) |
 | `doublerainbow-1.1.rfm1` | Double Rainbow 1.1 | Josh Bartlett | GPL-3.0-only | [joshbartlettband-web/Double-Rainbow](https://github.com/joshbartlettband-web/Double-Rainbow/tree/e9ae961eaad1272b2b9431e701d360abf933e51d) |
@@ -269,6 +269,7 @@ shows them under About), and the exact source it was built from.
 | `ruido-0.9.0.rfm1` | Ruido 0.9.0 † | Miguel Hernández Domenech | GPL-3.0-only | [miguelhd/ruido](https://github.com/miguelhd/ruido/tree/075b2592f342864b8eebda8e7aaa86b30e470420) |
 | `rupture-2.1.5.rfm1` | RUPTURE 2.1.5 | Joppe Sikken (SikkenWorks), Leo Kuroshita (Hügelton Instruments) | GPL-3.0-only | [SikkenWorks/RUPTURE](https://github.com/SikkenWorks/RUPTURE/tree/358433b775285efb67f4717ec89840f082528498) |
 | `s1vave-2.0.1.rfm1` | S1Vave 2.0.1 | Andrew GG (a fork of zvenson's OberVave) | GPL-3.0-only | [AndrewGG88/S1Vave](https://github.com/AndrewGG88/S1Vave/tree/e8370184f85b05f7c50f7e9f65cb3f6b69642d30) |
+| `saadet-1.1.0.rfm1` | Saadet 1.1.0 † | Kerem Kilic (Ellic Studio) | MPL-2.0 | [keremimo/saadet](https://github.com/keremimo/saadet/tree/68f34362e85e93014bda605afd0922bec4e75053) |
 | `samsara-1.0.0.rfm1` | SAMSARA 1.0.0 | Tomorrow's Man, from AMB-1 by Charles Vestal | MPL-2.0 | [tomorrowsman/fm1-samsara](https://github.com/tomorrowsman/fm1-samsara/tree/f88dab1ada9eea67814f60525856d91406d383ea) |
 | `satie1-0.1.3-beta.rfm1` | SATIE-1 0.1.3-beta | OCKM Studio | GPL-3.0-only | [OCKM-STUDIO/SATIE-1](https://github.com/OCKM-STUDIO/SATIE-1/tree/757c8b2aff939b87cc4765b883782d37859b2262) |
 | `shineon-3.5.2.rfm1` | Shine On 3.5.2 | zvenson | GPL-3.0-only | [zvenson/shineon](https://github.com/zvenson/shineon/tree/9d72c820c3db8dc00ac13fabd7b04bcc1704aa35) |
@@ -340,7 +341,7 @@ shows them under About), and the exact source it was built from.
 - `chordism-0.9.1.rfm1`: built by the author (fm1-base 97bb325 tools/build.py --rfm1, emcc 6.0.10), their release [v0.9.1](https://github.com/charlesvestal/fm1-chordism/releases/tag/v0.9.1), unchanged
 - `crescent-1.1.0.rfm1`: built by the author (fm1-base 80d1b44 tools/build.py --rfm1, emcc 3.1.6), their release [v1.1.0](https://github.com/dr-saff/crescent/releases/tag/v1.1.0), unchanged
 - `ctl-1.1.1.rfm1`: built by the author (fm1-base d5d27c6 tools/build.py --rfm1, emcc 6.0.10), their release [v1.1.1](https://github.com/charlesvestal/fm1-ctl/releases/tag/v1.1.1), unchanged
-- `deviant-0.5.rfm1`: built by the author (fm1-base cf3ad9c tools/build.py --rfm1, emcc 6.0.10), their release [v0.5](https://github.com/aastaneh/deviant/releases/tag/v0.5), unchanged
+- `deviant-0.6.rfm1`: built by the author (fm1-base cf3ad9c tools/build.py --rfm1, emcc 6.0.10), their release [v0.6](https://github.com/aastaneh/deviant/releases/tag/v0.6), unchanged
 - `dubwise-0.4.2.rfm1`: built by the author (fm1-base b0976f2 tools/build.py --rfm1, emcc 6.0.10), their release [v0.4.2](https://github.com/DocRuzzy/dubwise-fm/releases/tag/v0.4.2), unchanged
 - `estela-1.1.1.rfm1`: built by the author (fm1-base 97bb325 tools/build.py --rfm1, emcc 6.0.10), their release [v1.1.1](https://github.com/carloslpf/estela/releases/tag/v1.1.1), unchanged
 - `felucca_unleashed-0.39.rfm1`: built by the author (cfw2rfm1, emcc 6.0.13), their release [v0.39](https://github.com/cibernakaq/Felucca-Unleashed/releases/tag/v0.39), unchanged
@@ -451,6 +452,7 @@ shows them under About), and the exact source it was built from.
 - FM1VST 0.6.2, branch `rfm1-manager`, commit [`aa81dff`](https://github.com/Quixotic7/FM1VST/tree/aa81dff31c3315ba7277ca470412dffdab6db266), Emscripten 6.0.13: `ripple-0.6.2.rfm1`
 - FM1VST 0.6.2, branch `rfm1-manager`, commit [`a138581`](https://github.com/Quixotic7/FM1VST/tree/a138581a379164e619eb34b7c375d540b05cbefa), Emscripten 6.0.13: `rupture-2.1.5.rfm1`
 - FM1VST 0.6.2, commit [`7689780`](https://github.com/Quixotic7/FM1VST/tree/7689780195b0dfe5370ddc392a338048e9295207), Emscripten 6.0.13: `s1vave-2.0.1.rfm1`
+- FM1VST 0.6.2, branch `rfm1-manager`, commit [`84e5cee`](https://github.com/Quixotic7/FM1VST/tree/84e5cee2336738aaec048299ca15756fe94b1c15), Emscripten 6.0.13: `saadet-1.1.0.rfm1`
 - FM1VST 0.6.2, commit [`9e6247a`](https://github.com/Quixotic7/FM1VST/tree/9e6247a812aa9bffe2855315c721aa524a2e33e6), Emscripten 6.0.13: `sid-0.4.rfm1`
 - FM1VST 0.6.2, branch `rfm1-manager`, commit [`a41acb0`](https://github.com/Quixotic7/FM1VST/tree/a41acb0dc26719f9aff2aef18700d2206e007b6e), Emscripten 6.0.13: `sidou-2.1.1.rfm1`
 - FM1VST 0.6.2, branch `rfm1-manager`, commit [`db55260`](https://github.com/Quixotic7/FM1VST/tree/db55260c1b56a22f4bfdb5f7d8ecb7ecce96866f), Emscripten 6.0.13: `sillage-3.9.1.rfm1`

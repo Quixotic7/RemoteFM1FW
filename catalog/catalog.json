@@ -4393,6 +4393,15 @@
    "editor": "https://andrewgg.one/s1vave/editor/",
    "port": "Felucca"
   },
+  "saadet": {
+   "author": "Kerem Kilic (Ellic Studio)",
+   "category": "Synth",
+   "tag": "Two-part, six-engine synth",
+   "what": "A two-part synthesizer with six engines: Prophet, FM6, CZ-1, JUNO-106, HYDRA and PPG, each with its factory sounds. Split or layer the parts, play chords, scales and the arp, and shape any sound with eight named macros. Imports DX7, CZ, Prophet and Juno SysEx, and Saadet Studio edits it in the browser. By Kerem Kilic (Ellic Studio).",
+   "site": "https://github.com/keremimo/saadet",
+   "editor": "https://saadet.ellicstudio.com",
+   "image": "images/saadet.png"
+  },
   "samsara": {
    "tag": "Slow generative ambient…",
    "what": "A slow generative ambient piece that plays itself for hours and never repeats: a choir pad, soft bells, a gliding bass and a rare low ground drift through harmonies and colours like weather. Four pieces, four knobs to tend it (Mood, Density, Drift, Space). A fork of AMB-1.",
