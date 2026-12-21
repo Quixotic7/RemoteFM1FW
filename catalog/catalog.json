@@ -625,6 +625,14 @@
    "beta": false,
    "image": "images/bloom.png"
   },
+  "blueberry": {
+   "author": "Jonathon Stewart",
+   "category": "Groovebox",
+   "tag": "Eight-track groovebox",
+   "what": "An eight-track groovebox with up to 20 voices: wavetable and Glass instruments, drum kits, 11 sections of up to 16 bars, and 8,000 notes and parameter locks per project. Velocity-sensitive keys, 16 Punch In FX, Control All for temporary changes across every track, and a Performance mode for jumping between sections and bars. Per-track arpeggiator, vibrato, tremolo and filter modulation, and an eight-track oscilloscope.",
+   "site": "https://github.com/Jonathon-S/FM1-Blueberry",
+   "image": "images/blueberry.png"
+  },
   "bourdon": {
    "what": "A drone instrument: five voices in ten styles, a kick drum and its sequencer, twelve LFOs, delay, reverb, compressor. New in V0.42: the sound uses both cores of the FM-1, with about 40 % less load on a full patch, and REED is a phase distortion voice. Does it run well on yours? Tell me on GitHub.",
    "category": "Synth",
@@ -4583,6 +4591,16 @@
    "tag": "Six-voice drum machine",
    "site": "https://swtdr34mz-afk.github.io/SIX_MACHINES/emu/"
   },
+  "sizhu": {
+   "author": "Song Du",
+   "category": "Synth",
+   "tag": "Traditional Chinese instruments and FX",
+   "what": "Pluck a single note on the guzheng. Before it fades, let the erhu pick it up, then pass the melody to the bright, reedy voice of the dizi. Choose from 54 sounds to weave your own ensemble across four tracks. On HOME, turn K1–K4 to coax a tremolo from the strings or lean a little harder into the bow.",
+   "site": "https://sizhu.rollingcode.org/",
+   "editor": "https://sizhu.rollingcode.org/studio/",
+   "image": "images/sizhu.png",
+   "port": "Felucca"
+  },
   "skiff": {
    "tag": "Six-track groovebox",
    "what": "Six tracks of synths and drums with a groovebox's workflow: fourteen engines, a 64-step sequencer with chords, ratchets, trig conditions and locks, songs, PERFORM with scenes, six themes and a browser editor; FM6 sounds built from scratch on the unit. Built on Felucca, with most of Felucca 1.6.1's work brought over (the second core, MIDI LEARN, INSERT); Felucca's sounds and projects load. Also runs on the SMK-37 Pro. Coming from 1.x: 2.0 saves in new formats – update on Skiff's own page (it backs up and converts), or back up in its editor first.",
@@ -4833,6 +4851,14 @@
    "overrides": [
     "what"
    ]
+  },
+  "submerged": {
+   "author": "alb:bis",
+   "category": "Synth",
+   "tag": "Dark dub-techno machine",
+   "what": "A dark dub-techno machine for the FM-1. Chords, bass, kick and hats play themselves, drowned in a dub echo. Five layers to play and sequence, a page of punch-in effects, and a ghost that answers your chords. Deep, slow and heavy: just add a hand on the knobs.",
+   "site": "https://alb-bis.github.io/Submerged/",
+   "image": "images/submerged.png"
   },
   "subtract_101": {
    "what": "A subtractive synth you can learn on: 15 short lessons and an ear trainer teach sound design on the FM-1 itself, and every knob explains what it does. 64 factory patches, 64 of your own, a rhythm generator, and a screen reader, large-print Zoom and high-contrast themes.",
