@@ -1181,7 +1181,7 @@
    "site": "https://pocketcumbia.com/",
    "image": "images/cumbia.png",
    "author_meta": {
-    "commit": "625270c4aad70fe40ceb0cbc04ebb78c2bf92377",
+    "commit": "4649b07c37fdfbf50076dd900ca71a8ce1888f45",
     "fields": {
      "tag": "Cumbia generator, Monterrey style",
      "what": "A cumbia generator in the Monterrey Colombian tradition: roll the die for a new song with accordion, bass, guacharaca and congas, throw in sonidero shouts with echo, and slow it all down like a cumbia rebajada. Play the accordion on the white keys and the shouts on the black ones. Tribute to Celso Piña and Sonido Dueñez. By Alan Daf.",
@@ -1586,6 +1586,14 @@
     "skin": true,
     "warnings": []
    }
+  },
+  "elements": {
+   "author": "Ben Wager",
+   "category": "Groovebox",
+   "tag": "Live looper, 12 instruments, 8 layers",
+   "what": "A live looper. Record a beat, layer a bass line over it, stack chords and arps on top, and keep playing over the mix. There are twelve instruments, from big THUNDER drums and EARTH sub bass to AIR pads, SEA strings and SPACE arps, each with four knobs and its own animated pixel scene. You get eight layers of 4 to 64 beats, FX on every layer, FX pads on the white keys, step editing, undo and MIDI clock sync.",
+   "site": "https://benwager.github.io/fm1-elements/",
+   "image": "images/elements.png"
   },
   "elixir": {
    "what": "Deep drum synth and sequencer that ports the Erica Synths LXR-02 and adds 22 more sound engines, generative sequencing, extensive randomization & modulation, live performance tricks, MIDI control of 300 parameters with Launchpad and Launch Control maps (see website), and 8-channel USB audio.",
@@ -2922,6 +2930,15 @@
    },
    "tag": "Christmas carol game"
   },
+  "kurare": {
+   "author": "Våld Labs",
+   "category": "Synth",
+   "tag": "Dual-Swarm Polyphonic Synthesizer",
+   "what": "Kurare Micro is a four-voice synth with two swarms of up to 16 oscillators per voice. Let them drift apart or pull them into sync. Mutual couples the two swarms, and a tiny turn can take a sound from a low murmur to a metallic growl. Explore 16 dark pads, stabs and basses, eight with sequences. Shape your own with four pattern generators, a 16-step sequencer, an arpeggiator, two LFOs, filters, delay and shimmer reverb.",
+   "site": "https://valdlabs.com/kuraremicro",
+   "editor": "https://valdlabs.com/kuraremicro",
+   "image": "images/kurare.png"
+  },
   "kwasub": {
    "image": "images/kwasub.png",
    "author": "Omnipotard",
@@ -2956,6 +2973,15 @@
    "tag": "Hardcore kick synthesizer…",
    "site": "https://github.com/FLEXOR-R/loaf-breaker",
    "beta": true
+  },
+  "local": {
+   "author": "Aaron Grando",
+   "category": "Synth",
+   "tag": "A band that answers your phrases",
+   "what": "Play a few notes and leave a little space. The band answers in your rhythm. Explore Porter St, Downshore, Hudson and Undercity. Each place has nine instruments, five animated views and its own Small Music Model. Lock a part, fill in a gap or solo over the band.",
+   "site": "https://gjelly.com/LOCAL",
+   "port": "LOCAL",
+   "image": "images/local.png"
   },
   "lofm1": {
    "what": "A lofi record player. A small band plays a tune onto a worn record, with soft drums and a bass behind. The knobs are filter, wobble, dust and chop; the keys cut the record up. Thirty-two records from the record store, or write your own. New in 0.4.0: the covers move, and one record is in five.",
@@ -5275,6 +5301,14 @@
    "author": "MaxMaximoff",
    "tag": "Wavetable synth + arp",
    "site": "https://soundplayground.twc1.net/fm1-firmwares/volna/"
+  },
+  "voxborg": {
+   "author": "Stéphane Vlachos, based on CHOIR-1 by Alan Sapede",
+   "category": "Synth",
+   "tag": "Singing choir, looper and vocoder",
+   "what": "A choir of men, women, children and robots. Play one key and four voices harmonize around it. Record a loop, choose who sings, then make the choir speak through a 16-band vocoder with your own voice, or let the built-in robot talk.",
+   "site": "https://svlachos91-max.github.io/VOXBORG/play/",
+   "image": "images/voxborg.png"
   },
   "winampfm": {
    "category": "Groovebox",
