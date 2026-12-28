@@ -29,6 +29,7 @@ shows them under About), and the exact source it was built from.
 | `affine-0.3.rfm1` | AFFINE 0.3 † | Sequencist (Iñigo Hernandez), FLEXOR (LOAF BREAKER), Laurens Profittlich (CHOPPAH) | MPL-2.0 | [InigoHernandez/affine](https://github.com/InigoHernandez/affine/tree/d9f74e97235b325dfdcddaadc3e813508cff8a86) |
 | `after_images-3.11.rfm1` | AFTER IMAGES 3.11 | TheGrizard | MPL-2.0 | [TheGrizard/After-Images](https://github.com/TheGrizard/After-Images/tree/3ff4281a4aac2debd2c9103f90bb3b7e5d51ef92) |
 | `aisling-1.10.rfm1` | AISLING 1.10 | Stephen Cummins | GPL-3.0-only | [stephencummins/fm1-aisling](https://github.com/stephencummins/fm1-aisling/tree/93e0ee2d37216dcebd27d8f84b769d384f761c0a) |
+| `alpha_dco-0.1.6.rfm1` | ALPHA DCO 0.1.6 | hexsecs | GPL-3.0-only | [hexsecs/alpha-dco](https://github.com/hexsecs/alpha-dco/tree/c479cf680a74dde926e7e8148511efdaf4c81a47) |
 | `amb-1.3.3.rfm1` | AMB-1 1.3.3 | Charles Vestal | MPL-2.0 | [charlesvestal/fm1-amb](https://github.com/charlesvestal/fm1-amb/tree/b552bd0b62843894b737e43c90c63b323fb409ca) |
 | `amenity-2.1.1.rfm1` | AMENITY 2.1.1 | Presethead | GPL-3.0-only | [ejtb76/amenity](https://github.com/ejtb76/amenity/tree/f60470cb90ddf7fcdc7240d4c21d86c29675ec67) |
 | `anemoa-2.4.rfm1` | Anemoia 2.4 | HijolGit | GPL-3.0-only | [HijolGit/Anemoia](https://github.com/HijolGit/Anemoia/tree/6da0bd858e379fc2594507be26ed6c4722a91551) |
@@ -109,7 +110,7 @@ shows them under About), and the exact source it was built from.
 | `dx747-0.1.rfm1` | DX747 0.1 † | Esben von Buchwald | GPL-3.0-only | [esbenvb/fm1-dx747](https://github.com/esbenvb/fm1-dx747/tree/bbae5d4a2222830ac5c9265a41f83dbde6982694) |
 | `echofield-0.2.15.rfm1` | ECHOFIELD 0.2.15 | Philip Bos | MIT | [Philip-Bos/echofield-fm1](https://github.com/Philip-Bos/echofield-fm1/tree/31ef0a0d43b837918f4cacd907aed2b917e3f90b) |
 | `elasticat-0.6.109.rfm1` | Elasticat 0.6.109 ‡ | Quixotic7 | GPL-3.0-only | [Quixotic7/elasticatfm1](https://github.com/Quixotic7/elasticatfm1/tree/6d42da1065a321d9596af4c62730c8da670b93dd) |
-| `elements-1.0.2.rfm1` | ELEMENTS 1.0.2 | Ben Wager | GPL-3.0-only | [benwager/fm1-elements](https://github.com/benwager/fm1-elements/tree/d84e6db38465cb87f021a26e21580756c724e2fc) |
+| `elements-1.0.3.rfm1` | ELEMENTS 1.0.3 | Ben Wager | GPL-3.0-only | [benwager/fm1-elements](https://github.com/benwager/fm1-elements/tree/6f3d5ef865d8787001bd8ee22a5dfee8e6df00b5) |
 | `elixir-1.7.1.rfm1` | Elixir 1.7.1 † | Dan Majka | GPL-3.0-only | [dmajka/elixir](https://github.com/dmajka/elixir/tree/49d0bd0a91b68c826fcc65ef4cfbabe3039b9f36) |
 | `emeraldym-1.0.12.rfm1` | Emerald YM 1.0.12 | Caspius Labs | GPL-3.0-only | [caspiuslabs/emerald-ym](https://github.com/caspiuslabs/emerald-ym/tree/2e4bf3b5a9b8418a5ba4c18616b19c2fd0e40da6) |
 | `estela-1.1.1.rfm1` | ESTELA 1.1.1 | Carlos Lopez-Paez; AMB-1 by Charles Vestal | MPL-2.0 | [carloslpf/estela](https://github.com/carloslpf/estela/tree/fb923ef1dccc3526b597f29f1ebdf56ebbc0fca6) |
@@ -153,6 +154,7 @@ shows them under About), and the exact source it was built from.
 | `gargoyle-0.2.0.rfm1` | GARGOYLE 0.2.0 † | swtdr34mz | MPL-2.0 | [swtdr34mz-afk/GARGOYLE](https://github.com/swtdr34mz-afk/GARGOYLE/tree/0dba7fa59e52a9d4ac1df0ce14baeac0262c8adf) |
 | `gator-0.6.rfm1` | GATOR 0.6 | ivanvoid | GPL-3.0-only | [npi3pak/fm1-gator](https://github.com/npi3pak/fm1-gator/tree/92f923e0b9fe6101d5cd422cffa5946ce20d785a) |
 | `geomeusic-1.2.1.rfm1` | GEOMEUSIC 1.2.1 | jdr377, Leo Kuroshita (Hügelton Instruments) (Felucca) | GPL-3.0-only | [jdr377/geomeusic](https://github.com/jdr377/geomeusic/tree/ea53bc779ad2a0fc4e092e7320f7480bddeebc76) |
+| `ghostbeat-0.03.rfm1` | Ghost Beat 0.03 | Owi Mahn | MIT | [ascorbin/ghost-beat](https://github.com/ascorbin/ghost-beat/tree/13026f8370b03be6c70359aa5bef2073479b460a) |
 | `ghoulbox-2.4.1.rfm1` | GHOULBOX 2.4.1 | jasonpersinger | GPL-3.0-only | [jasonpersinger/ghoulbox-fm1-dungeon-synth](https://github.com/jasonpersinger/ghoulbox-fm1-dungeon-synth/tree/3b61f24384bcbe32b95c49c8e898c6a56ad92758) |
 | `gio-0.3.1-beta.rfm1` | GIO-1 0.3.1-beta | Guinan | MPL-2.0 | [GuinanNo1/fm1-gio](https://github.com/GuinanNo1/fm1-gio/tree/12c50b4411c7ca6fc0added1f4dea9fc15d96b13) |
 | `glitch-2.0.2.rfm1` | GLITCH 2.0.2 | Saulo Filho | GPL-3.0-only | [saulofilho/glitch](https://github.com/saulofilho/glitch/tree/e79166477d7bdd973cdcf46fa38a52cea33c2501) |
@@ -233,6 +235,8 @@ shows them under About), and the exact source it was built from.
 | `obscuraline-1.1.rfm1` | Obscura Line 1.1 | MammothCheese | GPL-3.0-only | [MammothCheese/obscuraline](https://github.com/MammothCheese/obscuraline/tree/52faea18cae8fcc19a67885deb596d537e3a695c) |
 | `obssynth-0.2.0.rfm1` | ObsSynth 0.2.0 | Orian Beltrame, DEADACTIVE, Leo Kuroshita (Hügelton Instruments) | GPL-3.0-only | [orianbsilva/obssynth-fm1](https://github.com/orianbsilva/obssynth-fm1/tree/f7aea06381fe6f57fa5b533dac04fefdee47e582) |
 | `offworld-0.7.0.rfm1` | OFFWORLD 0.7.0 | swtdr34mz | MPL-2.0 | [swtdr34mz-afk/OFFWORLD](https://github.com/swtdr34mz-afk/OFFWORLD/tree/1e587ef49d42a73771b4e9a1191af6a54410e592) |
+| `om1-0.071.rfm1` | OM-1 0.071 | Owi Mahn, Jake Handy | MIT | [ascorbin/om-1](https://github.com/ascorbin/om-1/tree/1e91bb6169da1ea8f63478b1177a6059d0b7203f) |
+| `om2-0.072.rfm1` | OM-2 0.072 | Owi Mahn | MIT | [ascorbin/om-2](https://github.com/ascorbin/om-2/tree/7e86c1ade8738aed51cc49c31b184aecfa3bfcd6) |
 | `opdream-1.2.3.rfm1` | OP dream 1.2.3 | James (bertrandhustle2), illuminus5 (Skiff), Leo Kuroshita (Hügelton Instruments) (Felucca) | GPL-3.0-only | [bertrandhustle2/skiff](https://github.com/bertrandhustle2/skiff/tree/92741501583206f5dbb10fc300d67732e8587bfb) |
 | `oplbendtracker-0.4.1.rfm1` | OPLBend Tracker 0.4.1 † | Audren, Leo Kuroshita (Hügelton Instruments) (Felucca) | GPL-3.0-only | [AudrenThibault/OPLBend-Tracker](https://github.com/AudrenThibault/OPLBend-Tracker/tree/03cc8afc61a2aa310797cde542b996c0c2579682) |
 | `optimist-0.6.2.rfm1` | Optimist 0.6.2 † | Henri David | GPL-3.0-only | [w0ts/optimist](https://github.com/w0ts/optimist/tree/7dd2f9ccc61bfc026df1075bfa276b1c558f0896) |
@@ -247,6 +251,7 @@ shows them under About), and the exact source it was built from.
 | `pingos1-1.0.2.rfm1` | PING OS-1 1.0.2 | PING AUDIO | MPL-2.0 AND MIT AND Apache-2.0 | [PINGAUDIO/PING-OS-1](https://github.com/PINGAUDIO/PING-OS-1/tree/2101ff54d77b4f5e9de6ed9ac25986c20830fb86) |
 | `playloopfm-2.5.5.rfm1` | PlayLoop FM 2.5.5 | Perplex On | GPL-3.0-only | [PerplexOn/playloop-fm](https://github.com/PerplexOn/playloop-fm/tree/17fc9a53465cfaf0faab8c06b725081cf0d103a7) |
 | `plissken-0.35.rfm1` | PLISSKEN 0.35 † | OscarDad (dustekin) | MPL-2.0 | [dustekin/plissken](https://github.com/dustekin/plissken/tree/bc82707b3695356024d68c7c31c9ab0e3fd57565) |
+| `pocket_groovling-1.0.3.rfm1` | Pocket Groovling 1.0.3 | FMM (FindUs Makes Music) | MIT AND LicenseRef-Groovlings-Art | [fmmaudioapps/pocket-groovling](https://github.com/fmmaudioapps/pocket-groovling/tree/c94a4c571192cd7f8bcb8aa95e3717a3980419f3) |
 | `polly-0.6.5.rfm1` | Polly 0.6.5 | Charles Vestal | GPL-3.0-only | [charlesvestal/fm1-polly](https://github.com/charlesvestal/fm1-polly/tree/76804f5abf71c08780ac6371a6ab882705fa6797) |
 | `poly5-1.4.rfm1` | POLY5 1.4 | B. Danos (questron5000) | GPL-3.0-only | [questron5000/poly5](https://github.com/questron5000/poly5/tree/b9485b12f6ef3a8d930ef63876c0ab831064e425) |
 | `pond-0.1.2.rfm1` | POND 0.1.2 | superxor | MPL-2.0 | [superxor/amb-pond](https://github.com/superxor/amb-pond/tree/957fa034d9b8316ac65e433af6e4e70afcc2cf72) |
@@ -257,7 +262,7 @@ shows them under About), and the exact source it was built from.
 | `qc33-0.1.5.rfm1` | QC-33 0.1.5 † | QuadraCollision | MPL-2.0 | [quadracollision/qc33](https://github.com/quadracollision/qc33/tree/5acde2d2032e29eac675e6da5bd43160a3404d91) |
 | `quantumgammawave-4.1.0.rfm1` | Quantum GammaWave 4.1.0 | Guillel51, Frederic Valente (Pocket GammaWave), juanjiant-bit (JIANT), Leo Kuroshita (Hügelton Instruments) (Felucca) | GPL-3.0-only | [Guillel51/Quantum-GammaWave](https://github.com/Guillel51/Quantum-GammaWave/tree/671ac35b583becaccd8b26b0ad4c72d04909b69e) |
 | `quartz-0.11.rfm1` | QUARTZ 0.11 | f0nski | GPL-3.0-or-later | [F0nski/quartz](https://github.com/F0nski/quartz/tree/d98d4c3143af35fcdaa4142f2f87f82dd5631424) |
-| `r10_groove-0.5.0.rfm1` | r10.groove 0.5.0 | r10makesbeats | GPL-3.0-only | [r10makesbeats/r10.groove](https://github.com/r10makesbeats/r10.groove/tree/d2de8f8cce07bb13f5d0f27020a4a6f458695e35) |
+| `r10_groove-1.0.0.rfm1` | r10.groove 1.0.0 | r10makesbeats | GPL-3.0-only | [r10makesbeats/r10.groove](https://github.com/r10makesbeats/r10.groove/tree/74c891bf91725708366e411d0d90dd8618452889) |
 | `rainbow-19.rfm1` | Rainbow Mode 19 † | Hausway | GPL-3.0-only | [joshbartlettband-web/felucca-rainbow](https://github.com/joshbartlettband-web/felucca-rainbow/tree/1c7328455a09d7876e04fd5ab098e2ebb44b4b73) |
 | `rand-1.3.0.rfm1` | RAND 1.3.0 | swtdr34mz | MPL-2.0 | [swtdr34mz-afk/RAND](https://github.com/swtdr34mz-afk/RAND/tree/f3eb271377f25d5fe89ffa4632c9125c9c047b9f) |
 | `randomsleight-0.2.rfm1` | RANDOM-SLEIGHT 0.2 | Chewie | GPL-3.0-only | [salamattder/random-sleight](https://github.com/salamattder/random-sleight/tree/bcda4b8e9c762646a408f04e7d6a1792b4809383) |
@@ -300,13 +305,14 @@ shows them under About), and the exact source it was built from.
 | `stardistroyer-0.5.2-beta.rfm1` | Star Distroyer 0.5.2-beta | Joakim (joakimskurk) | GPL-3.0-only | [joakimskurk/fm1stardistroyer](https://github.com/joakimskurk/fm1stardistroyer/tree/8e761e7736f74b2658e14a6e790a3657afc650df) |
 | `starfish-dev+46ec6b3.rfm1` | STARFISH dev+46ec6b3 † | Grandsummoner | MPL-2.0 | [Grandsummoner/starfish](https://github.com/Grandsummoner/starfish/tree/46ec6b3458606c9e91b1b528f5a03c8a3abdb8a6) |
 | `stranger_synth-0.10.1.rfm1` | STRANGER SYNTH 0.10.1 | swtdr34mz | MPL-2.0 | [swtdr34mz-afk/STRANGER_SYNTH](https://github.com/swtdr34mz-afk/STRANGER_SYNTH/tree/e82a660312695837e565739ce559e81cb884daf4) |
-| `submerged-1.0.6.rfm1` | SUBMERGED 1.0.6 | alb-bis | GPL-3.0-only | [alb-bis/Submerged](https://github.com/alb-bis/Submerged/tree/7ff780930bae6cc56e16b57d96ac02476c7e6121) |
+| `submerged-1.0.7.rfm1` | SUBMERGED 1.0.7 | alb-bis | GPL-3.0-only | [alb-bis/Submerged](https://github.com/alb-bis/Submerged/tree/80b85a59ab1e08bb03fcb1031efbca2240a8fa17) |
 | `subtract_101-0.1-BETA7.rfm1` | SUBTRACT 101 0.1-BETA7 | BestChickCorea | MPL-2.0 | [BestChickCorea/subtract-101](https://github.com/BestChickCorea/subtract-101/tree/5b322df473bf7f2162837762e5a054e6f0e7943c) |
 | `switchblade20-2.0.rfm1` | Switch Blade 2.0 † | Ollie Nicklin, Leo Kuroshita (Hügelton Instruments) (Felucca) | GPL-3.0-only | [OllieNicklinUK/switchblade](https://github.com/OllieNicklinUK/switchblade/tree/efcb562bca6e845c5825be1b1b1f8b5b5e79c648) |
 | `sy1-1.0.0.rfm1` | SY1 1.0.0 | fenderberg | MIT | [fenderberg/fm1-sy1](https://github.com/fenderberg/fm1-sy1/tree/abe0d0b56ebc578e4f5b0427dc427c0cfde7594b) |
 | `tastywaves-1.0.1.rfm1` | TastyWaves 1.0.1 | Mark Weiss | GPL-3.0-only | [marksweiss/tastywaves](https://github.com/marksweiss/tastywaves/tree/15fd6986007ef51965303d7fd6410493e89c9ff4) |
 | `tekstuur-2.0.rfm1` | Tekstuur 2.0 | BARNIR | MPL-2.0 | [barnierg76/tekstuur-fm1](https://github.com/barnierg76/tekstuur-fm1/tree/a9fa86ca1c331554b6869393b0baf1550b470d12) |
 | `tessera-3.7.8.rfm1` | Tessera 3.7.8 | Theo Dainis (Rastapopolix) | GPL-3.0-only | [Rastapopolix/tessera](https://github.com/Rastapopolix/tessera/tree/f43b0d804ca7b303284674e84ed2f36b8d3dfd8b) |
+| `theremin-0.07.rfm1` | The Theremin Files 0.07 † | Owi Mahn, Laura Baginski, Coco Foehring | MIT | [ascorbin/the-theremin-files-fm1](https://github.com/ascorbin/the-theremin-files-fm1/tree/6b072636d742817b5232f87c73a2a4e4b9212360) |
 | `tomba-1.3.3.rfm1` | TOMBA-1 1.3.3 | pourover | MPL-2.0 | [pour-over/tomba-fm1](https://github.com/pour-over/tomba-fm1/tree/19f2accb3fcbe3955714755b8f5ff65023b8fe32) |
 | `tonitor-0.55.rfm1` | Tonitor 0.55 | Nuno Zimas | GPL-3.0-only | [nzimas/tonitor](https://github.com/nzimas/tonitor/tree/a240bc182b55e17fadc004d17e0b64c9eb42185f) |
 | `tono-0.99.5-opt.rfm1` | Tono 0.99.5-opt | Pietro Bolcato, Juan Ignacio Antonucci (JIANT FM), Leo Kuroshita (Hügelton Instruments) (Felucca) | GPL-3.0-only | [pietrobolcato/tono](https://github.com/pietrobolcato/tono/tree/fd536240937639d76f195ae7000b7f32867bbe89) |
@@ -317,6 +323,7 @@ shows them under About), and the exact source it was built from.
 | `twirl-0.2.rfm1` | Twirl 0.2 | euskali | GPL-3.0-only | [euskali/FM1-TWIRL](https://github.com/euskali/FM1-TWIRL/tree/ad5d9e4701e3a1c469c2603eda57f144545477b2) |
 | `vavehero-0.5.rfm1` | VaveHero 0.5 | Joakim (joakimskurk) | GPL-3.0-only | [joakimskurk/fm1vavehero](https://github.com/joakimskurk/fm1vavehero/tree/b874b06fe04754760232b8e0afab52082e8a5155) |
 | `vector37-0.3.2.rfm1` | Vector37 0.3.2 | genkigenki | GPL-3.0-only | [genkigenki/Vector37](https://github.com/genkigenki/Vector37/tree/08742a4198f99e2db2846b00b70ed6808239c447) |
+| `vellomir-1.1.0.rfm1` | vellomir 1.1.0 | clectric.audio | MPL-2.0 | [clectric-audio/vellomir](https://github.com/clectric-audio/vellomir/tree/9209bec487b6f2689ce1fe6527cb33f43f09d32f) |
 | `vesper-2.0.3.rfm1` | VESPER 2.0.3 † | Fat Cat Studios | GPL-3.0-only | [fatcatstudios-hub/vesper-fm1](https://github.com/fatcatstudios-hub/vesper-fm1/tree/c048b2f89b4fb357ae13c8fd12264cdf972b45e7) |
 | `vibemachinebeatedition-1.5.5.rfm1` | VIBEMACHINE BEAT EDITION 1.5.5 | Naik | GPL-3.0-only | [nykshox-dot/vibemachine-beat-edition](https://github.com/nykshox-dot/vibemachine-beat-edition/tree/ea7ced8ede4343038eec12da39d9bda94b8dda8d) |
 | `vibemachinewaveedition-1.4.4.rfm1` | VIBEMACHINE WAVE EDITION 1.4.4 | Naik | GPL-3.0-only | [nykshox-dot/vibemachine-wave-edition](https://github.com/nykshox-dot/vibemachine-wave-edition/tree/53c4379113be58b9fb46c04c87425a878f609327) |
@@ -341,6 +348,7 @@ shows them under About), and the exact source it was built from.
 **Build provenance** (each file's `built_by`):
 
 - `after_images-3.11.rfm1`: built by the author (fm1-base b4bdfc4 tools/build.py --rfm1, emcc 6.0.10), their release https://github.com/TheGrizard/After-Images, unchanged
+- `alpha_dco-0.1.6.rfm1`: built by the author (fm1-base 6701f09 tools/build.py --rfm1, emcc 7.0.5), their release [v0.1.6](https://github.com/hexsecs/alpha-dco/releases/tag/v0.1.6), unchanged
 - `amb-1.3.3.rfm1`: built by the author (fm1-base 97bb325 tools/build.py --rfm1, emcc 6.0.10), their release [v1.3.3](https://github.com/charlesvestal/fm1-amb/releases/tag/v1.3.3), unchanged
 - `amenity-2.1.1.rfm1`: built by the author (fm1-base 317cb86 tools/build.py --rfm1, emcc 6.0.10), their release https://github.com/ejtb76/amenity, unchanged
 - `bass_something_2-0.9.6.rfm1`: built by the author (fm1-base 5e106b8 tools/build.py --rfm1, emcc 7.0.5-git), their release https://github.com/imijes/bass-something-2, unchanged
@@ -355,17 +363,23 @@ shows them under About), and the exact source it was built from.
 - `fmlarynx-0.4.2.rfm1`: built by the author (fm1-base 317cb86 tools/build.py --rfm1, emcc 6.0.10), their release [v0.4.2](https://github.com/ejtb76/FMLarynx/releases/tag/v0.4.2), unchanged
 - `frasil-3.5.rfm1`: built by the author (fm1-base c95d5d4 tools/build.py --rfm1, emcc 6.0.12), their release [v3.5](https://github.com/styvesgoupil/frasil/releases/tag/v3.5), unchanged
 - `gabberkix-1.1.0.rfm1`: built by the author (fm1-base 317cb86 tools/build.py --rfm1, emcc 6.0.10), their release [v1.1.0](https://github.com/ejtb76/gabberkix/releases/tag/v1.1.0), unchanged
+- `ghostbeat-0.03.rfm1`: built by the author (Ghost Beat tools/build_rfm1.sh, clang wasm32), their release [v0.03](https://github.com/ascorbin/ghost-beat/releases/tag/v0.03), unchanged
 - `kris_jangle-0.18.rfm1`: built by the author (fm1-base 4142c77 tools/build.py --rfm1, emcc 6.0.10), their release https://github.com/doohinkus/kris-jangle, unchanged
 - `kurare-0.8.rfm1`: built by the author (fm1-base  tools/build.py --rfm1, emcc 4.0.15), their release [kuraremicro-v0.8](https://github.com/sphitzio/valdlabs-downloads/releases/tag/kuraremicro-v0.8), unchanged
 - `moss-1.0.rfm1`: built by the author (fm1-base b0976f2 tools/build.py --rfm1, emcc 6.0.10), their release [v1.0](https://github.com/theowecker/fm1-moss/releases/tag/v1.0), unchanged
 - `mumble-0.1.1.rfm1`: built by the author (fm1-base 565fafe tools/build.py --rfm1, emcc 6.0.10), their release [v0.1.1](https://github.com/kdziamura/fm1-mumble/releases/tag/v0.1.1), unchanged
+- `om1-0.071.rfm1`: built by the author (OM-1 tools/build_rfm1.sh, clang wasm32), their release [v0.071](https://github.com/ascorbin/om-1/releases/tag/v0.071), unchanged
+- `om2-0.072.rfm1`: built by the author (OM-2 tools/build_rfm1.sh, clang wasm32), their release [v0.072](https://github.com/ascorbin/om-2/releases/tag/v0.072), unchanged
+- `pocket_groovling-1.0.3.rfm1`: built by the author (build.py of this source, clang), their release [v1.0.3](https://github.com/fmmaudioapps/pocket-groovling/releases/tag/v1.0.3), unchanged
 - `polly-0.6.5.rfm1`: built by the author (fm1-base 97bb325 tools/build.py --rfm1, emcc 6.0.10), their release [v0.6.5](https://github.com/charlesvestal/fm1-polly/releases/tag/v0.6.5), unchanged
 - `pond-0.1.2.rfm1`: built by the author (fm1-base c8e0599 tools/build.py --rfm1, emcc 6.0.10), their release [v0.1.2](https://github.com/superxor/amb-pond/releases/tag/v0.1.2), unchanged
-- `r10_groove-0.5.0.rfm1`: built by the author (fm1-base faa386f tools/build.py --rfm1, emcc 6.0.10), their release [v0.5.0](https://github.com/r10makesbeats/r10.groove/releases/tag/v0.5.0), unchanged
+- `r10_groove-1.0.0.rfm1`: built by the author (fm1-base faa386f tools/build.py --rfm1, emcc 6.0.10), their release https://github.com/r10makesbeats/r10.groove, unchanged
 - `samsara-1.0.0.rfm1`: built by the author (fm1-base f88dab1 tools/build.py --rfm1, emcc 6.0.10), their release [v1.0.0](https://github.com/tomorrowsman/fm1-samsara/releases/tag/v1.0.0), unchanged
 - `sizhu-0052.rfm1`: built by the author (SiZhu, Zig 0.13.0), their release [sizhu-0052](https://github.com/du-song/fm1-sizhu/releases/tag/sizhu-0052), unchanged
-- `submerged-1.0.6.rfm1`: built by the author (fm1-base a62027d tools/build.py --rfm1, emcc 6.0.10), their release https://github.com/alb-bis/Submerged, unchanged
+- `submerged-1.0.7.rfm1`: built by the author (fm1-base a62027d tools/build.py --rfm1, emcc 6.0.10), their release https://github.com/alb-bis/Submerged, unchanged
 - `subtract_101-0.1-BETA7.rfm1`: built by the author (fm1-base cf3ad9c tools/build.py --rfm1, emcc 6.0.10), their release [v0.1-beta7](https://github.com/BestChickCorea/subtract-101/releases/tag/v0.1-beta7), unchanged
+- `theremin-0.07.rfm1`: built by the author (The Theremin Files, tools/build_rfm1.sh, clang wasm32), their release [v0.07](https://github.com/ascorbin/the-theremin-files-fm1/releases/tag/v0.07), unchanged
+- `vellomir-1.1.0.rfm1`: built by the author (fm1-base 6701f09 tools/build.py --rfm1, emcc 6.0.10), their release [v1.1.0](https://github.com/clectric-audio/vellomir/releases/tag/v1.1.0), unchanged
 - `voxborg-0.7.0.rfm1`: built by the author (fm1-base 6469d98 tools/build.py --rfm1, emcc 6.0.10), their release [v0.7.0](https://github.com/svlachos91-max/VOXBORG/releases/tag/v0.7.0), unchanged
 - `zodiac-1.0.0.rfm1`: built by the author (fm1-base 2bb8e74 tools/build.py --rfm1, emcc 6.0.10), their release [v1.0.0](https://github.com/stephencummins/fm1-zodiac/releases/tag/v1.0.0), unchanged
 - FM1VST 0.6.2, commit [`d9a9ede`](https://github.com/Quixotic7/FM1VST/tree/d9a9edefed08d49c82dba8d7cb650b1993cc3714), Emscripten 6.0.13: `386dx-2.0.rfm1`, `adrift-0.4.0.rfm1`, `arcturus-1.7.rfm1`, `assid-1.0.rfm1`, `atek303-1.6.1.rfm1`, `atlatl-1.2.5.rfm1`, `aurorafm1-1.4.rfm1`, `beetle-1.90.0.rfm1`, `chimes-1.4.12.rfm1`, `delrio-1.0.1.rfm1`, `gator-0.6.rfm1`, `gio-0.3.1-beta.rfm1`, `hungrytravis-797.rfm1`, `mc1-1.2.0.rfm1`, `min1-0.2.2.rfm1`, `minolab-0.3.rfm1`, `organvave-1.1.0.rfm1`, `randomsleight-0.2.rfm1`, `satie1-0.1.3-beta.rfm1`, `tastywaves-1.0.1.rfm1`, `xchord-0.4.4.rfm1`, `xmod-1.2.1.rfm1`
@@ -376,7 +390,7 @@ shows them under About), and the exact source it was built from.
 - FM1VST 0.6.2, commit [`a317140`](https://github.com/Quixotic7/FM1VST/tree/a3171401d73ccefbd00d49c2f2c72305a9d017df), Emscripten 6.0.13: `anemoa-2.4.rfm1`
 - FM1VST 0.6.2, commit [`c706ec1`](https://github.com/Quixotic7/FM1VST/tree/c706ec1f8067de49f11af1facd9beceeebf1f05a), Emscripten 6.0.13: `araminta-6.0.rfm1`
 - FM1VST 0.6.2, commit [`cdbd333`](https://github.com/Quixotic7/FM1VST/tree/cdbd33399672b9ac1676cc50c0554401920061f3), Emscripten 6.0.13: `arcticscream-2.2.1.rfm1`
-- FM1VST 0.6.2, commit [`e50e77e`](https://github.com/Quixotic7/FM1VST/tree/e50e77ec41dedd8d8c041186a7d01978c80570e2), Emscripten 6.0.13: `aurora-0.8.0.rfm1`, `berlinan-0.5.1.rfm1`, `carnacos-0.9.6.rfm1`, `clipper-1.3.1.rfm1`, `cultbox-1.2.rfm1`, `dabke-0.18.rfm1`, `dungeontracker-1.5.rfm1`, `echofield-0.2.15.rfm1`, `elements-1.0.2.rfm1`, `evilgenius-0.1.4.rfm1`, `fartmachine-1.1.0.rfm1`, `fimba-0.7.0.rfm1`, `fmav1-0.6.4.rfm1`, `fmel1-1.3.rfm1`, `fmini-2.6.0.rfm1`, `fmkick-0.5.1.rfm1`, `golana-1.3.rfm1`, `golf-1.0.rfm1`, `hyp1-1.5.54.rfm1`, `melodee-1.6.1.rfm1`, `mightyarp-1.5.rfm1`, `minitone-1.0.5.rfm1`, `mono2k-1.13.rfm1`, `mpyre-1.0.3.rfm1`, `nachtfahrt-1.0.2.rfm1`, `obssynth-0.2.0.rfm1`, `orbit-1.0.0.rfm1`, `sid1-1.0.1.rfm1`, `sloop-2.8.5.rfm1`, `sloop3-3.4.0.rfm1`, `speak37-1.0.rfm1`, `spellbox-0.3.rfm1`, `stallion-1.1.rfm1`, `sy1-1.0.0.rfm1`, `tekstuur-2.0.rfm1`, `viscera-2.9.2.rfm1`, `zen1-1.2.rfm1`
+- FM1VST 0.6.2, commit [`e50e77e`](https://github.com/Quixotic7/FM1VST/tree/e50e77ec41dedd8d8c041186a7d01978c80570e2), Emscripten 6.0.13: `aurora-0.8.0.rfm1`, `berlinan-0.5.1.rfm1`, `carnacos-0.9.6.rfm1`, `clipper-1.3.1.rfm1`, `cultbox-1.2.rfm1`, `dabke-0.18.rfm1`, `dungeontracker-1.5.rfm1`, `echofield-0.2.15.rfm1`, `evilgenius-0.1.4.rfm1`, `fartmachine-1.1.0.rfm1`, `fimba-0.7.0.rfm1`, `fmav1-0.6.4.rfm1`, `fmel1-1.3.rfm1`, `fmini-2.6.0.rfm1`, `fmkick-0.5.1.rfm1`, `golana-1.3.rfm1`, `golf-1.0.rfm1`, `hyp1-1.5.54.rfm1`, `melodee-1.6.1.rfm1`, `mightyarp-1.5.rfm1`, `minitone-1.0.5.rfm1`, `mono2k-1.13.rfm1`, `mpyre-1.0.3.rfm1`, `nachtfahrt-1.0.2.rfm1`, `obssynth-0.2.0.rfm1`, `orbit-1.0.0.rfm1`, `sid1-1.0.1.rfm1`, `sloop-2.8.5.rfm1`, `sloop3-3.4.0.rfm1`, `speak37-1.0.rfm1`, `spellbox-0.3.rfm1`, `stallion-1.1.rfm1`, `sy1-1.0.0.rfm1`, `tekstuur-2.0.rfm1`, `viscera-2.9.2.rfm1`, `zen1-1.2.rfm1`
 - FM1VST 0.6.2, commit [`6267541`](https://github.com/Quixotic7/FM1VST/tree/62675412322df2f7a41928993a4e2c3d437506d7), Emscripten 6.0.13: `b3organ-0.8.rfm1`
 - FM1VST 0.6.2, commit [`65e8d00`](https://github.com/Quixotic7/FM1VST/tree/65e8d000a113ac02cba10d93136c0644d9fe85e6), Emscripten 6.0.13: `ba55-0.4.0.rfm1`
 - FM1VST 0.6.2, commit [`52b83f9`](https://github.com/Quixotic7/FM1VST/tree/52b83f91c6e92fe0ec8d714d8a283054801f07cc), Emscripten 6.0.13: `baile-0.4.rfm1`
@@ -410,6 +424,7 @@ shows them under About), and the exact source it was built from.
 - FM1VST 0.6.2, commit [`9f05d38`](https://github.com/Quixotic7/FM1VST/tree/9f05d38e1fafce29dcddd94d2d786ab9af68d389), Emscripten 6.0.13: `duell-1.5.6.rfm1`
 - FM1VST 0.6.2, commit [`6abdbf5`](https://github.com/Quixotic7/FM1VST/tree/6abdbf5e6994fa0b56bbbea5354320ded88b99da), Emscripten 6.0.13: `dx747-0.1.rfm1`
 - FM1VST 0.6.2, branch `ec-merge-0609`, commit [`b27640c`](https://github.com/Quixotic7/FM1VST/tree/b27640c0ba3bdc2a70dd38fc1f60fc8f2effee15), Emscripten 6.0.13: `elasticat-0.6.109.rfm1`
+- FM1VST 0.8.0, commit [`b76c291`](https://github.com/Quixotic7/FM1VST/tree/b76c291adecb616d6e66bad3b4e080fc0e947db2), Emscripten 6.0.13: `elements-1.0.3.rfm1`, `mvance-4.5.rfm1`, `mvsynth2-1.8.rfm1`
 - FM1VST 0.6.2, commit [`ab172bd`](https://github.com/Quixotic7/FM1VST/tree/ab172bd7de4d8abadb68cd24205c99605c5c308e), Emscripten 6.0.13: `elixir-1.7.1.rfm1`
 - FM1VST 0.6.2, commit [`7b08318`](https://github.com/Quixotic7/FM1VST/tree/7b08318f3947f61bb71df5c87835eb9f151a3afd), Emscripten 6.0.13: `etch-1.88.rfm1`, `mnm1-1.0.1.rfm1`, `modelar-0.3.rfm1`, `vector37-0.3.2.rfm1`
 - FM1VST 0.6.2, commit [`bc2aa41`](https://github.com/Quixotic7/FM1VST/tree/bc2aa4135f7f781761eb65cf585aa009acdd1c34), Emscripten 6.0.13: `felucca-1.8.5.rfm1`
@@ -453,7 +468,6 @@ shows them under About), and the exact source it was built from.
 - FM1VST 0.6.2, commit [`54d8778`](https://github.com/Quixotic7/FM1VST/tree/54d87782efdc77c2e3695213aff68ab68711a828), Emscripten 6.0.13: `morse-0.8.rfm1`
 - FM1VST 0.6.2, commit [`f82fbe3`](https://github.com/Quixotic7/FM1VST/tree/f82fbe393f1280a53297039fffaf16417c7b5526), Emscripten 6.0.13: `multiverse1-1.0.0.rfm1`, `multiverse2-1.0.0.rfm1`
 - FM1VST 0.6.2, commit [`22843a0`](https://github.com/Quixotic7/FM1VST/tree/22843a030bb81ed5d2bfa8a99968bc236651d275), Emscripten 6.0.13: `mutabledreams-2.5.rfm1`
-- FM1VST 0.8.0, commit [`b76c291`](https://github.com/Quixotic7/FM1VST/tree/b76c291adecb616d6e66bad3b4e080fc0e947db2), Emscripten 6.0.13: `mvance-4.5.rfm1`, `mvsynth2-1.8.rfm1`
 - FM1VST 0.6.2, commit [`4568968`](https://github.com/Quixotic7/FM1VST/tree/4568968b80e39551701c99549a5371d0059b1610), Emscripten 6.0.13: `mworm-1.6.1.rfm1`
 - FM1VST 0.6.2, commit [`1d5adea`](https://github.com/Quixotic7/FM1VST/tree/1d5adea03003e1e92a7ac5f1b22ecc4c34fa05a0), Emscripten 6.0.13: `niagaradrift-0.5.rfm1`
 - FM1VST 0.6.2, commit [`b4a99ab`](https://github.com/Quixotic7/FM1VST/tree/b4a99abfff5cb76380825cba8b9041954cd34af1), Emscripten 6.0.13: `nomansky-0.9.rfm1`

@@ -112,6 +112,15 @@
     }
    }
   },
+  "alpha_dco": {
+   "author": "hexsecs",
+   "category": "Synth",
+   "tag": "Six-voice subtractive synth",
+   "what": "Play 16 original patches or save your own. Turn MACRO to sweep up to four parameters in different directions. Hold HOME to switch between the live envelope, spectrum and scope. Includes chord memory, an arpeggiator and a 16-step sequencer.",
+   "site": "https://hexsecs.github.io/alpha-dco/emu/",
+   "port": "Alpha DCO FM-1",
+   "image": "images/alpha_dco.png"
+  },
   "amb": {
    "tag": "Generative ambient",
    "what": "A generative ambient machine after Music for Airports: it plays itself from the start, breathing voices, bells on tape loops of unequal length, a gliding bass. You do not perform it, you tend it.",
@@ -2347,6 +2356,14 @@
     }
    }
   },
+  "ghostbeat": {
+   "author": "Owi Mahn",
+   "category": "Groovebox",
+   "tag": "Every step has its own chance",
+   "what": "A step sequencer for minimal and experimental music in which every step has its own chance. 64 instruments in 8 groups, each with its own grid from quarters over triplets and quintuplets to 32nds, and its own length. The LFO is a field of Perlin noise. One light blue, thin lines, text.",
+   "site": "https://owimahn.de/ghost-beat/",
+   "image": "images/ghostbeat.png"
+  },
   "ghoulbox": {
    "tag": "Dungeon synth",
    "what": "Dungeon synth: a cathedral hall reverb, tape and crush, a hurdy-gurdy engine, choirs, organs and recorded psaltery and harp, an old-RPG screen with wall torches.",
@@ -3683,6 +3700,22 @@
    "tag": "80s brass drone synth",
    "site": "https://swtdr34mz-afk.github.io/OFFWORLD/emu/"
   },
+  "om1": {
+   "author": "Owi Mahn, made from h1 by Jake Handy",
+   "category": "Synth",
+   "tag": "Animated instruments and eight songs",
+   "what": "Seventeen instruments, each a full-screen animated picture you play. ACID is a spinning lemon, ORIG plays nine FM voices. Loops in layers, steps, eight song slots, arpeggiator and metronome, with separate effects for each instrument. Made from h1 by Jake Handy.",
+   "site": "https://owimahn.de/om-1/",
+   "image": "images/om1.png"
+  },
+  "om2": {
+   "author": "Owi Mahn",
+   "category": "Groovebox",
+   "tag": "Hand-drawn monsters for house and acid",
+   "what": "A groovebox for house, acid and trance with eight hand-drawn monsters that move with the music. Drums, bass, chords, leads, voices and 32 six-operator FM sounds, a pianoroll with probability, an LFO for every sound, eight tracks and eight tapes, four of them with demos.",
+   "site": "https://owimahn.de/om-2/",
+   "image": "images/om2.png"
+  },
   "opdream": {
    "what": "An OP-1-style workflow for the FM-1: play, record and layer full songs on 6 tracks in real time, with no quantizing, plus a step sequencer. EDIT opens a Vital-style two-wave synth: design a sound, then send it to a track. Simple project and sound saving, on-screen tips. Based on Skiff.",
    "category": "Groovebox",
@@ -3941,6 +3974,14 @@
     "author",
     "tag"
    ]
+  },
+  "pocket_groovling": {
+   "author": "FMM (FindUs Makes Music)",
+   "category": "Synth",
+   "tag": "Four robots sing and drum for you",
+   "what": "Four little robots live in here. Hold a key and they are your band: Melo sings your notes, Badum drums, Findi hums the bass and shouts, Effi answers and bends the sound. Choose who plays, one of Badum's traditional grooves and their mood, and turn their voices from baby to giant and from nearly human to broken toy. Hold a button for echo, stutter, wobble or drop. PLAY lets Badum drum alone, so you can jam along. GLO gives you a short tour. All sound is calculated, nothing is recorded.",
+   "site": "https://findusmakesmusic.org/pocket-groovling/",
+   "image": "images/pocket_groovling.png"
   },
   "polly": {
    "category": "Chords",
@@ -5008,6 +5049,14 @@
    "port": "Tessera",
    "beta": false
   },
+  "theremin": {
+   "author": "Owi Mahn, Laura Baginski, Coco Föhring",
+   "category": "Other",
+   "tag": "Platform game: Clara in Area 51",
+   "what": "A platform game played on the keys: Clara sneaks into Area 51 to free Iwor and destroy the Hypertheremin. Two versions with 4 and 12 levels, guards, robots, drones, lasers, ice, magma and secret rooms. The music runs live on FM voices in eight styles, and the effects are tuned to it.",
+   "site": "https://owimahn.de/the-theremin-files/",
+   "image": "images/theremin.png"
+  },
   "tomba": {
    "what": "A deep drone that evolves. Press a key and the drone starts in that key; press another and it moves there slowly, the shared notes staying. EVOLVE keeps every part drifting and SPEED sets how fast, inside a long bright room, a ping-pong echo and a soft pulse.",
    "category": "Synth",
@@ -5201,6 +5250,15 @@
    "site": "https://github.com/genkigenki/Vector37",
    "port": "Vector37",
    "beta": true
+  },
+  "vellomir": {
+   "author": "clectric.audio",
+   "category": "Groovebox",
+   "tag": "Slow generative music for any room",
+   "what": "Press PLAY, and vellomir makes slow music that never comes round twice: dusty half-time drums, deep bass, held chords, a far voice and drifting loops. The PLACE knob (PRESETS on an FM-1) takes you to three different places. Every knob and button answers at once. Leave it alone and it melts into the room. Play along, and what you play stays in the air for a while. It follows a MIDI clock and sends its notes out. The screen shows shape and movement, never words.",
+   "site": "https://vellomir.clectric.audio/",
+   "port": "vellomir FM-1",
+   "image": "images/vellomir.png"
   },
   "vesper": {
    "image": "images/vesper.png",
