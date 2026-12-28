@@ -60,6 +60,7 @@ shows them under About), and the exact source it was built from.
 | `bloom-0.5.rfm1` | BLOOM 0.5 | Alex Trzyna | MPL-2.0 | [alextrzyna/fm1-bloom](https://github.com/alextrzyna/fm1-bloom/tree/990068d09210a434a3a482d14d742ae41cfcbf34) |
 | `blueberry-0.1.1.rfm1` | Blueberry 0.1.1 † | Jonathon Stewart | GPL-3.0-only | [Jonathon-S/FM1-Blueberry](https://github.com/Jonathon-S/FM1-Blueberry/tree/5c9dc6ea50701f652a0898d45dc2acb1d329cb1c) |
 | `bourdon-0.42.rfm1` | BOURDON 0.42 | Kevin Sint | GPL-3.0-only | [kevinsint/bourdon](https://github.com/kevinsint/bourdon/tree/bf840ffad18bf6341e09bf1db1ca35baf3c67cb1) |
+| `brainvave-1.3.rfm1` | BrainVave FM 1.3 | SonicAirPollution | MPL-2.0 | [SonicAirPollution/BrainVave-FM](https://github.com/SonicAirPollution/BrainVave-FM/tree/4b50205373415240a784a7e7ee145b65aa2183ed) |
 | `burgerstudio-1.8.2-bs19.rfm1` | Burger Studio 1.8.2-bs19 | Maker Hip | GPL-3.0-only | [perawoga2-coder/Fm1sampa](https://github.com/perawoga2-coder/Fm1sampa/tree/a90737434edebec5688c3ed5a1770a5317f2ba6e) |
 | `bytemania-1.3.3.rfm1` | Bytemania 1.3.3 | llozd | GPL-3.0-only | [llozd/bytemania](https://github.com/llozd/bytemania/tree/1e0347ac3a26807af22930560c248d514b6e234a) |
 | `caravel-2.5.0.rfm1` | Caravel 2.5.0 | bonszaimusic | GPL-3.0-only | [bonszaimusic/caravel](https://github.com/bonszaimusic/caravel/tree/030cc44fb90a22034e253f93bd6023b556a8950e) |
@@ -353,6 +354,7 @@ shows them under About), and the exact source it was built from.
 - `amenity-2.1.1.rfm1`: built by the author (fm1-base 317cb86 tools/build.py --rfm1, emcc 6.0.10), their release https://github.com/ejtb76/amenity, unchanged
 - `bass_something_2-0.9.6.rfm1`: built by the author (fm1-base 5e106b8 tools/build.py --rfm1, emcc 7.0.5-git), their release https://github.com/imijes/bass-something-2, unchanged
 - `bloom-0.5.rfm1`: built by the author (fm1-base c191340 tools/build.py --rfm1, emcc 6.0.10), their release [v0.5](https://github.com/alextrzyna/fm1-bloom/releases/tag/v0.5), unchanged
+- `brainvave-1.3.rfm1`: built by RFM1Manager's `tools/build_brainvave.py` from the author's [source archive](https://github.com/SonicAirPollution/BrainVave-FM/releases/download/v1.3-standalone/BrainVave-FM-Standalone-1.3-Source.zip), Emscripten 6.0.13-git
 - `chordism-0.9.1.rfm1`: built by the author (fm1-base 97bb325 tools/build.py --rfm1, emcc 6.0.10), their release https://github.com/charlesvestal/fm1-chordism, unchanged
 - `crescent-2.2.0.rfm1`: built by the author (fm1-base b3f2f92 tools/build.py --rfm1, emcc 3.1.6), their release [v2.2.0](https://github.com/dr-saff/crescent/releases/tag/v2.2.0), unchanged
 - `ctl-1.1.1.rfm1`: built by the author (fm1-base d5d27c6 tools/build.py --rfm1, emcc 6.0.10), their release [v1.1.1](https://github.com/charlesvestal/fm1-ctl/releases/tag/v1.1.1), unchanged

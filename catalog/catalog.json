@@ -661,6 +661,16 @@
     "image"
    ]
   },
+  "brainvave": {
+   "author": "SonicAirPollution",
+   "category": "Synth",
+   "tag": "Stereo ambient soundscape",
+   "what": "BrainVave FM is a standalone ambient instrument with independent stereo carrier and beat frequencies, ocean-like noise, a physical rainmaker and wind modulation. Shape evolving soundscapes with envelopes, LFOs, reference presets and 29 recordable automation lanes. Animated brain and ocean graphics show the modulation, while note indicators follow tuning. It starts silent: press PLAY. An experimental sound-design tool, not a medical device.",
+   "site": "https://github.com/SonicAirPollution/BrainVave-FM",
+   "port": "BrainVave FM-1",
+   "beta": true,
+   "image": "images/brainvave.png"
+  },
   "burgerstudio": {
    "what": "Burger Studio turns the FM-1 into a sampler workstation, built on Felucca: a SAMPLE row on HOME with its own sampling and sample FX, a guitar-pedal-style looper (tap to overdub, hold to undo the last layer) and ROCK LIVE, a real rock kit for slicing. It comes with free Android apps: Burger Studio makes beats with the same sounds and sends samples to the FM-1, and 16 Track mixes and records the parts.",
    "category": "Groovebox",
